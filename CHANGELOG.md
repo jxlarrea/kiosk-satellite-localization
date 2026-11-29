@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Allow At a Glance tap actions to the Lockdown Mode page and Disable At a Glance tap actions to Kiosk Mode, with their descriptions, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
+
 - Add the descriptions of Play tap sounds and Tap sound volume on the At a Glance page in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
 
 - Add At a Glance tap actions in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian: the Tap action field of the entity editor, Haptic feedback with its description, the descriptions of Detect faces and People in the new Ground Control Vision Match group of the At a Glance page and the path of its row under Vision Match > Used in other settings, the Toggle tap action, Show confirmation with its description and the Tap action allowed label of the recognition card. Ground Control and Vision Match are names and stay in English. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
