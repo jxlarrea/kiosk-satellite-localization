@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the Storage section of a plugin's page in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian: the Storage heading, Plugin files, the note under it, the Clear plugin files? dialog and the two error messages. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
+
 - Add Allow At a Glance tap actions to the Lockdown Mode page and Disable At a Glance tap actions to Kiosk Mode, with their descriptions, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
 
 - Add the descriptions of Play tap sounds and Tap sound volume on the At a Glance page in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
