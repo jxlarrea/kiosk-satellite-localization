@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the Up to 15 seconds, Up to 30 seconds, Up to 1 minute, Up to 2 minutes and Up to 5 minutes choices of Video length in the slideshow screensavers in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
+
 - Add Show a snapshot while connecting with its description to Camera Streams > Playback, and the Snapshot while connecting choices, Snapshot camera and two error messages to the camera editor, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
 
 - Add Hide album art and Hide lyrics with their descriptions to the Screensaver group of the Now Playing page in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
