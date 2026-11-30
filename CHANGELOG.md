@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Hide album art and Hide lyrics with their descriptions to the Screensaver group of the Now Playing page in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
+
 - Review Plugin files again in every language after its source description changed. The texts are unchanged.
 
 - Add the Storage section of a plugin's page in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian: the Storage heading, Plugin files, the note under it, the Clear plugin files? dialog and the two error messages. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
