@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Double tap to close to the camera view in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian: the hint over a camera view after a single tap and when a grid of cameras shows. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions, the same words as the Celestial screensaver's hint.
+
 - Add the Up to 15 seconds, Up to 30 seconds, Up to 1 minute, Up to 2 minutes and Up to 5 minutes choices of Video length in the slideshow screensavers in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
 
 - Add Show a snapshot while connecting with its description to Camera Streams > Playback, and the Snapshot while connecting choices, Snapshot camera and two error messages to the camera editor, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
