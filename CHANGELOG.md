@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Double tap to dismiss with its description to the Slideshow group of the Immich Media screensaver in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions, with the same title as the Website and Home Assistant Dashboard screensavers' switch.
+
 - Add Brightness with its description to the LED Control page in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian: the master brightness that every group's own brightness is a percentage of. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
 
 - Add Double tap to close to the camera view in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian: the hint over a camera view after a single tap and when a grid of cameras shows. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions, the same words as the Celestial screensaver's hint.
