@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the device owner notice to the plugin review in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. It shows before installing a plugin that changes Android settings through Kiosk Satellite's device owner access. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions that use each language's existing term for device owner.
+
 - Add From a URL and Snapshot URL to the Snapshot while connecting choices of the camera editor, with an error for a missing URL, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The error that lists the snapshot sources gets a new message that adds url. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
 
 - Add Double tap to dismiss with its description to the Slideshow group of the Immich Media screensaver in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions, with the same title as the Website and Home Assistant Dashboard screensavers' switch.
