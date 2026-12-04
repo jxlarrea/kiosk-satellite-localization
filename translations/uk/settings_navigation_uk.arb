@@ -68,5 +68,6 @@
   "settingNativeDashboardsTapSoundDescription": "Відтворювати звук дотику теми при використанні кнопок, повзунків та регуляторів на нативних панелях керування.",
   "settingNativeDashboardsThemeDescription": "Як виглядають і звучать нативні панелі керування.",
   "nativeDashboardsThemeDefault": "Стандартна",
-  "nativeDashboardsThemeHint": "Вигляд, тактильний відгук і звуки дотику"
+  "nativeDashboardsThemeHint": "Вигляд, тактильний відгук і звуки дотику",
+  "nativeDashboardsThemeGlass": "Скло"
 }

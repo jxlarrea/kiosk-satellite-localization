@@ -68,5 +68,6 @@
   "settingNativeDashboardsTapSoundDescription": "Spielt den Tastenton des Designs bei der Verwendung von Schaltflächen, Schiebereglern und Reglern in nativen Dashboards ab.",
   "settingNativeDashboardsThemeDescription": "Wie native Dashboards aussehen und klingen.",
   "nativeDashboardsThemeDefault": "Standard",
-  "nativeDashboardsThemeHint": "Aussehen, Vibration und Tastentöne"
+  "nativeDashboardsThemeHint": "Aussehen, Vibration und Tastentöne",
+  "nativeDashboardsThemeGlass": "Glas"
 }

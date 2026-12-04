@@ -27088,5 +27088,10 @@
     "source": "77dc95d7e02b86fba7222f5c76092660ef05928d17f6f7324bdef9c8ecf9b380",
     "translation": "3272566369dfeeb5514af7141bea8899e51cedf623f25f740e7af59ba31d9509",
     "author": "Xavier Larrea"
+  },
+  "nativeDashboardsThemeGlass": {
+    "source": "8d7cd23125f35131e2205514a8b61913c64d2a2ff61c283bc1e6a9c047b94c4c",
+    "translation": "b521401a1109fd0effaad85c9734b5a9bd3cbff2ae55c3ad7783e27541de98b5",
+    "author": "Xavier Larrea"
   }
 }

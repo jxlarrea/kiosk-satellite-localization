@@ -68,5 +68,6 @@
   "settingNativeDashboardsTapSoundDescription": "Проигрывать звук касания темы при использовании кнопок, ползунков и регуляторов на нативных панелях.",
   "settingNativeDashboardsThemeDescription": "Как выглядят и звучат нативные панели.",
   "nativeDashboardsThemeDefault": "Стандартная",
-  "nativeDashboardsThemeHint": "Внешний вид, виброотклик и звук касаний"
+  "nativeDashboardsThemeHint": "Внешний вид, виброотклик и звук касаний",
+  "nativeDashboardsThemeGlass": "Стекло"
 }

@@ -68,5 +68,6 @@
   "settingNativeDashboardsTapSoundDescription": "操作原生仪表盘上的按钮、滑块和旋钮时播放主题的点击音效。",
   "settingNativeDashboardsThemeDescription": "原生仪表盘的外观和声音。",
   "nativeDashboardsThemeDefault": "默认",
-  "nativeDashboardsThemeHint": "外观、触觉反馈和点击音效"
+  "nativeDashboardsThemeHint": "外观、触觉反馈和点击音效",
+  "nativeDashboardsThemeGlass": "玻璃"
 }

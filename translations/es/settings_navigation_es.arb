@@ -68,5 +68,6 @@
   "settingNativeDashboardsTapSoundDescription": "Reproduce el sonido de toque del tema al usar botones, controles deslizantes y diales en los paneles nativos.",
   "settingNativeDashboardsThemeDescription": "Cómo se ven y suenan los paneles nativos.",
   "nativeDashboardsThemeDefault": "Predeterminado",
-  "nativeDashboardsThemeHint": "Aspecto, vibración y sonidos al tocar"
+  "nativeDashboardsThemeHint": "Aspecto, vibración y sonidos al tocar",
+  "nativeDashboardsThemeGlass": "Cristal"
 }

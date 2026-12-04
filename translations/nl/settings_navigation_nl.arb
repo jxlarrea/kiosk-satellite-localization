@@ -68,5 +68,6 @@
   "settingNativeDashboardsTapSoundDescription": "Speel het tikgeluid van het thema af bij het gebruik van knoppen, schuifregelaars en draaiknoppen op native dashboards.",
   "settingNativeDashboardsThemeDescription": "Hoe native dashboards eruitzien en klinken.",
   "nativeDashboardsThemeDefault": "Standaard",
-  "nativeDashboardsThemeHint": "Uiterlijk, haptische feedback en tikgeluiden"
+  "nativeDashboardsThemeHint": "Uiterlijk, haptische feedback en tikgeluiden",
+  "nativeDashboardsThemeGlass": "Glas"
 }

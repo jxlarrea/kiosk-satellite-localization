@@ -68,5 +68,6 @@
   "settingNativeDashboardsTapSoundDescription": "Odtwarzaj dźwięk dotknięcia motywu przy używaniu przycisków, suwaków i pokręteł na natywnych pulpitach.",
   "settingNativeDashboardsThemeDescription": "Jak wyglądają i brzmią natywne pulpity.",
   "nativeDashboardsThemeDefault": "Domyślny",
-  "nativeDashboardsThemeHint": "Wygląd, haptyka i dźwięki dotknięcia"
+  "nativeDashboardsThemeHint": "Wygląd, haptyka i dźwięki dotknięcia",
+  "nativeDashboardsThemeGlass": "Szkło"
 }
