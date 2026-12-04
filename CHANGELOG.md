@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the options of native dashboard cards and the Camera card in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian: Layout, Secondary info, Show state and Show name, the Mini graph's Graph height, Line width, Decimals, Show, Legend, Fill and Smoothing, the Clock and weather card's Temperature sensor, and the Camera card with Live video and Fit. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions that use Home Assistant's words for its card options in each language.
+
 - Add the Mini graph and Clock and weather cards of native dashboards, with their descriptions, Hours to show and Forecast days, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
 
 - Add Recent, the color picker's row of the last colors saved, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
