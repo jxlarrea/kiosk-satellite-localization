@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the native dashboard sections editor in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian: Add section, Section settings and the help under a section's Width. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions that use Home Assistant's name for sections in each language.
+
 - Add the native dashboard editor in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian: Add card, Card settings, Redo, the card names and descriptions of the card picker, the Card tab with its Heading, Add entity, Size, Width and Rows, the Tap action with More info and Custom action, the Light brightness, Cover open and close and HVAC modes features, and the empty view. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions that use Home Assistant's names for its cards and features in each language.
 
 - Add the name of the Notebook theme to the Theme setting of native dashboards in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
