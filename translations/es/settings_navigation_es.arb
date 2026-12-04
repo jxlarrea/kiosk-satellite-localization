@@ -69,5 +69,10 @@
   "settingNativeDashboardsThemeDescription": "Cómo se ven y suenan los paneles nativos.",
   "nativeDashboardsThemeDefault": "Predeterminado",
   "nativeDashboardsThemeHint": "Aspecto, vibración y sonidos al tocar",
-  "nativeDashboardsThemeGlass": "Cristal"
+  "nativeDashboardsThemeGlass": "Cristal",
+  "settingNativeDashboardsBackgroundDescription": "Lo que hay detrás de las tarjetas: el fondo del tema, un color o una imagen.",
+  "settingNativeDashboardsBackgroundColorDescription": "El color detrás de las tarjetas.",
+  "settingNativeDashboardsBackgroundImageTitle": "Imagen de fondo",
+  "settingNativeDashboardsBackgroundImageDescription": "Ruta de una imagen en el dispositivo o URL de una imagen que el dispositivo descarga.",
+  "nativeDashboardsBackgroundImage": "Imagen"
 }

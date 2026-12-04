@@ -69,5 +69,10 @@
   "settingNativeDashboardsThemeDescription": "原生仪表盘的外观和声音。",
   "nativeDashboardsThemeDefault": "默认",
   "nativeDashboardsThemeHint": "外观、触觉反馈和点击音效",
-  "nativeDashboardsThemeGlass": "玻璃"
+  "nativeDashboardsThemeGlass": "玻璃",
+  "settingNativeDashboardsBackgroundDescription": "卡片后面显示的内容：主题自带的背景、颜色或图片。",
+  "settingNativeDashboardsBackgroundColorDescription": "卡片后面的颜色。",
+  "settingNativeDashboardsBackgroundImageTitle": "背景图片",
+  "settingNativeDashboardsBackgroundImageDescription": "设备上图片的路径，或由设备获取的图片 URL。",
+  "nativeDashboardsBackgroundImage": "图片"
 }

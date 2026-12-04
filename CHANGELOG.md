@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the Background setting of native dashboards, with its Image choice, its description and the description of its Background color, and the Background image setting with its description, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions that follow each language's wording for the Clock screensaver's background.
+
 - Add the name of the Glass theme to the Theme setting of native dashboards in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
 
 - Add the Theme page of the Native Dashboards settings, with its entry hint, the Theme setting's description and the name of the Default theme, and reword the Native Dashboards summary in the settings list to name the theme, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions that use each language's existing word for theme.
