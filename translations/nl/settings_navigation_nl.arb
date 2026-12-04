@@ -63,7 +63,10 @@
   "settingsMenuGroundControl": "Ground Control",
   "settingsMenuGroundControlFeatures": "Voice Match en Vision Match",
   "settingsMenuNativeDashboards": "Native dashboards",
-  "settingsMenuNativeDashboardsSummary": "Haptische feedback en tikgeluiden",
+  "settingsMenuNativeDashboardsSummary": "Thema, haptische feedback en tikgeluiden",
   "settingNativeDashboardsHapticsDescription": "Geef een trilsignaal bij het gebruik van knoppen, schuifregelaars en draaiknoppen op native dashboards. Hiervoor is een trilmechanisme vereist.",
-  "settingNativeDashboardsTapSoundDescription": "Speel het tikgeluid van het thema af bij het gebruik van knoppen, schuifregelaars en draaiknoppen op native dashboards."
+  "settingNativeDashboardsTapSoundDescription": "Speel het tikgeluid van het thema af bij het gebruik van knoppen, schuifregelaars en draaiknoppen op native dashboards.",
+  "settingNativeDashboardsThemeDescription": "Hoe native dashboards eruitzien en klinken.",
+  "nativeDashboardsThemeDefault": "Standaard",
+  "nativeDashboardsThemeHint": "Uiterlijk, haptische feedback en tikgeluiden"
 }

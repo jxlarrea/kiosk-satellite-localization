@@ -63,7 +63,10 @@
   "settingsMenuGroundControl": "Ground Control",
   "settingsMenuGroundControlFeatures": "Voice Match и Vision Match",
   "settingsMenuNativeDashboards": "Нативные панели",
-  "settingsMenuNativeDashboardsSummary": "Виброотклик и звук касаний",
+  "settingsMenuNativeDashboardsSummary": "Тема, виброотклик и звук касаний",
   "settingNativeDashboardsHapticsDescription": "Вибрировать при использовании кнопок, ползунков и регуляторов на нативных панелях. Требуется мотор вибрации.",
-  "settingNativeDashboardsTapSoundDescription": "Проигрывать звук касания темы при использовании кнопок, ползунков и регуляторов на нативных панелях."
+  "settingNativeDashboardsTapSoundDescription": "Проигрывать звук касания темы при использовании кнопок, ползунков и регуляторов на нативных панелях.",
+  "settingNativeDashboardsThemeDescription": "Как выглядят и звучат нативные панели.",
+  "nativeDashboardsThemeDefault": "Стандартная",
+  "nativeDashboardsThemeHint": "Внешний вид, виброотклик и звук касаний"
 }

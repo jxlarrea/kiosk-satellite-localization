@@ -63,7 +63,10 @@
   "settingsMenuGroundControl": "Ground Control",
   "settingsMenuGroundControlFeatures": "Voice Match e Vision Match",
   "settingsMenuNativeDashboards": "Plance native",
-  "settingsMenuNativeDashboardsSummary": "Vibrazione e suoni al tocco",
+  "settingsMenuNativeDashboardsSummary": "Tema, vibrazione e suoni al tocco",
   "settingNativeDashboardsHapticsDescription": "Vibra quando si usano pulsanti, cursori e manopole nelle plance native. Richiede un motore di vibrazione.",
-  "settingNativeDashboardsTapSoundDescription": "Riproduce il suono di tocco del tema quando si usano pulsanti, cursori e manopole nelle plance native."
+  "settingNativeDashboardsTapSoundDescription": "Riproduce il suono di tocco del tema quando si usano pulsanti, cursori e manopole nelle plance native.",
+  "settingNativeDashboardsThemeDescription": "Come appaiono e suonano le plance native.",
+  "nativeDashboardsThemeDefault": "Predefinito",
+  "nativeDashboardsThemeHint": "Aspetto, vibrazione e suoni al tocco"
 }
