@@ -31223,8 +31223,14 @@
     "ownerAuthored": true
   },
   "dashboardPickerBuiltInGroup": {
-    "source": "877f4ae3006336c9e643bd13e0ed7c6685f563b52064490ea6c0f3b62ed3dd6c",
-    "translation": "e67d0736a069bbdc19f5ab04f9e39c238b05592318c99fefc70deacda1ed5192",
+    "source": "4e611e6edb8d6679c0b7b8218dfca28bb707f876d94075fd2d72a5597727140e",
+    "translation": "246b84551465271d8041864f7b06183b13c6cf3ea49eb6c87887f4067ca1c664",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "dashboardPickerHaGroup": {
+    "source": "54c119d880ee81a5dd485d548eda9ad14cc04bc129423122c36aa0e481f41fe7",
+    "translation": "445e46c283a063ebac0404ae7e4b8f07a2676ab6a17eadc85f752fd0b79a1e6f",
     "author": "Xavier Larrea",
     "ownerAuthored": true
   }

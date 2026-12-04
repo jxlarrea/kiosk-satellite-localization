@@ -27035,8 +27035,8 @@
     "author": "Xavier Larrea"
   },
   "dashboardPickerBuiltInGroup": {
-    "source": "877f4ae3006336c9e643bd13e0ed7c6685f563b52064490ea6c0f3b62ed3dd6c",
-    "translation": "7037b4b3f3eeb8fd50b6bfcadeefdf249de67e4fc79acee01e4da95a82d4dd5d",
+    "source": "4e611e6edb8d6679c0b7b8218dfca28bb707f876d94075fd2d72a5597727140e",
+    "translation": "36ee5d90d94a747e156516de276a6d606c324bedaf75459660e8b1e939727309",
     "author": "Xavier Larrea"
   },
   "dashboardPickerIngressGroup": {
@@ -27047,6 +27047,11 @@
   "dashboardPickerNativeGroup": {
     "source": "463f2a2b40eff80108929d87a7de99bc2efc5ac1c64ef80783b0f404f59fb77b",
     "translation": "f8d38cf89f79e4bfd38ffdc1e82930f1193c11f4a19873a852f21912268b6a16",
+    "author": "Xavier Larrea"
+  },
+  "dashboardPickerHaGroup": {
+    "source": "54c119d880ee81a5dd485d548eda9ad14cc04bc129423122c36aa0e481f41fe7",
+    "translation": "b67c3c666aeb6790958d1c2e18deac682ea80d7091ad6055bca310b5c6feeb78",
     "author": "Xavier Larrea"
   }
 }

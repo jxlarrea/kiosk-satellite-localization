@@ -264,6 +264,30 @@
       ]
     }
   },
+  "dashboardPickerHaGroup": "HA dashboards",
+  "@dashboardPickerHaGroup": {
+    "context": "Dashboard picker",
+    "description": "Heading over the Home Assistant dashboards in the dashboard list, after the native dashboards. HA is short for Home Assistant.",
+    "x-locations": {
+      "device": [
+        "Settings > Navigation > Default dashboard",
+        "Settings > Home Assistant > Dashboard View Rotation",
+        "Settings > Screensaver > Home Assistant Dashboard",
+        "Settings > Sendspin > Now Playing",
+        "Settings > Gestures",
+        "Setup > Dashboard"
+      ],
+      "remoteAdmin": [
+        "Navigation > Default dashboard",
+        "Home Assistant > Dashboard View Rotation",
+        "Screensaver > Home Assistant Dashboard",
+        "Sendspin > Now Playing",
+        "Gestures",
+        "Overview > Go to view",
+        "Setup > Dashboard"
+      ]
+    }
+  },
   "dashboardPickerIngressGroup": "Ingress pages",
   "@dashboardPickerIngressGroup": {
     "context": "Dashboard picker",
@@ -288,10 +312,10 @@
       ]
     }
   },
-  "dashboardPickerBuiltInGroup": "Home Assistant pages",
+  "dashboardPickerBuiltInGroup": "HA Pages",
   "@dashboardPickerBuiltInGroup": {
     "context": "Dashboard picker",
-    "description": "Heading over Home Assistant's own pages in the dashboard list, such as Energy, History or Media, and the pages integrations add.",
+    "description": "Heading over Home Assistant's own pages in the dashboard list, such as Energy, History or Media, and the pages integrations add. HA is short for Home Assistant.",
     "x-locations": {
       "device": [
         "Settings > Navigation > Default dashboard",

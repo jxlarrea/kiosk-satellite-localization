@@ -32435,8 +32435,14 @@
     "ownerAuthored": true
   },
   "dashboardPickerBuiltInGroup": {
-    "source": "877f4ae3006336c9e643bd13e0ed7c6685f563b52064490ea6c0f3b62ed3dd6c",
-    "translation": "e9c7f406c0243d20d2b89cfd5a32d11d25db77a5201499bacb77f22be884eea4",
+    "source": "4e611e6edb8d6679c0b7b8218dfca28bb707f876d94075fd2d72a5597727140e",
+    "translation": "8205a490f91ee98b7119bb1702696c33b340121a3b5341754cb931555eaedd0a",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "dashboardPickerHaGroup": {
+    "source": "54c119d880ee81a5dd485d548eda9ad14cc04bc129423122c36aa0e481f41fe7",
+    "translation": "7936e57702560dc62c757bd8e220ff28b333cad74648de14edc83a3dccf1fca7",
     "author": "Xavier Larrea",
     "ownerAuthored": true
   }
