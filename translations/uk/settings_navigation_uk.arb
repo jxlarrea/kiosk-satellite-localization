@@ -61,5 +61,9 @@
   "compassHoldMode": "Утримання",
   "settingOffUnderCompass": "Вимкнено, поки ввімкнено навігацію Compass.",
   "settingsMenuGroundControl": "Ground Control",
-  "settingsMenuGroundControlFeatures": "Voice Match і Vision Match"
+  "settingsMenuGroundControlFeatures": "Voice Match і Vision Match",
+  "settingsMenuNativeDashboards": "Нативні панелі керування",
+  "settingsMenuNativeDashboardsSummary": "Тактильний відгук і звуки дотику",
+  "settingNativeDashboardsHapticsDescription": "Вібрувати при використанні кнопок, повзунків та регуляторів на нативних панелях керування. Потребує вібромотора.",
+  "settingNativeDashboardsTapSoundDescription": "Відтворювати звук дотику теми при використанні кнопок, повзунків та регуляторів на нативних панелях керування."
 }

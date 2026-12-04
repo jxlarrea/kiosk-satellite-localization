@@ -61,5 +61,9 @@
   "compassHoldMode": "Pausenmodus",
   "settingOffUnderCompass": "Aus, solange die Compass-Navigation aktiv ist.",
   "settingsMenuGroundControl": "Ground Control",
-  "settingsMenuGroundControlFeatures": "Voice Match und Vision Match"
+  "settingsMenuGroundControlFeatures": "Voice Match und Vision Match",
+  "settingsMenuNativeDashboards": "Native Dashboards",
+  "settingsMenuNativeDashboardsSummary": "Vibration und Tastentöne",
+  "settingNativeDashboardsHapticsDescription": "Vibriert bei der Verwendung von Schaltflächen, Schiebereglern und Reglern in nativen Dashboards. Erfordert einen Vibrationsmotor.",
+  "settingNativeDashboardsTapSoundDescription": "Spielt den Tastenton des Designs bei der Verwendung von Schaltflächen, Schiebereglern und Reglern in nativen Dashboards ab."
 }

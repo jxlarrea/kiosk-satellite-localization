@@ -32694,5 +32694,29 @@
     "translation": "1a1433d0209e250496d9d5a166d6fc480aa3173aa5b80b1d19e074709725eb51",
     "author": "Xavier Larrea",
     "ownerAuthored": true
+  },
+  "settingNativeDashboardsTapSoundDescription": {
+    "source": "6268814d8110eb2ec51053fdfedc5d5b9a30ac5c459abbc045fe2d93436f5540",
+    "translation": "4c72a23550fcdc4de47e8e37900c9b36736613b91e414e0394bcd72152582c97",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "settingNativeDashboardsHapticsDescription": {
+    "source": "1c007a17c7149db93fb68137a57883a3bbd25b42b00b9212444549c696e4cfb4",
+    "translation": "9663f21668a42c7910a27ffc7fb2c74be3a7a308ba3a58b7a761aa1e482f3782",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "settingsMenuNativeDashboardsSummary": {
+    "source": "c7dcd89db85d719047f1f2370debbe32dd7626976d7a999c034f21441ced9d08",
+    "translation": "3c1fcbeab595f8e22928a9f2ae9039dfb25a1930e49d182838f7310296c3b3a6",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "settingsMenuNativeDashboards": {
+    "source": "93c8f4506e3e6970ad580a036e378ece8c24eff202c2924b3e35b5f148d9f353",
+    "translation": "6181b348bb036186078b26e635bc4375972cb45a749b4fb46b191184f130fb11",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
   }
 }

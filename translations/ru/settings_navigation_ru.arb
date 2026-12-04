@@ -61,5 +61,9 @@
   "compassHoldMode": "Режим удержания",
   "settingOffUnderCompass": "Отключено, пока включена навигация Compass.",
   "settingsMenuGroundControl": "Ground Control",
-  "settingsMenuGroundControlFeatures": "Voice Match и Vision Match"
+  "settingsMenuGroundControlFeatures": "Voice Match и Vision Match",
+  "settingsMenuNativeDashboards": "Нативные панели",
+  "settingsMenuNativeDashboardsSummary": "Виброотклик и звук касаний",
+  "settingNativeDashboardsHapticsDescription": "Вибрировать при использовании кнопок, ползунков и регуляторов на нативных панелях. Требуется мотор вибрации.",
+  "settingNativeDashboardsTapSoundDescription": "Проигрывать звук касания темы при использовании кнопок, ползунков и регуляторов на нативных панелях."
 }
