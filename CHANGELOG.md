@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the dashboard list of the Native Dashboards settings page in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian: New dashboard, Import from Home Assistant, the Start dashboard tag, the empty page, the Blank and Areas choices with their help, the Sensors heading, Copy link, the delete confirmation and the import messages. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions that use each language's Home Assistant word for area and its existing words for dashboard and card.
+
 - Reword the Background image description of native dashboards for a photo from the gallery, and add the description of the new Image URL setting, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
 
 - Add the Background setting of native dashboards, with its Image choice, its description and the description of its Background color, and the Background image setting with its description, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions that follow each language's wording for the Clock screensaver's background.
