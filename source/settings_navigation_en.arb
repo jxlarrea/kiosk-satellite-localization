@@ -3292,5 +3292,18 @@
         "Native dashboard editor"
       ]
     }
+  },
+  "nativeDashboardsFitContent": "Fit to content",
+  "@nativeDashboardsFitContent": {
+    "context": "Native Dashboards:Editor",
+    "description": "Setting in a card's Size group: the card is as tall as what it shows. Off, its height follows Rows.",
+    "x-locations": {
+      "device": [
+        "Native dashboard in edit mode"
+      ],
+      "remoteAdmin": [
+        "Native dashboard editor"
+      ]
+    }
   }
 }

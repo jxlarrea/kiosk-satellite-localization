@@ -278,5 +278,6 @@
   "nativeDashboardsLibraryButton": "Schaltfläche für die Musikbibliothek",
   "nativeDashboardsArtwork": "Albumcover",
   "nativeDashboardsArtworkSquare": "Quadratisch",
-  "nativeDashboardsArtworkBackground": "Hintergrund"
+  "nativeDashboardsArtworkBackground": "Hintergrund",
+  "nativeDashboardsFitContent": "An Inhalt anpassen"
 }

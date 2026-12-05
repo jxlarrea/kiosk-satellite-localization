@@ -278,5 +278,6 @@
   "nativeDashboardsLibraryButton": "Кнопка музичної бібліотеки",
   "nativeDashboardsArtwork": "Обкладинка",
   "nativeDashboardsArtworkSquare": "Квадратна",
-  "nativeDashboardsArtworkBackground": "Тло"
+  "nativeDashboardsArtworkBackground": "Тло",
+  "nativeDashboardsFitContent": "За вмістом"
 }

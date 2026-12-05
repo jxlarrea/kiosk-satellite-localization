@@ -278,5 +278,6 @@
   "nativeDashboardsLibraryButton": "Knop voor muziekbibliotheek",
   "nativeDashboardsArtwork": "Albumhoes",
   "nativeDashboardsArtworkSquare": "Vierkant",
-  "nativeDashboardsArtworkBackground": "Achtergrond"
+  "nativeDashboardsArtworkBackground": "Achtergrond",
+  "nativeDashboardsFitContent": "Passend bij inhoud"
 }

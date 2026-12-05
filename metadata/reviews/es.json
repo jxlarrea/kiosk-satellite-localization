@@ -28258,5 +28258,10 @@
     "source": "269dd874257d134fcf5ebe67533b11f4c4b39151b7f5fb6f28dbbb6e8dd9016a",
     "translation": "8c069b2a2ba075d6de6d62ceed6a2fb3ac72ac935c89165336a2bc729943b756",
     "author": "Xavier Larrea"
+  },
+  "nativeDashboardsFitContent": {
+    "source": "7ed2ed23a8aad614ad3fa6368ad813b7fc8a47f8a9c8b31050606b25b95a64eb",
+    "translation": "6623ba5e64905aa507c3ad7c5e164b69afb63fd7a9d95609882996b05968dd6f",
+    "author": "Xavier Larrea"
   }
 }

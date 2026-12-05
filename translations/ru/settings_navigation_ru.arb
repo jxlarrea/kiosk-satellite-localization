@@ -278,5 +278,6 @@
   "nativeDashboardsLibraryButton": "Кнопка музыкальной библиотеки",
   "nativeDashboardsArtwork": "Обложка",
   "nativeDashboardsArtworkSquare": "Квадратная",
-  "nativeDashboardsArtworkBackground": "Фон"
+  "nativeDashboardsArtworkBackground": "Фон",
+  "nativeDashboardsFitContent": "По содержимому"
 }

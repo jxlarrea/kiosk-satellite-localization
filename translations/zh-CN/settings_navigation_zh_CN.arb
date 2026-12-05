@@ -278,5 +278,6 @@
   "nativeDashboardsLibraryButton": "音乐库按钮",
   "nativeDashboardsArtwork": "封面",
   "nativeDashboardsArtworkSquare": "方形",
-  "nativeDashboardsArtworkBackground": "背景"
+  "nativeDashboardsArtworkBackground": "背景",
+  "nativeDashboardsFitContent": "适应内容"
 }

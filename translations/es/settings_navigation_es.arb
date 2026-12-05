@@ -278,5 +278,6 @@
   "nativeDashboardsLibraryButton": "Botón de la biblioteca musical",
   "nativeDashboardsArtwork": "Carátula",
   "nativeDashboardsArtworkSquare": "Cuadrada",
-  "nativeDashboardsArtworkBackground": "Fondo"
+  "nativeDashboardsArtworkBackground": "Fondo",
+  "nativeDashboardsFitContent": "Ajustar al contenido"
 }
