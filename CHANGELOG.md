@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Each kiosk picks and the count of other kiosks with their own value, for native dashboard card settings in a fleet, and Created on in the remote editor's Viewport menu, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
+
 - Add the Native dashboard kind of Compass view and its hint, and a Cover card's Opens setting with To the left, To the right, To both sides, Upward and Downward, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
 
 - Add UI scale and Text scale under a new Sizing group, and the description of the User Interface page that replaces Theme, in Settings > Native Dashboards, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
