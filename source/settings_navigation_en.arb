@@ -3253,5 +3253,44 @@
         "Native dashboard editor"
       ]
     }
+  },
+  "nativeDashboardsArtwork": "Artwork",
+  "@nativeDashboardsArtwork": {
+    "context": "Native Dashboards:Editor",
+    "description": "Setting of the Mini media player card: how it shows the playing track's artwork, Square or Background.",
+    "x-locations": {
+      "device": [
+        "Native dashboard in edit mode"
+      ],
+      "remoteAdmin": [
+        "Native dashboard editor"
+      ]
+    }
+  },
+  "nativeDashboardsArtworkSquare": "Square",
+  "@nativeDashboardsArtworkSquare": {
+    "context": "Native Dashboards:Editor",
+    "description": "Value of the Mini media player card's Artwork: a square picture beside the track's title.",
+    "x-locations": {
+      "device": [
+        "Native dashboard in edit mode"
+      ],
+      "remoteAdmin": [
+        "Native dashboard editor"
+      ]
+    }
+  },
+  "nativeDashboardsArtworkBackground": "Background",
+  "@nativeDashboardsArtworkBackground": {
+    "context": "Native Dashboards:Editor",
+    "description": "Value of the Mini media player card's Artwork: the picture fills the whole card behind its words and controls.",
+    "x-locations": {
+      "device": [
+        "Native dashboard in edit mode"
+      ],
+      "remoteAdmin": [
+        "Native dashboard editor"
+      ]
+    }
   }
 }
