@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Reword the native dashboard editor's Discard confirmation to say it reverts every change made in the edit session, and remove Discard changes and Saved, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
+
 - Add Discard changes, its confirmation and Saved, for the native dashboard editor on the kiosk and in the remote admin, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
 
 - Remove Each kiosk picks and the count of other kiosks with their own value from every language. The app no longer shows them.
