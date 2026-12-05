@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Default ({action}), Run and Press, which name what a native dashboard card's Tap and Hold do by default, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
+
 - Add Open on the kiosk to the remote admin's native dashboard menu, Move to previous and Move to next for a card in edit mode, and Kiosk Satellite action for a card's Tap and Hold, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
 
 - Add Include native dashboards to fleet profiles and the native dashboard messages for a fleet that shares them (shared with the fleet, leader not reachable, changed elsewhere and refused), in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
