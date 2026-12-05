@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Discard changes, its confirmation and Saved, for the native dashboard editor on the kiosk and in the remote admin, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
+
 - Remove Each kiosk picks and the count of other kiosks with their own value from every language. The app no longer shows them.
 
 - Reword the note above a fleet member's native dashboard list to say changes are saved on the fleet leader first, without its name, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
