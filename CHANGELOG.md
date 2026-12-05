@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Replace the native dashboard Thermostat card's Dial and Compact styles with a Compact style switch, and add Dropdown and Modes for its mode features, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The app no longer shows Dial and Compact. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
+
 - Add the native dashboard Light card's buttons and the Thermostat card's fan, swing, horizontal swing and preset mode features and its Dial and Compact styles, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
 
 - Shorten the Overview's status for a native start dashboard to Watching N entities and Connecting: add Connecting and remove the three Native dashboard texts from every language. The app no longer shows them. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
