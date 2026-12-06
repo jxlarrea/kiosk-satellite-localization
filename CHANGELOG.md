@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the Native Dashboards page's introduction, the steps of the Start from template wizard (Name the dashboard, After creating the dashboard:, Set as default dashboard and Edit dashboard), Set as default in the dashboard menu with its message and the error when Compass has no free spot, and the message the remote admin shows after opening a dashboard on the kiosk, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian, and remove Open on the kiosk from every language. A click on a dashboard opens it on the kiosk now and the app no longer shows that menu item. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
+
 - Add the built-in dashboard templates for a tablet (1920x1080), a small screen (1280x800) and an extra small screen (960x480), with what each one has, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian, and remove Home and its description from every language. The app no longer offers a single Home template. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
 
 - Add Built-in and Plugins, the headings of the Start from template picker, and the line naming the plugin that offers a template, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
