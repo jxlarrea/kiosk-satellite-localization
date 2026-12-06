@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the notice for plugins without code, shown on the review before installing one in place of the warning that plugins run code, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
+
 - Add the native dashboard Markdown and Template cards in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian: their names and descriptions in the card picker, Content, Primary info, Badge icon, Badge color, Show card background and Wrap secondary info. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
 
 - Rename the native dashboard theme to skin, the word Voice Satellite skins already use, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian: Skin, the Native Dashboards summary, the User Interface page summary and the help of Play tap sounds and Background. The theme strings they replace are removed from every language, and theme now means only light and dark. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
