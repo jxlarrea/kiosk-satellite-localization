@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Show artwork as background, the Mini media player card's new artwork switch, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian, and remove the card's Artwork setting with its Square and Background choices from every language. The app no longer shows them. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
+
 - Add Show full screen button and Full screen, for the native dashboard Camera card's full screen button, and the message the remote admin's native dashboard editor shows when Discard is not available because the dashboard was also changed elsewhere, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
 
 - Remove the camera view page's title and its "cannot play" streams, "could not start this stream" and "stream missing from Go2RTC" statuses from every language. The camera view plays natively now and the app no longer shows them.
