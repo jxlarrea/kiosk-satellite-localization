@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Export as file and Import from file for native dashboards, with the questions whether a file keeps its entity IDs and whether an import uses them or picks from this home, and their messages, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
+
 - Reword the Native Dashboards page's introduction in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian: native dashboards are drawn directly by Kiosk Satellite, not by Android. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
 
 - Add the Native Dashboards page's introduction, the steps of the Start from template wizard (Name the dashboard, After creating the dashboard:, Set as default dashboard and Edit dashboard), Set as default in the dashboard menu with its message and the error when Compass has no free spot, and the message the remote admin shows after opening a dashboard on the kiosk, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian, and remove Open on the kiosk from every language. A click on a dashboard opens it on the kiosk now and the app no longer shows that menu item. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.

@@ -339,5 +339,20 @@
   "nativeDashboardsDefaultSet": "{name} jest teraz domyślnym pulpitem.",
   "nativeDashboardsCompassFull": "Compass nie ma wolnego miejsca na pulpit. Najpierw usuń widok z jego układu.",
   "nativeDashboardsOpenedTitle": "Otwarto na kiosku",
-  "nativeDashboardsOpenedText": "{name} jest teraz wyświetlany na kiosku."
+  "nativeDashboardsOpenedText": "{name} jest teraz wyświetlany na kiosku.",
+  "nativeDashboardsImport": "Importuj z pliku",
+  "nativeDashboardsImportHint": "Pulpit, który ktoś wyeksportował do pliku.",
+  "nativeDashboardsExport": "Eksportuj do pliku",
+  "nativeDashboardsExportTitle": "Dołączyć identyfikatory encji?",
+  "nativeDashboardsExportText": "Dołącz je, aby przywrócić ten pulpit bez zmian, na własnych kioskach lub z kopii zapasowej. Pomiń je, aby go udostępnić. Każda karta podaje wtedy tylko, jakiego rodzaju encji potrzebuje, a osoba, która go importuje, uzupełnia ją encjami ze swojego domu. Wpisane przez ciebie nazwy i nagłówki zostają w pliku w obu przypadkach.",
+  "nativeDashboardsExportInclude": "Dołącz",
+  "nativeDashboardsExportLeaveOut": "Pomiń",
+  "nativeDashboardsExported": "Pulpit wyeksportowany",
+  "nativeDashboardsImportTitle": "Użyć identyfikatorów encji z pliku?",
+  "nativeDashboardsImportText": "Użyj ich dla pulpitu z tego domu. Wybierz z tego domu, aby uzupełnić jego karty własnymi encjami.",
+  "nativeDashboardsImportUse": "Użyj ich",
+  "nativeDashboardsImportPick": "Wybierz z tego domu",
+  "nativeDashboardsImportBadFile": "Ten plik nie jest pulpitem Kiosk Satellite.",
+  "nativeDashboardsImportNewerFile": "Ten pulpit pochodzi z nowszej wersji Kiosk Satellite. Zaktualizuj aplikację, aby go zaimportować.",
+  "nativeDashboardsImportMissingPlugins": "Niektóre karty wymagają niezainstalowanych wtyczek: {plugins}"
 }
