@@ -236,7 +236,6 @@
   "nativeDashboardsColumns": "Columnas",
   "nativeDashboardsFromTemplate": "Empezar desde una plantilla",
   "nativeDashboardsFromTemplateHint": "Con tus entidades de Home Assistant, organizado para esta pantalla.",
-  "nativeDashboardsTemplateHome": "Inicio",
   "nativeDashboardsTemplateScenes": "Escenas",
   "nativeDashboardsNewHint": "Crea un panel nativo nuevo y vacío.",
   "nativeDashboardsLightExtraButton": "Botón adicional",
@@ -323,5 +322,6 @@
   "nativeDashboardsHomeTemplateHint": "Resumen, luces por habitación y clima.",
   "nativeDashboardsUseTemplateSkin": "¿Usar el estilo {skin}?",
   "nativeDashboardsUseTemplateSkinText": "Este panel está hecho para él. El estilo se aplica a todos los paneles nativos.",
-  "nativeDashboardsUseSkin": "Usar estilo"
+  "nativeDashboardsUseSkin": "Usar estilo",
+  "nativeDashboardsHomeTemplate": "Inicio"
 }

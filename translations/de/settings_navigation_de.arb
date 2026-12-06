@@ -236,7 +236,6 @@
   "nativeDashboardsColumns": "Spalten",
   "nativeDashboardsFromTemplate": "Mit einer Vorlage beginnen",
   "nativeDashboardsFromTemplateHint": "Mit deinen Entitäten aus Home Assistant, für diesen Bildschirm angeordnet.",
-  "nativeDashboardsTemplateHome": "Start",
   "nativeDashboardsTemplateScenes": "Szenen",
   "nativeDashboardsNewHint": "Ein neues, leeres natives Dashboard erstellen.",
   "nativeDashboardsLightExtraButton": "Zusätzliche Taste",
@@ -323,5 +322,6 @@
   "nativeDashboardsHomeTemplateHint": "Übersicht, Licht nach Raum und Klima.",
   "nativeDashboardsUseTemplateSkin": "Design {skin} verwenden?",
   "nativeDashboardsUseTemplateSkinText": "Dieses Dashboard ist dafür gemacht. Das Design gilt für alle nativen Dashboards.",
-  "nativeDashboardsUseSkin": "Design verwenden"
+  "nativeDashboardsUseSkin": "Design verwenden",
+  "nativeDashboardsHomeTemplate": "Start"
 }

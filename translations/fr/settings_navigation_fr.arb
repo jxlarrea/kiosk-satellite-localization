@@ -236,7 +236,6 @@
   "nativeDashboardsColumns": "Colonnes",
   "nativeDashboardsFromTemplate": "Partir d'un modèle",
   "nativeDashboardsFromTemplateHint": "Rempli avec vos entités Home Assistant, disposé pour cet écran.",
-  "nativeDashboardsTemplateHome": "Accueil",
   "nativeDashboardsTemplateScenes": "Scènes",
   "nativeDashboardsNewHint": "Créer un tableau de bord natif vide.",
   "nativeDashboardsLightExtraButton": "Bouton supplémentaire",
@@ -323,5 +322,6 @@
   "nativeDashboardsHomeTemplateHint": "Vue d'ensemble, éclairage par pièce et climat.",
   "nativeDashboardsUseTemplateSkin": "Utiliser l'habillage {skin} ?",
   "nativeDashboardsUseTemplateSkinText": "Ce tableau de bord est conçu pour lui. L'habillage s'applique à tous les tableaux de bord natifs.",
-  "nativeDashboardsUseSkin": "Utiliser l'habillage"
+  "nativeDashboardsUseSkin": "Utiliser l'habillage",
+  "nativeDashboardsHomeTemplate": "Accueil"
 }

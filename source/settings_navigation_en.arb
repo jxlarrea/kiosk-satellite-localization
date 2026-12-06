@@ -2784,17 +2784,6 @@
       "remoteAdmin": []
     }
   },
-  "nativeDashboardsTemplateHome": "Home",
-  "@nativeDashboardsTemplateHome": {
-    "context": "Native Dashboards:Dashboards",
-    "description": "Name of the built-in template in the Start from template picker, on the device and in the remote admin.",
-    "x-locations": {
-      "device": [
-        "Settings > Native Dashboards"
-      ],
-      "remoteAdmin": []
-    }
-  },
   "nativeDashboardsTemplateScenes": "Scenes",
   "@nativeDashboardsTemplateScenes": {
     "context": "Native Dashboards:Dashboards",
@@ -3904,6 +3893,19 @@
   "@nativeDashboardsUseSkin": {
     "context": "Native Dashboards:Dashboards",
     "description": "Button that switches the Skin setting to the skin a new dashboard's template is made for.",
+    "x-locations": {
+      "device": [
+        "Settings > Native Dashboards"
+      ],
+      "remoteAdmin": [
+        "Native Dashboards"
+      ]
+    }
+  },
+  "nativeDashboardsHomeTemplate": "Home",
+  "@nativeDashboardsHomeTemplate": {
+    "context": "Native Dashboards:Dashboards",
+    "description": "Name of the built-in template in the Start from template picker, on the device and in the remote admin.",
     "x-locations": {
       "device": [
         "Settings > Native Dashboards"

@@ -236,7 +236,6 @@
   "nativeDashboardsColumns": "Стовпці",
   "nativeDashboardsFromTemplate": "Почати із шаблону",
   "nativeDashboardsFromTemplateHint": "З вашими сутностями Home Assistant, розташованими для цього екрана.",
-  "nativeDashboardsTemplateHome": "Головна",
   "nativeDashboardsTemplateScenes": "Сцени",
   "nativeDashboardsNewHint": "Створити нову порожню нативну панель керування.",
   "nativeDashboardsLightExtraButton": "Додаткова кнопка",
@@ -323,5 +322,6 @@
   "nativeDashboardsHomeTemplateHint": "Огляд, світло за кімнатами та клімат.",
   "nativeDashboardsUseTemplateSkin": "Використати оформлення {skin}?",
   "nativeDashboardsUseTemplateSkinText": "Цю панель керування створено для нього. Оформлення застосовується до всіх нативних панелей керування.",
-  "nativeDashboardsUseSkin": "Використати оформлення"
+  "nativeDashboardsUseSkin": "Використати оформлення",
+  "nativeDashboardsHomeTemplate": "Головна"
 }

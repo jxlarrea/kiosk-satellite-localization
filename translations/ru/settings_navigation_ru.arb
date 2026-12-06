@@ -236,7 +236,6 @@
   "nativeDashboardsColumns": "Столбцы",
   "nativeDashboardsFromTemplate": "Начать с шаблона",
   "nativeDashboardsFromTemplateHint": "С вашими сущностями Home Assistant, расположенными для этого экрана.",
-  "nativeDashboardsTemplateHome": "Главная",
   "nativeDashboardsTemplateScenes": "Сцены",
   "nativeDashboardsNewHint": "Создать новую пустую нативную панель.",
   "nativeDashboardsLightExtraButton": "Дополнительная кнопка",
@@ -323,5 +322,6 @@
   "nativeDashboardsHomeTemplateHint": "Обзор, свет по комнатам и климат.",
   "nativeDashboardsUseTemplateSkin": "Использовать облик {skin}?",
   "nativeDashboardsUseTemplateSkinText": "Эта панель создана для него. Облик применяется ко всем нативным панелям.",
-  "nativeDashboardsUseSkin": "Использовать облик"
+  "nativeDashboardsUseSkin": "Использовать облик",
+  "nativeDashboardsHomeTemplate": "Главная"
 }

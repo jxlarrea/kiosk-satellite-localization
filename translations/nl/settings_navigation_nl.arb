@@ -236,7 +236,6 @@
   "nativeDashboardsColumns": "Kolommen",
   "nativeDashboardsFromTemplate": "Beginnen met een sjabloon",
   "nativeDashboardsFromTemplateHint": "Gevuld met je entiteiten uit Home Assistant, ingedeeld voor dit scherm.",
-  "nativeDashboardsTemplateHome": "Thuis",
   "nativeDashboardsTemplateScenes": "Scènes",
   "nativeDashboardsNewHint": "Een nieuw, leeg native dashboard maken.",
   "nativeDashboardsLightExtraButton": "Extra knop",
@@ -323,5 +322,6 @@
   "nativeDashboardsHomeTemplateHint": "Overzicht, lampen per ruimte en klimaat.",
   "nativeDashboardsUseTemplateSkin": "Vormgeving {skin} gebruiken?",
   "nativeDashboardsUseTemplateSkinText": "Dit dashboard is ervoor gemaakt. De vormgeving geldt voor alle native dashboards.",
-  "nativeDashboardsUseSkin": "Vormgeving gebruiken"
+  "nativeDashboardsUseSkin": "Vormgeving gebruiken",
+  "nativeDashboardsHomeTemplate": "Thuis"
 }

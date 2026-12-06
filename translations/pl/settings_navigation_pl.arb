@@ -236,7 +236,6 @@
   "nativeDashboardsColumns": "Kolumny",
   "nativeDashboardsFromTemplate": "Zacznij od szablonu",
   "nativeDashboardsFromTemplateHint": "Z twoimi encjami z Home Assistant, ułożony dla tego ekranu.",
-  "nativeDashboardsTemplateHome": "Start",
   "nativeDashboardsTemplateScenes": "Sceny",
   "nativeDashboardsNewHint": "Utwórz nowy, pusty natywny pulpit.",
   "nativeDashboardsLightExtraButton": "Dodatkowy przycisk",
@@ -323,5 +322,6 @@
   "nativeDashboardsHomeTemplateHint": "Przegląd, światła według pomieszczeń i klimat.",
   "nativeDashboardsUseTemplateSkin": "Użyć skórki {skin}?",
   "nativeDashboardsUseTemplateSkinText": "Ten pulpit jest do niej przygotowany. Skórka dotyczy wszystkich natywnych pulpitów.",
-  "nativeDashboardsUseSkin": "Użyj skórki"
+  "nativeDashboardsUseSkin": "Użyj skórki",
+  "nativeDashboardsHomeTemplate": "Start"
 }

@@ -236,7 +236,6 @@
   "nativeDashboardsColumns": "Colonne",
   "nativeDashboardsFromTemplate": "Inizia da un modello",
   "nativeDashboardsFromTemplateHint": "Con le tue entità di Home Assistant, disposte per questo schermo.",
-  "nativeDashboardsTemplateHome": "Home",
   "nativeDashboardsTemplateScenes": "Scene",
   "nativeDashboardsNewHint": "Crea una nuova plancia nativa vuota.",
   "nativeDashboardsLightExtraButton": "Pulsante aggiuntivo",
@@ -323,5 +322,6 @@
   "nativeDashboardsHomeTemplateHint": "Panoramica, luci per stanza e clima.",
   "nativeDashboardsUseTemplateSkin": "Usare lo stile {skin}?",
   "nativeDashboardsUseTemplateSkinText": "Questa plancia è fatta per questo stile. Lo stile vale per tutte le plance native.",
-  "nativeDashboardsUseSkin": "Usa lo stile"
+  "nativeDashboardsUseSkin": "Usa lo stile",
+  "nativeDashboardsHomeTemplate": "Home"
 }
