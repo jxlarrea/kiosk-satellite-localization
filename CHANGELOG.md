@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the built-in dashboard templates for a tablet (1920x1080), a small screen (1280x800) and an extra small screen (960x480), with what each one has, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian, and remove Home and its description from every language. The app no longer offers a single Home template. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
+
 - Add Built-in and Plugins, the headings of the Start from template picker, and the line naming the plugin that offers a template, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
 
 - Add the Start from template picker, the built-in Home template's description and the question whether to use the skin a plugin's template is made for, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian, and remove the template's Devices, Climate, Lights, Covers, Entrances, Switches, Sensors and Temperature words from every language. The built-in template is written in English now and the app no longer shows them. Home, now the name of the built-in template in the picker, keeps each language's text under a new id. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
