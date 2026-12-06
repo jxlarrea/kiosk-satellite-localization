@@ -2773,17 +2773,6 @@
       "remoteAdmin": []
     }
   },
-  "nativeDashboardsFromTemplateHint": "Filled with your Home Assistant entities, laid out for this screen.",
-  "@nativeDashboardsFromTemplateHint": {
-    "context": "Native Dashboards:Dashboards",
-    "description": "Second line of the Start from template row.",
-    "x-locations": {
-      "device": [
-        "Settings > Native Dashboards"
-      ],
-      "remoteAdmin": []
-    }
-  },
   "nativeDashboardsTemplateScenes": "Scenes",
   "@nativeDashboardsTemplateScenes": {
     "context": "Native Dashboards:Dashboards",
@@ -4150,19 +4139,6 @@
       ]
     }
   },
-  "nativeDashboardsImportHint": "A dashboard someone exported as a file.",
-  "@nativeDashboardsImportHint": {
-    "context": "Native Dashboards:Dashboards",
-    "description": "Second line of the Import from file row.",
-    "x-locations": {
-      "device": [
-        "Settings > Native Dashboards"
-      ],
-      "remoteAdmin": [
-        "Native Dashboards"
-      ]
-    }
-  },
   "nativeDashboardsExport": "Export as file",
   "@nativeDashboardsExport": {
     "context": "Native Dashboards:Dashboards",
@@ -4336,6 +4312,30 @@
         "type": "String",
         "example": "wall-panels"
       }
+    }
+  },
+  "nativeDashboardsFromTemplateEntitiesHint": "Using your Home Assistant entities and adapted to the screen.",
+  "@nativeDashboardsFromTemplateEntitiesHint": {
+    "context": "Native Dashboards:Dashboards",
+    "description": "Second line of the Start from template row.",
+    "x-locations": {
+      "device": [
+        "Settings > Native Dashboards"
+      ],
+      "remoteAdmin": []
+    }
+  },
+  "nativeDashboardsImportFileHint": "Upload a previously exported dashboard.",
+  "@nativeDashboardsImportFileHint": {
+    "context": "Native Dashboards:Dashboards",
+    "description": "Second line of the Import from file row.",
+    "x-locations": {
+      "device": [
+        "Settings > Native Dashboards"
+      ],
+      "remoteAdmin": [
+        "Native Dashboards"
+      ]
     }
   }
 }

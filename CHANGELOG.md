@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Reword the second lines of Start from template (using your Home Assistant entities and adapted to the screen) and Import from file (upload a previously exported dashboard) in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
+
 - Add Export as file and Import from file for native dashboards, with the questions whether a file keeps its entity IDs and whether an import uses them or picks from this home, and their messages, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
 
 - Reword the Native Dashboards page's introduction in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian: native dashboards are drawn directly by Kiosk Satellite, not by Android. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.

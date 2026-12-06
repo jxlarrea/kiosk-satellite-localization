@@ -235,7 +235,6 @@
   "nativeDashboardsBadgesHint": "Petites pastilles avec l'icône et l'état d'entités, conçues pour un en-tête.",
   "nativeDashboardsColumns": "Colonnes",
   "nativeDashboardsFromTemplate": "Partir d'un modèle",
-  "nativeDashboardsFromTemplateHint": "Rempli avec vos entités Home Assistant, disposé pour cet écran.",
   "nativeDashboardsTemplateScenes": "Scènes",
   "nativeDashboardsNewHint": "Créer un tableau de bord natif vide.",
   "nativeDashboardsLightExtraButton": "Bouton supplémentaire",
@@ -341,7 +340,6 @@
   "nativeDashboardsOpenedTitle": "Ouvert sur le kiosque",
   "nativeDashboardsOpenedText": "{name} s'affiche maintenant sur le kiosque.",
   "nativeDashboardsImport": "Importer depuis un fichier",
-  "nativeDashboardsImportHint": "Un tableau de bord que quelqu'un a exporté en fichier.",
   "nativeDashboardsExport": "Exporter en fichier",
   "nativeDashboardsExportTitle": "Inclure les ID d'entité ?",
   "nativeDashboardsExportText": "Incluez-les pour retrouver ce tableau de bord tel quel, sur vos propres kiosques ou depuis une sauvegarde. Laissez-les de côté pour le partager. Chaque carte indique alors seulement le type d'entité dont elle a besoin, et la personne qui l'importe la remplit avec sa propre maison. Les noms et titres que vous avez saisis restent dans le fichier dans les deux cas.",
@@ -354,5 +352,7 @@
   "nativeDashboardsImportPick": "Choisir depuis cette maison",
   "nativeDashboardsImportBadFile": "Ce fichier n'est pas un tableau de bord Kiosk Satellite.",
   "nativeDashboardsImportNewerFile": "Ce tableau de bord vient d'une version plus récente de Kiosk Satellite. Mettez l'application à jour pour l'importer.",
-  "nativeDashboardsImportMissingPlugins": "Certaines cartes ont besoin de plugins qui ne sont pas installés : {plugins}"
+  "nativeDashboardsImportMissingPlugins": "Certaines cartes ont besoin de plugins qui ne sont pas installés : {plugins}",
+  "nativeDashboardsFromTemplateEntitiesHint": "Avec vos entités Home Assistant et adapté à l'écran.",
+  "nativeDashboardsImportFileHint": "Téléverser un tableau de bord exporté auparavant."
 }

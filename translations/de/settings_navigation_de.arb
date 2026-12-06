@@ -235,7 +235,6 @@
   "nativeDashboardsBadgesHint": "Kleine Chips mit Symbol und Zustand von Entitäten, gemacht für eine Kopfzeile.",
   "nativeDashboardsColumns": "Spalten",
   "nativeDashboardsFromTemplate": "Mit einer Vorlage beginnen",
-  "nativeDashboardsFromTemplateHint": "Mit deinen Entitäten aus Home Assistant, für diesen Bildschirm angeordnet.",
   "nativeDashboardsTemplateScenes": "Szenen",
   "nativeDashboardsNewHint": "Ein neues, leeres natives Dashboard erstellen.",
   "nativeDashboardsLightExtraButton": "Zusätzliche Taste",
@@ -341,7 +340,6 @@
   "nativeDashboardsOpenedTitle": "Auf dem Kiosk geöffnet",
   "nativeDashboardsOpenedText": "{name} wird jetzt auf dem Kiosk angezeigt.",
   "nativeDashboardsImport": "Aus Datei importieren",
-  "nativeDashboardsImportHint": "Ein Dashboard, das jemand als Datei exportiert hat.",
   "nativeDashboardsExport": "Als Datei exportieren",
   "nativeDashboardsExportTitle": "Entitäts-IDs einschließen?",
   "nativeDashboardsExportText": "Schließe sie ein, um dieses Dashboard unverändert zurückzuholen, auf deinen eigenen Kiosks oder aus einer Sicherung. Lass sie weg, um es zu teilen. Jede Karte sagt dann nur, welche Art von Entität sie braucht, und wer es importiert, füllt sie mit dem eigenen Zuhause. Namen und Überschriften, die du eingegeben hast, bleiben in beiden Fällen in der Datei.",
@@ -354,5 +352,7 @@
   "nativeDashboardsImportPick": "Aus diesem Zuhause wählen",
   "nativeDashboardsImportBadFile": "Diese Datei ist kein Kiosk Satellite Dashboard.",
   "nativeDashboardsImportNewerFile": "Dieses Dashboard stammt aus einer neueren Version von Kiosk Satellite. Aktualisiere die App, um es zu importieren.",
-  "nativeDashboardsImportMissingPlugins": "Einige Karten brauchen Plugins, die nicht installiert sind: {plugins}"
+  "nativeDashboardsImportMissingPlugins": "Einige Karten brauchen Plugins, die nicht installiert sind: {plugins}",
+  "nativeDashboardsFromTemplateEntitiesHint": "Mit deinen Entitäten aus Home Assistant und an den Bildschirm angepasst.",
+  "nativeDashboardsImportFileHint": "Ein zuvor exportiertes Dashboard hochladen."
 }
