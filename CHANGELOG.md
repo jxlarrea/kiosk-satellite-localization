@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the new native dashboard editor settings: Line color, Colors by value with Add color, Points per hour, Each point shows with Highest, Lowest, First and Last, and State size for the Mini graph card, Aspect ratio for the Camera card and Icon size for the Navigation card, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
+
 - Add Min and max and Average, the Show choices of a native dashboard Mini graph card that turn on its lowest, highest and average readings, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
 
 - Add Min, Avg and Max, the labels of a native dashboard Mini graph card's lowest, average and highest readings, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
