@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Refresh image, the native dashboards' setting that fetches an Image URL background again every few minutes, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
+
 - Add the native dashboard Gauge card, its description, its Classic, Ring and Bar styles, Needle and Unit, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
 
 - Add the native dashboard Stack card, its description, Show as one card and Cards, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
