@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Reword Move left and Move right in a native dashboard's View settings as Move view left and Move view right, as Home Assistant names them, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian, and remove the old texts from every language.
+
 - Add the note a native dashboard card's more info dialog shows when it could not be drawn (this could not be shown, tap to close) in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
 
 - Reword the second lines of Start from template (using your Home Assistant entities and adapted to the screen) and Import from file (upload a previously exported dashboard) in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
