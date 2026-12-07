@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add View order, the list of a native dashboard's views that View settings reorders by dragging, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian, and remove Move view left and Move view right from every language. The app no longer shows them.
+
 - Reword Move left and Move right in a native dashboard's View settings as Move view left and Move view right, as Home Assistant names them, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian, and remove the old texts from every language.
 
 - Add the note a native dashboard card's more info dialog shows when it could not be drawn (this could not be shown, tap to close) in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
