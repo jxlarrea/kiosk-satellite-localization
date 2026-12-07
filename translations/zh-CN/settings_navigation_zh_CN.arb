@@ -89,6 +89,8 @@
   "nativeDashboardsMargins": "边距",
   "nativeDashboardsMarginTop": "上",
   "nativeDashboardsMarginLeft": "左",
+  "nativeDashboardsGraphExtrema": "最低和最高",
+  "nativeDashboardsGraphAverageShown": "平均值",
   "nativeDashboardsGraphMin": "最低",
   "nativeDashboardsGraphAverage": "平均",
   "nativeDashboardsGraphMax": "最高",

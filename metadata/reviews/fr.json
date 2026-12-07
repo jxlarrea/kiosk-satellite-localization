@@ -34674,5 +34674,17 @@
     "translation": "dea79332147ffe1fb2a81cf9a5bdf0066ddcc625699996ede0ce140e5cb004b1",
     "author": "Xavier Larrea",
     "ownerAuthored": true
+  },
+  "nativeDashboardsGraphAverageShown": {
+    "source": "422067a9277de25e321e063a1faf5626ce1a3e0d0d48da4106ead9d2bb1186f1",
+    "translation": "2aefe19b768a574b40efcc7f471f8e9d3b7194448af4759e355bb7dc494c89d8",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "nativeDashboardsGraphExtrema": {
+    "source": "fede46c1ea37dae5d389536f5eef39d776c72f8fe0c1001bc3c418e966538a6b",
+    "translation": "86b9632e85a541b7b02bbe37de3a0e6628e9669ac0f8ad7ba8884cf8bf44707f",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
   }
 }

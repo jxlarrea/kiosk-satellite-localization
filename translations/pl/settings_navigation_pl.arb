@@ -89,6 +89,8 @@
   "nativeDashboardsMargins": "Marginesy",
   "nativeDashboardsMarginTop": "Górny",
   "nativeDashboardsMarginLeft": "Lewy",
+  "nativeDashboardsGraphExtrema": "Min. i maks.",
+  "nativeDashboardsGraphAverageShown": "Średnia",
   "nativeDashboardsGraphMin": "Min",
   "nativeDashboardsGraphAverage": "Śr.",
   "nativeDashboardsGraphMax": "Maks",

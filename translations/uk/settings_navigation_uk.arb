@@ -89,6 +89,8 @@
   "nativeDashboardsMargins": "Відступи",
   "nativeDashboardsMarginTop": "Зверху",
   "nativeDashboardsMarginLeft": "Зліва",
+  "nativeDashboardsGraphExtrema": "Мін. і макс.",
+  "nativeDashboardsGraphAverageShown": "Середнє",
   "nativeDashboardsGraphMin": "Мін",
   "nativeDashboardsGraphAverage": "Сер",
   "nativeDashboardsGraphMax": "Макс",

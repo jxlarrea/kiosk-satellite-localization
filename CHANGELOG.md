@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Min and max and Average, the Show choices of a native dashboard Mini graph card that turn on its lowest, highest and average readings, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
+
 - Add Min, Avg and Max, the labels of a native dashboard Mini graph card's lowest, average and highest readings, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
 
 - Add Features position and Inline, the Tile card setting that puts a feature such as a brightness slider beside the tile's name, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
