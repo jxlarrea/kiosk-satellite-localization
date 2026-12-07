@@ -4,6 +4,18 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the note a native dashboard card's more info dialog shows when it could not be drawn (this could not be shown, tap to close) in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
+
+- Reword the second lines of Start from template (using your Home Assistant entities and adapted to the screen) and Import from file (upload a previously exported dashboard) in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
+
+- Add Export as file and Import from file for native dashboards, with the questions whether a file keeps its entity IDs and whether an import uses them or picks from this home, and their messages, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
+
+- Reword the Native Dashboards page's introduction in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian: native dashboards are drawn directly by Kiosk Satellite, not by Android. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
+
+- Add the Native Dashboards page's introduction, the steps of the Start from template wizard (Name the dashboard, After creating the dashboard:, Set as default dashboard and Edit dashboard), Set as default in the dashboard menu with its message and the error when Compass has no free spot, and the message the remote admin shows after opening a dashboard on the kiosk, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian, and remove Open on the kiosk from every language. A click on a dashboard opens it on the kiosk now and the app no longer shows that menu item. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
+
+- Add the built-in dashboard templates for a tablet (1920x1080), a small screen (1280x800) and an extra small screen (960x480), with what each one has, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian, and remove Home and its description from every language. The app no longer offers a single Home template. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
+
 - Add Built-in and Plugins, the headings of the Start from template picker, and the line naming the plugin that offers a template, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
 
 - Add the Start from template picker, the built-in Home template's description and the question whether to use the skin a plugin's template is made for, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian, and remove the template's Devices, Climate, Lights, Covers, Entrances, Switches, Sensors and Temperature words from every language. The built-in template is written in English now and the app no longer shows them. Home, now the name of the built-in template in the picker, keeps each language's text under a new id. The German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian texts are owner additions.
