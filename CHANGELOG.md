@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the note under the native dashboard editor's Custom viewport size that sizes are in logical pixels, with the kiosk's own size and screen pixels, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
+
 - Add Refresh image, the native dashboards' setting that fetches an Image URL background again every few minutes, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
 
 - Add the native dashboard Gauge card, its description, its Classic, Ring and Bar styles, Needle and Unit, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
