@@ -24,7 +24,7 @@
   "voiceCacheCount": "Đã xóa {count}",
   "voiceVerySensitive": "Rất nhạy",
   "voiceWakeWordPreferFp32Title": "Ưu tiên mô hình vsWakeWord fp32",
-  "voiceWakeWordPreferFp32Description": "Sử dụng mô hình fp32 thay vì phiên bản int8 nhỏ hơn. Tăng thêm 10–30% mức sử dụng CPU khi lắng nghe để tránh sai lệch độ tin cậy khoảng 2%.",
+  "voiceWakeWordPreferFp32Description": "Sử dụng mô hình fp32 thay vì phiên bản int8 nhỏ hơn. Tăng thêm 10-30% mức sử dụng CPU khi lắng nghe để tránh sai lệch độ tin cậy khoảng 2%.",
   "voiceWakeWordResumeTimeoutSecondsTitle": "Thời gian chờ tiếp tục lắng nghe (giây)",
   "voiceWakeWordResumeTimeoutSecondsDescription": "Tự phục hồi: tiếp tục lắng nghe nếu trang không bao giờ gọi setWakeWordActive(true) sau khi chuyển giao. Sẽ chờ trong khi lượt thoại vẫn đang truyền phát âm thanh nên một lượt nói dài không bao giờ bị cắt ngang.",
   "voiceSlightlySensitive": "Hơi nhạy",
