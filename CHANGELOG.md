@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Features position and Inline, the Tile card setting that puts a feature such as a brightness slider beside the tile's name, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
+
 - Add the message the remote admin shows when a dashboard cannot be opened on the kiosk because the kiosk's own dashboard editor is open, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
 
 - Add View order, the list of a native dashboard's views that View settings reorders by dragging, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian, and remove Move view left and Move view right from every language. The app no longer shows them.
