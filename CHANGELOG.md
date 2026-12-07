@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the native dashboard Gauge card, its description, its Classic, Ring and Bar styles, Needle and Unit, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
+
 - Add the native dashboard Stack card, its description, Show as one card and Cards, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
 
 - Add the new native dashboard editor settings: Line color, Colors by value with Add color, Points per hour, Each point shows with Highest, Lowest, First and Last, and State size for the Mini graph card, Aspect ratio for the Camera card and Icon size for the Navigation card, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
