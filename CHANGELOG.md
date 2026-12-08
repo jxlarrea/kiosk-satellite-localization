@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the native dashboard Map card, its description and settings (Map style, Tile URL, Place names, Markers, Pin, Dot, GPS accuracy, Default zoom, Follow entities, Fit zones, Pan and zoom and Recenter), in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
+
 - Add Opacity, the color picker's slider for a native dashboard card color, and the Icon colors when off switch of the Entities, Glance and Badges cards, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
 
 - Add The connection was lost, shown when an intercom call ends because the other side changed network and did not come back, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
