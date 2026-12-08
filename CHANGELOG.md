@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Review again 56 native dashboard messages in Spanish, German, French, Italian, Dutch, Polish, Russian, Ukrainian and Simplified Chinese. Their screen location changed from Native dashboard editor to Native Dashboards without a new review, so the app showed them in English. The texts are unchanged.
+
 - Record the complete Vietnamese translation by Tan Tran from PR #19, with 5,496 reviewed messages. Remove 4 messages the app no longer uses. Add the 105 messages added since the PR was synced as owner additions, including the native dashboard Stack, Gauge, Map, Separator, Pill, Popup, Swipe and Tabs cards, Replace from file, Import native dashboards and the Native Dashboard screensaver.
 
 - Add Value labels and Time labels, the Mini graph's axis labels, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
