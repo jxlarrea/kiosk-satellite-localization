@@ -16,6 +16,7 @@
   "intercomPeerKey": "Khóa liên lạc nội bộ không khớp",
   "intercomNoAnswer": "Không trả lời",
   "intercomDidNotAnswer": "Không phản hồi",
+  "intercomConnectionLost": "Đã mất kết nối",
   "intercomVoiceFailed": "Kết nối thoại thất bại",
   "intercomCancelled": "Đã hủy",
   "intercomPageMic": "Trang đang chiếm quyền dùng micrô",
