@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add The connection was lost, shown when an intercom call ends because the other side changed network and did not come back, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
+
 - Add the native dashboard Swipe and Tabs cards, their descriptions and settings (Auto advance, Page dots, Default tab and Tab), in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
 
 - Rename the native dashboard Bubble card to Pill, with a new description, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The Bubble card's strings are removed from every language.
