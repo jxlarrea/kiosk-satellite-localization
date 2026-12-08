@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the native dashboard Separator, Bubble and Popup cards, their descriptions and settings (Line, Space, Line style, Solid, Dashed, Dotted, Thickness, Spacing, Switch, Slider, Slide to turn off, Sub-buttons and Close after), in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
+
 - Reword the Export configuration descriptions, on the device and in the remote admin, to say the file also holds the native dashboards, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The old descriptions are removed from every language.
 
 - Add Import native dashboards and its warning, the Import configuration option that brings a backup's native dashboards along, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
