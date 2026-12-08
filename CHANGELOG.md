@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Opacity, the color picker's slider for a native dashboard card color, and the Icon colors when off switch of the Entities, Glance and Badges cards, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
+
 - Add The connection was lost, shown when an intercom call ends because the other side changed network and did not come back, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
 
 - Add the native dashboard Swipe and Tabs cards, their descriptions and settings (Auto advance, Page dots, Default tab and Tab), in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
