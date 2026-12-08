@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Select options, the native dashboard Tile feature that picks an input select's option, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
+
 - Add Badge, the title of one badge's own settings in a native dashboard Badges card, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
 
 - Add the native dashboard Map card, its description and settings (Map style, Gray, Muted, Tile URL, Markers, Pin, Dot, GPS accuracy, Default zoom, Follow entities, Fit zones, Pan and zoom and Recenter), in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
