@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Reword the Export configuration descriptions, on the device and in the remote admin, to say the file also holds the native dashboards, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The old descriptions are removed from every language.
+
 - Add Import native dashboards and its warning, the Import configuration option that brings a backup's native dashboards along, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
 
 - Add the note under the native dashboard editor's Custom viewport size that sizes are in logical pixels, with the kiosk's own size and screen pixels, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
