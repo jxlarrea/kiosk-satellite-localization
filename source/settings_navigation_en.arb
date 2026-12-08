@@ -1484,7 +1484,7 @@
   "nativeDashboardsMapStyle": "Map style",
   "@nativeDashboardsMapStyle": {
     "context": "Native Dashboards:Editor",
-    "description": "Map card setting: which street map it draws, Auto (follows the dashboard skin), Light, Dark, Color or Custom (the user's own tile server).",
+    "description": "Map card setting: how the street map looks, Auto (light or dark as the dashboard skin), Light, Dark, Gray, Muted (softer colors) or Custom (the user's own tile server).",
     "x-locations": {
       "device": [
         "Native dashboard in edit mode"
@@ -1507,10 +1507,23 @@
       ]
     }
   },
-  "nativeDashboardsMapPlaceNames": "Place names",
-  "@nativeDashboardsMapPlaceNames": {
+  "nativeDashboardsMapGray": "Gray",
+  "@nativeDashboardsMapGray": {
     "context": "Native Dashboards:Editor",
-    "description": "Map card switch: whether the street map shows the names of streets, towns and places.",
+    "description": "Map card style: the street map in shades of gray.",
+    "x-locations": {
+      "device": [
+        "Native dashboard in edit mode"
+      ],
+      "remoteAdmin": [
+        "Native Dashboards"
+      ]
+    }
+  },
+  "nativeDashboardsMapMuted": "Muted",
+  "@nativeDashboardsMapMuted": {
+    "context": "Native Dashboards:Editor",
+    "description": "Map card style: the street map in soft, pale colors.",
     "x-locations": {
       "device": [
         "Native dashboard in edit mode"
