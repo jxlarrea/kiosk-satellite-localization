@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the native dashboard Swipe and Tabs cards, their descriptions and settings (Auto advance, Page dots, Default tab and Tab), in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
+
 - Rename the native dashboard Bubble card to Pill, with a new description, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian. The Bubble card's strings are removed from every language.
 
 - Add the native dashboard Separator, Bubble and Popup cards, their descriptions and settings (Line, Space, Line style, Solid, Dashed, Dotted, Thickness, Spacing, Switch, Slider, Slide to turn off, Sub-buttons and Close after), in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
