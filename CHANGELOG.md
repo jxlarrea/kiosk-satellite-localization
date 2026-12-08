@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Replace from file, the native dashboard menu item that replaces a dashboard with an exported file and keeps its name and link, with its confirmation and message, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
+
 - Add Show entity picture, the native dashboard Tile and Badges setting that shows a person's photo in place of the icon, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
 
 - Add Select options, the native dashboard Tile feature that picks an input select's option, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
