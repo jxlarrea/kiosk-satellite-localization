@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Show entity picture, the native dashboard Tile and Badges setting that shows a person's photo in place of the icon, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
+
 - Add Select options, the native dashboard Tile feature that picks an input select's option, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
 
 - Add Badge, the title of one badge's own settings in a native dashboard Badges card, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish and Italian.
