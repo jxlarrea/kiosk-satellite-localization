@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Ask to confirm, Question and Are you sure?, the native dashboard card action setting, its field and the dialog that asks before an action runs, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
+
 - Add Loop pages, the native dashboard Swipe card setting that goes from the last page on to the first, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
 
 - Review again 56 native dashboard messages in Spanish, German, French, Italian, Dutch, Polish, Russian, Ukrainian and Simplified Chinese. Their screen location changed from Native dashboard editor to Native Dashboards without a new review, so the app showed them in English. The texts are unchanged.
