@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Show Bluetooth and its description, the Media Player setting for a followed speaker's Bluetooth input, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
+
 - Add Wood, the name of the native dashboard skin with cards of wood on a wooden page, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
 
 - Add Ask to confirm, Question and Are you sure?, the native dashboard card action setting, its field and the dialog that asks before an action runs, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
