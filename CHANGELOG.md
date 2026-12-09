@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Colors by state, its hint and the two placeholders of a condition's Entity field, the native dashboard card setting that changes a card's colors with the state of its entity, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
+
 - Add Show Bluetooth and its description, the Media Player setting for a followed speaker's Bluetooth input, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
 
 - Add Wood, the name of the native dashboard skin with cards of wood on a wooden page, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
