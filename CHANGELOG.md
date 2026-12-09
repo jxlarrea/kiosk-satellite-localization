@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Wood, the name of the native dashboard skin with cards of wood on a wooden page, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
+
 - Add Ask to confirm, Question and Are you sure?, the native dashboard card action setting, its field and the dialog that asks before an action runs, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
 
 - Add Loop pages, the native dashboard Swipe card setting that goes from the last page on to the first, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
