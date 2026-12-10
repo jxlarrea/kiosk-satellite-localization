@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Show timers as, its description and its Full screen view and Audio only choices, the Timers setting that picks how timers show on screen, and the summaries of the Timers page's Full screen view, Pills, Shared timers and When a timer ends pages, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese. Remove Show timers as pills and its description from every language. The app no longer shows them.
+
 - Add Colors by state, its hint and the two placeholders of a condition's Entity field, the native dashboard card setting that changes a card's colors with the state of its entity, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
 
 - Add Show Bluetooth and its description, the Media Player setting for a followed speaker's Bluetooth input, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
