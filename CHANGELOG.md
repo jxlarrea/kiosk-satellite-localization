@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Dashboard settings, the native dashboard editor's panel for the whole dashboard, and its Return to view group with Return when idle, its hint and Return after, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
+
 - Add Timer input and its Keypad choice, the Timers card setting that picks how a new timer's length is set on the card, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
 
 - Add the Timers card for native dashboards, with its description in the Add card picker, its Quick timers setting and its minute and hour labels, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
