@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Timer input and its Keypad choice, the Timers card setting that picks how a new timer's length is set on the card, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
+
 - Add the Timers card for native dashboards, with its description in the Add card picker, its Quick timers setting and its minute and hour labels, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
 
 - Add Show timers as, its description and its Full screen view and Audio only choices, the Timers setting that picks how timers show on screen, and the summaries of the Timers page's Full screen view, Pills, Shared timers and When a timer ends pages, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese. Remove Show timers as pills and its description from every language. The app no longer shows them.
