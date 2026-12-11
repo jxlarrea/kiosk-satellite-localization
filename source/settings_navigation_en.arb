@@ -5059,10 +5059,10 @@
       ]
     }
   },
-  "settingsMenuNativeDashboardsSkinSummary": "Skin, haptics and tap sounds",
-  "@settingsMenuNativeDashboardsSkinSummary": {
+  "settingsMenuNativeDashboardsSummary": "Dashboards and user interface",
+  "@settingsMenuNativeDashboardsSummary": {
     "context": "Settings:Native Dashboards",
-    "description": "Second line of the Native Dashboards entry in the settings list. Skin is the look of native dashboards (Default, Glass or Notebook), the same word as for Voice Satellite skins.",
+    "description": "Second line of the Native Dashboards entry in the settings list. The page holds the list of native dashboards and their User Interface settings.",
     "x-locations": {
       "device": [
         "Settings > Native Dashboards"

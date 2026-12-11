@@ -412,7 +412,7 @@
   "nativeDashboardsDiscardChangedElsewhere": "Verwerfen ist nicht verfügbar, weil dieses Dashboard während dieser Bearbeitungssitzung auch an anderer Stelle geändert wurde.",
   "nativeDashboardsShowArtworkBackground": "Albumcover als Hintergrund anzeigen",
   "nativeDashboardsSkin": "Design",
-  "settingsMenuNativeDashboardsSkinSummary": "Design, Vibration und Tastentöne",
+  "settingsMenuNativeDashboardsSummary": "Dashboards und Benutzeroberfläche",
   "nativeDashboardsUserInterfaceSkinHint": "Design, Größe, Vibration und Tippgeräusche",
   "settingNativeDashboardsTapSoundSkinDescription": "Spielt den Tastenton des Designs bei der Verwendung von Schaltflächen, Schiebereglern und Reglern in nativen Dashboards ab.",
   "settingNativeDashboardsBackgroundSkinDescription": "Was hinter den Karten liegt: der Hintergrund des Designs, eine Farbe oder ein Bild.",

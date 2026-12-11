@@ -412,7 +412,7 @@
   "nativeDashboardsDiscardChangedElsewhere": "Scarta non è disponibile perché questa plancia è stata modificata anche altrove durante questa sessione di modifica.",
   "nativeDashboardsShowArtworkBackground": "Mostra la copertina come sfondo",
   "nativeDashboardsSkin": "Stile",
-  "settingsMenuNativeDashboardsSkinSummary": "Stile, vibrazione e suoni al tocco",
+  "settingsMenuNativeDashboardsSummary": "Plance e interfaccia utente",
   "nativeDashboardsUserInterfaceSkinHint": "Stile, dimensioni, vibrazione e suoni al tocco",
   "settingNativeDashboardsTapSoundSkinDescription": "Riproduce il suono di tocco dello stile quando si usano pulsanti, cursori e manopole nelle plance native.",
   "settingNativeDashboardsBackgroundSkinDescription": "Cosa c'è dietro le schede: lo sfondo dello stile, un colore o un'immagine.",

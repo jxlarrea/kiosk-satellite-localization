@@ -412,7 +412,7 @@
   "nativeDashboardsDiscardChangedElsewhere": "Скинути неможливо, бо цю панель також змінили в іншому місці під час цього сеансу редагування.",
   "nativeDashboardsShowArtworkBackground": "Показувати обкладинку як тло",
   "nativeDashboardsSkin": "Оформлення",
-  "settingsMenuNativeDashboardsSkinSummary": "Оформлення, тактильний відгук і звуки дотику",
+  "settingsMenuNativeDashboardsSummary": "Панелі керування та інтерфейс користувача",
   "nativeDashboardsUserInterfaceSkinHint": "Оформлення, розміри, вібрація та звуки дотику",
   "settingNativeDashboardsTapSoundSkinDescription": "Відтворювати звук дотику оформлення при використанні кнопок, повзунків та регуляторів на нативних панелях керування.",
   "settingNativeDashboardsBackgroundSkinDescription": "Що під картками: фон оформлення, колір або зображення.",
