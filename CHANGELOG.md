@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the Grid card for native dashboards, with its description in the Add card picker, and The badge's entity, the hint in the Entity field of a condition under a badge's own Colors by state, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
+
 - Add the Statistic card for native dashboards, with its description in the Add card picker, its Change choice, its Period row and the periods Yesterday, This week, Last week, This month, Last month, This year and Last year, and Image entity, the row of an Image card's settings for the entity whose picture the card shows, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
 
 - Add Render scale, the Web Browsing setting that draws dashboards and web pages at a lower resolution and scales them up to fill the screen, and its hint, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
