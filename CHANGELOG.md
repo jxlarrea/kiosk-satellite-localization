@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the Tile card features Light color temperature, Cover position, Toggle, Target temperature, Lock commands, Alarm modes, Numeric input and Media player volume slider, and Enter code, the title of the keypad that asks for the code of an alarm or a lock on a native dashboard, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
+
 - Add the code editor of the remote admin's native dashboard editor: Edit as code, its titles, buttons and notes, and the problems the kiosk finds in typed code, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
 
 - Add the Close button group of the native dashboard editor's Dashboard settings, with Show close button and its hint, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
