@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Render scale, the Web Browsing setting that draws dashboards and web pages at a lower resolution and scales them up to fill the screen, and its hint, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
+
 - Add Ask before opening and Ask before closing, the switches of a native dashboard's Cover card and of a Tile card's Cover open and close feature that make the cover's Open and Close buttons ask to confirm, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
 
 - Add Position, the row of the native dashboard editor's Dashboard settings and of a Popup card's settings that picks where popups open, and its Dashboard default choice, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
