@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Ask before opening and Ask before closing, the switches of a native dashboard's Cover card and of a Tile card's Cover open and close feature that make the cover's Open and Close buttons ask to confirm, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
+
 - Add Position, the row of the native dashboard editor's Dashboard settings and of a Popup card's settings that picks where popups open, and its Dashboard default choice, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
 
 - Reword the second line of the Native Dashboards entry in the settings list to Dashboards and user interface, under a new id, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese. The old line, Skin, haptics and tap sounds, is removed from every language. The app no longer shows it.
