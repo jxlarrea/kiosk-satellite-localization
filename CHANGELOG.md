@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Position, the row of the native dashboard editor's Dashboard settings and of a Popup card's settings that picks where popups open, and its Dashboard default choice, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
+
 - Reword the second line of the Native Dashboards entry in the settings list to Dashboards and user interface, under a new id, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese. The old line, Skin, haptics and tap sounds, is removed from every language. The app no longer shows it.
 
 - Add the Tile card features Light color temperature, Cover position, Toggle, Target temperature, Lock commands, Alarm modes, Numeric input and Media player volume slider, and Enter code, the title of the keypad that asks for the code of an alarm or a lock on a native dashboard, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
