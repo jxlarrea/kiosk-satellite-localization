@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the Statistic card for native dashboards, with its description in the Add card picker, its Change choice, its Period row and the periods Yesterday, This week, Last week, This month, Last month, This year and Last year, and Image entity, the row of an Image card's settings for the entity whose picture the card shows, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
+
 - Add Render scale, the Web Browsing setting that draws dashboards and web pages at a lower resolution and scales them up to fill the screen, and its hint, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
 
 - Add Ask before opening and Ask before closing, the switches of a native dashboard's Cover card and of a Tile card's Cover open and close feature that make the cover's Open and Close buttons ask to confirm, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
