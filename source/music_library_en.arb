@@ -1122,30 +1122,33 @@
   "libraryMoveTo": "Move music to",
   "@libraryMoveTo": {
     "context": "Music Library",
-    "description": "Title of the dialog that lists the speakers the playing music can move to.",
+    "description": "Title of the dialog that lists the speakers the playing music can move to. Also the row of Now Playing's speaker menu that opens that list, and its title there.",
     "x-locations": {
       "device": [
-        "Kiosk menu > Music Library"
+        "Kiosk menu > Music Library",
+        "Now Playing"
       ]
     }
   },
   "libraryMoveHint": "The queue continues on the speaker you pick.",
   "@libraryMoveHint": {
     "context": "Music Library",
-    "description": "Text in the Move music to dialog.",
+    "description": "Text under the Move music to title, in the dialog and in Now Playing's speaker menu.",
     "x-locations": {
       "device": [
-        "Kiosk menu > Music Library"
+        "Kiosk menu > Music Library",
+        "Now Playing"
       ]
     }
   },
   "libraryMoveFailed": "The music was not moved.",
   "@libraryMoveFailed": {
     "context": "Music Library",
-    "description": "Shown in the Move music to dialog after a move failed. The reason follows it.",
+    "description": "Shown under the Move music to title after a move failed. The reason follows it.",
     "x-locations": {
       "device": [
-        "Kiosk menu > Music Library"
+        "Kiosk menu > Music Library",
+        "Now Playing"
       ]
     }
   },
@@ -1155,7 +1158,8 @@
     "description": "Title of the message shown after the music moved to another speaker.",
     "x-locations": {
       "device": [
-        "Kiosk menu > Music Library"
+        "Kiosk menu > Music Library",
+        "Now Playing"
       ]
     }
   },
@@ -1165,7 +1169,8 @@
     "description": "Text of the message shown after the music moved to another speaker.",
     "x-locations": {
       "device": [
-        "Kiosk menu > Music Library"
+        "Kiosk menu > Music Library",
+        "Now Playing"
       ]
     },
     "placeholders": {
