@@ -36030,5 +36030,11 @@
     "translation": "c2f33b81bcc40572324dc7a19b0cb3a1823977768e4704ac583d9009fa890f85",
     "author": "Xavier Larrea",
     "ownerAuthored": true
+  },
+  "nativeDashboardsGridSquare": {
+    "source": "75359de2149a1b864f4ac6cb9f469291fad9a62156120511398dcff727399c2d",
+    "translation": "8cce7f4badc357a92c4fe2a98a97d325195d61db571f0f3da03a16983d0a2564",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
   }
 }

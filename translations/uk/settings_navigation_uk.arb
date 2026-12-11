@@ -554,5 +554,6 @@
   "nativeDashboardsPeriodLastYear": "Минулий рік",
   "nativeDashboardsGrid": "Сітка",
   "nativeDashboardsGridHint": "Картки в рядах із рівних стовпців, зібрані в одну картку.",
-  "nativeDashboardsBadgeEntity": "Сутність значка"
+  "nativeDashboardsBadgeEntity": "Сутність значка",
+  "nativeDashboardsGridSquare": "Квадратні клітинки"
 }

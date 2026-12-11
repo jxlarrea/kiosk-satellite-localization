@@ -554,5 +554,6 @@
   "nativeDashboardsPeriodLastYear": "Anno scorso",
   "nativeDashboardsGrid": "Griglia",
   "nativeDashboardsGridHint": "Schede in righe di colonne uguali, riunite in un'unica scheda.",
-  "nativeDashboardsBadgeEntity": "L'entità del badge"
+  "nativeDashboardsBadgeEntity": "L'entità del badge",
+  "nativeDashboardsGridSquare": "Celle quadrate"
 }

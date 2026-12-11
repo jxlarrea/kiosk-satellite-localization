@@ -554,5 +554,6 @@
   "nativeDashboardsPeriodLastYear": "Прошлый год",
   "nativeDashboardsGrid": "Сетка",
   "nativeDashboardsGridHint": "Карточки в строках из равных столбцов, собранные в одну карточку.",
-  "nativeDashboardsBadgeEntity": "Сущность значка"
+  "nativeDashboardsBadgeEntity": "Сущность значка",
+  "nativeDashboardsGridSquare": "Квадратные ячейки"
 }

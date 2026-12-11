@@ -554,5 +554,6 @@
   "nativeDashboardsPeriodLastYear": "Año pasado",
   "nativeDashboardsGrid": "Cuadrícula",
   "nativeDashboardsGridHint": "Tarjetas en filas de columnas iguales, juntas como una sola tarjeta.",
-  "nativeDashboardsBadgeEntity": "La entidad de la insignia"
+  "nativeDashboardsBadgeEntity": "La entidad de la insignia",
+  "nativeDashboardsGridSquare": "Celdas cuadradas"
 }

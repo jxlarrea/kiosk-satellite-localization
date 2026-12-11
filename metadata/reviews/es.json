@@ -29983,5 +29983,10 @@
     "source": "3fafe8b15d057a66832bcb32dc3593235521540c8df49b042211a3af56f54cfb",
     "translation": "7e795dd6843abbe40e73aa0a4a143d8b5850f29f87d554cdc1bfbc7e7a1d3bd6",
     "author": "Xavier Larrea"
+  },
+  "nativeDashboardsGridSquare": {
+    "source": "75359de2149a1b864f4ac6cb9f469291fad9a62156120511398dcff727399c2d",
+    "translation": "03c62a4e4536389470e6ed7aebb92b333f9fb71f51502768d9eb43138f4bdd56",
+    "author": "Xavier Larrea"
   }
 }
