@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Move, the button on the Playing on card of the Music Library's Speakers sheet, the Move music to dialog with its hint and its failure line, and the Music moved message with its Playing on line, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
+
 - Add Companion screen, the state of the Voice Satellite status on the remote admin's Overview for a kiosk in companion screen mode, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
 
 - Add the Sunrise switch's description for a Sunrise length of 1 minute, in the alarm dialog of the remote admin, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
