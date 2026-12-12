@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Short entity names, the switch of a native dashboard's Dashboard settings that makes cards show each entity's own name without its device's, with its group Entity names and its hint, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
+
 - Add Move, the button on the Playing on card of the Music Library's Speakers sheet, Move music to, the dialog it opens and the row and list of Now Playing's speaker menu, with its hint and its failure line, and the Music moved message with its Playing on line, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
 
 - Add Companion screen, the state of the Voice Satellite status on the remote admin's Overview for a kiosk in companion screen mode, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
