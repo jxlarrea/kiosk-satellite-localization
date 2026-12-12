@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Remove the Wake Word Verifier group of the Ground Control Voice Match page from every language: Enable Wake Word Verifier, Trust enrolled voices, Strictness with its six choices and Wait for wake word verification, with their descriptions and the group's heading. Kiosk Satellite no longer has these settings. The Wake Word Aligner group stays.
+
 - Add the Face light and Look for faces in the dark settings under Ground Control Vision Match on the Screensaver's Face Detection page: Look for faces in the dark with its hint, Face light with its hint, Light with its hint and its Screen light choice, Screen light brightness and Screen light fade-in with their hints, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
 
 - Add the Calendar card for native dashboards: its description in the Add card picker, the Agenda and Week strip choices of its Layout, Days to show, Events to show and the time left of the event that is on, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
