@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Visibility, the title of the group of conditions in the settings of a native dashboard's cards, sections, views, docks and badges, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese. It used the weather widget's Visibility, which German, Dutch, Simplified Chinese and Vietnamese translate as visibility in weather, such as Sichtweite where Sichtbarkeit is meant (#20).
+
 - Add Same as Settings, the first choice of the Skin list in a native dashboard's Dashboard settings, for a dashboard with no skin of its own, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
 
 - Add Short entity names, the switch of a native dashboard's Dashboard settings that makes cards show each entity's own name without its device's, with its group Entity names and its hint, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
