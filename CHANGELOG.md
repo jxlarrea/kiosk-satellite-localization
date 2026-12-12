@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Playlist track order, the list under Settings > Media Player > Music Library that lists and plays the tracks of Music Assistant playlists in their own order or newest first, with its hint and its two choices, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite #1887).
+
 - Add Announcement volume, the slider under Play sounds on and Play as in the Assistant settings of Voice Satellite that sets the volume of the sounds on a Sonos or Music Assistant speaker, with its hint, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite #1882).
 
 - Add Visibility, the title of the group of conditions in the settings of a native dashboard's cards, sections, views, docks and badges, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese. It used the weather widget's Visibility, which German, Dutch, Simplified Chinese and Vietnamese translate as visibility in weather, such as Sichtweite where Sichtbarkeit is meant (#20).
