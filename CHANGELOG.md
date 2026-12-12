@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the Calendar card for native dashboards: its description in the Add card picker, the Agenda and Week strip choices of its Layout, Days to show, Events to show and the time left of the event that is on, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
+
 - Add Playlist track order, the list under Settings > Media Player > Music Library that lists and plays the tracks of Music Assistant playlists in their own order or newest first, with its hint and its two choices, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite #1887).
 
 - Add Announcement volume, the slider under Play sounds on and Play as in the Assistant settings of Voice Satellite that sets the volume of the sounds on a Sonos or Music Assistant speaker, with its hint, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite #1882).
