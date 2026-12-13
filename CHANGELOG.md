@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Sunrise on new alarms, the switch under Settings > Alarms that turns on Sunrise for every new alarm, including alarms set by voice, with its hint, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite #1902).
+
 - Add Invert slider, the switch under Position slider in a native dashboard's Cover card settings that makes the slider fill as the cover closes, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite #1900).
 
 - Remove the Wake Word Verifier group of the Ground Control Voice Match page from every language: Enable Wake Word Verifier, Trust enrolled voices, Strictness with its six choices and Wait for wake word verification, with their descriptions and the group's heading. Kiosk Satellite no longer has these settings. The Wake Word Aligner group stays.
