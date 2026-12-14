@@ -4,6 +4,7 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Refresh interval, a setting of the Markdown and Template cards of native dashboards, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
 - Add the Energy flow card of native dashboards in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: its name and description in the Add card picker, the Flow and List layouts, the names of its parts (Grid, Solar, Battery, Home, Low-carbon, Devices), the settings of each part and of a device, the notes under Grid, Battery, Home and Low-carbon, the Display settings and the line shown on a card with no sensor yet.
 
 - Add Ignore master volume, the switch under Settings > ESPHome > Notifications that plays the notification sound on the alarm stream, with its hint, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite #1929).
