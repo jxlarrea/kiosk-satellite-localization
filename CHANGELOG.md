@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Ignore master volume, the switch under Settings > ESPHome > Notifications that plays the notification sound on the alarm stream, with its hint, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite #1929).
+
 - Add This kiosk's player with its hint, the first choice of the Player setting of a native dashboard's Mini media player card, above the Home Assistant media players, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
 
 - Add the Dashboard carousel group under Settings > Native Dashboards > User Interface in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: its heading, the help below Enable dashboard carousel, Swipe direction with its help and the User Interface page's summary, which now names the carousel (kiosk-satellite #1911).
