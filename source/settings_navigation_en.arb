@@ -4948,6 +4948,19 @@
       ]
     }
   },
+  "nativeDashboardsEnergyCircleWidth": "Circle width",
+  "@nativeDashboardsEnergyCircleWidth": {
+    "context": "Native Dashboards:Editor",
+    "description": "Label of an Energy flow card setting: how thick the ring around each circle of the diagram is drawn, in pixels. It sits under Line width, which sets how thick the lines between the circles are.",
+    "x-locations": {
+      "device": [
+        "Native dashboard in edit mode"
+      ],
+      "remoteAdmin": [
+        "Native Dashboards editor"
+      ]
+    }
+  },
   "nativeDashboardsEnergyKiloFrom": "Show kW from",
   "@nativeDashboardsEnergyKiloFrom": {
     "context": "Native Dashboards:Editor",

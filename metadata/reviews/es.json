@@ -30463,5 +30463,10 @@
     "source": "44c726e37419f1b02925d3fc68a02c7303c2141819a6788b063ee7800b0ecf1c",
     "translation": "511b9ee63202397d8989cba4f762c4090bf347ce120c86cd4323475437e4f062",
     "author": "Xavier Larrea"
+  },
+  "nativeDashboardsEnergyCircleWidth": {
+    "source": "bb15514233af8fa8fbaef114612c01489b6d1adac95668507e37d1a6a6ac1d1c",
+    "translation": "f2a65ec44eb311f00c3e7307a48b1552bc3ede02a11208ad088424e49f0c1023",
+    "author": "Xavier Larrea"
   }
 }

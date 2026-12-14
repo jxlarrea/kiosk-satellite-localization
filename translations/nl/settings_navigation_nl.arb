@@ -408,6 +408,7 @@
   "nativeDashboardsEnergyIdleDimmed": "Gedimd",
   "nativeDashboardsEnergyIdleHidden": "Verborgen",
   "nativeDashboardsEnergySortDevices": "Apparaten sorteren op vermogen",
+  "nativeDashboardsEnergyCircleWidth": "Cirkeldikte",
   "nativeDashboardsEnergyKiloFrom": "kW tonen vanaf",
   "nativeDashboardsEnergyMaxPower": "Snelste stippen bij",
   "nativeDashboardsEnergySetup": "Voeg een sensor voor het net, de zon of de batterij toe",

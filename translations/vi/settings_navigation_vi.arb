@@ -408,6 +408,7 @@
   "nativeDashboardsEnergyIdleDimmed": "Làm mờ",
   "nativeDashboardsEnergyIdleHidden": "Ẩn",
   "nativeDashboardsEnergySortDevices": "Sắp xếp thiết bị theo công suất",
+  "nativeDashboardsEnergyCircleWidth": "Độ dày vòng tròn",
   "nativeDashboardsEnergyKiloFrom": "Hiển thị kW từ",
   "nativeDashboardsEnergyMaxPower": "Chấm nhanh nhất ở",
   "nativeDashboardsEnergySetup": "Thêm cảm biến lưới điện, điện mặt trời hoặc pin",

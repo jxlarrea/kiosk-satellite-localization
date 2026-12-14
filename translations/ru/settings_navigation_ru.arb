@@ -408,6 +408,7 @@
   "nativeDashboardsEnergyIdleDimmed": "Приглушены",
   "nativeDashboardsEnergyIdleHidden": "Скрыты",
   "nativeDashboardsEnergySortDevices": "Сортировать устройства по мощности",
+  "nativeDashboardsEnergyCircleWidth": "Толщина круга",
   "nativeDashboardsEnergyKiloFrom": "Показывать kW от",
   "nativeDashboardsEnergyMaxPower": "Самые быстрые точки при",
   "nativeDashboardsEnergySetup": "Добавьте датчик сети, солнца или аккумулятора",

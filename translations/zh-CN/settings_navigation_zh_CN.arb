@@ -408,6 +408,7 @@
   "nativeDashboardsEnergyIdleDimmed": "变暗",
   "nativeDashboardsEnergyIdleHidden": "隐藏",
   "nativeDashboardsEnergySortDevices": "按功率排列设备",
+  "nativeDashboardsEnergyCircleWidth": "圆环粗细",
   "nativeDashboardsEnergyKiloFrom": "从此功率起显示 kW",
   "nativeDashboardsEnergyMaxPower": "圆点最快时的功率",
   "nativeDashboardsEnergySetup": "请添加电网、太阳能或电池传感器",

@@ -408,6 +408,7 @@
   "nativeDashboardsEnergyIdleDimmed": "Estompées",
   "nativeDashboardsEnergyIdleHidden": "Masquées",
   "nativeDashboardsEnergySortDevices": "Trier les appareils par puissance",
+  "nativeDashboardsEnergyCircleWidth": "Épaisseur du cercle",
   "nativeDashboardsEnergyKiloFrom": "Afficher en kW à partir de",
   "nativeDashboardsEnergyMaxPower": "Points les plus rapides à",
   "nativeDashboardsEnergySetup": "Ajoutez un capteur de réseau, de solaire ou de batterie",

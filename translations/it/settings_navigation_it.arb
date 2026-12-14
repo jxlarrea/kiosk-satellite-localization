@@ -408,6 +408,7 @@
   "nativeDashboardsEnergyIdleDimmed": "Attenuate",
   "nativeDashboardsEnergyIdleHidden": "Nascoste",
   "nativeDashboardsEnergySortDevices": "Ordina i dispositivi per potenza",
+  "nativeDashboardsEnergyCircleWidth": "Spessore del cerchio",
   "nativeDashboardsEnergyKiloFrom": "Mostra kW da",
   "nativeDashboardsEnergyMaxPower": "Punti più veloci a",
   "nativeDashboardsEnergySetup": "Aggiungi un sensore di rete, solare o batteria",

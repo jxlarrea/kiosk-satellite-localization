@@ -36641,5 +36641,11 @@
     "translation": "9bb0a11d0b018561e7441cf1d38505d8755073b460d8c0a0ca8b1df3c4009323",
     "author": "Xavier Larrea",
     "ownerAuthored": true
+  },
+  "nativeDashboardsEnergyCircleWidth": {
+    "source": "bb15514233af8fa8fbaef114612c01489b6d1adac95668507e37d1a6a6ac1d1c",
+    "translation": "9503f3a21b6d204d777a1d13ffe09654c50fdea87d9e2b713f8c6fc75c84b9f6",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
   }
 }
