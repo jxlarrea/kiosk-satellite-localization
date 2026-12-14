@@ -377,6 +377,7 @@
   "nativeDashboardsTimerMinutes": "{count} min",
   "nativeDashboardsTimerHours": "{count} u",
   "nativeDashboardsLibraryButton": "Knop voor muziekbibliotheek",
+  "nativeDashboardsFollowedPlayer": "Gevolgde speler",
   "nativeDashboardsFitContent": "Passend bij inhoud",
   "nativeDashboardsPerformAction": "Actie uitvoeren",
   "nativeDashboardsNavigate": "Navigeren",

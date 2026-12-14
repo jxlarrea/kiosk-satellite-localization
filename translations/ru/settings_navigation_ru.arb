@@ -377,6 +377,7 @@
   "nativeDashboardsTimerMinutes": "{count} мин",
   "nativeDashboardsTimerHours": "{count} ч",
   "nativeDashboardsLibraryButton": "Кнопка музыкальной библиотеки",
+  "nativeDashboardsFollowedPlayer": "Отслеживаемый плеер",
   "nativeDashboardsFitContent": "По содержимому",
   "nativeDashboardsPerformAction": "Выполнить действие",
   "nativeDashboardsNavigate": "Перейти",

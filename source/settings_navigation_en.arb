@@ -4557,6 +4557,19 @@
       ]
     }
   },
+  "nativeDashboardsFollowedPlayer": "Followed player",
+  "@nativeDashboardsFollowedPlayer": {
+    "context": "Native Dashboards:Editor",
+    "description": "Shown in the Player setting of the Mini media player card when no Home Assistant media player is picked: the card shows the player this kiosk follows, the same one as the floating player and Now Playing.",
+    "x-locations": {
+      "device": [
+        "Native dashboard in edit mode"
+      ],
+      "remoteAdmin": [
+        "Native Dashboards"
+      ]
+    }
+  },
   "nativeDashboardsFitContent": "Fit to content",
   "@nativeDashboardsFitContent": {
     "context": "Native Dashboards:Editor",

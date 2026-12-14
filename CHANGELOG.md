@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Followed player, shown in the Player setting of a native dashboard's Mini media player card when no Home Assistant media player is picked, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
+
 - Add the Dashboard carousel group under Settings > Native Dashboards > User Interface in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: its heading, the help below Enable dashboard carousel, Swipe direction with its help and the User Interface page's summary, which now names the carousel (kiosk-satellite #1911).
 
 - Add Sunrise on new alarms, the switch under Settings > Alarms that turns on Sunrise for every new alarm, including alarms set by voice, with its hint, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite #1902).

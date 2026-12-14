@@ -377,6 +377,7 @@
   "nativeDashboardsTimerMinutes": "{count} min",
   "nativeDashboardsTimerHours": "{count} h",
   "nativeDashboardsLibraryButton": "Botón de la biblioteca musical",
+  "nativeDashboardsFollowedPlayer": "Reproductor seguido",
   "nativeDashboardsFitContent": "Ajustar al contenido",
   "nativeDashboardsPerformAction": "Realizar acción",
   "nativeDashboardsNavigate": "Navegar",

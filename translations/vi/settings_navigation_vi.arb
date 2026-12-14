@@ -377,6 +377,7 @@
   "nativeDashboardsTimerMinutes": "{count} phút",
   "nativeDashboardsTimerHours": "{count} giờ",
   "nativeDashboardsLibraryButton": "Nút Thư viện nhạc",
+  "nativeDashboardsFollowedPlayer": "Trình phát đang theo dõi",
   "nativeDashboardsFitContent": "Vừa khít nội dung",
   "nativeDashboardsPerformAction": "Thực hiện hành động",
   "nativeDashboardsNavigate": "Điều hướng",

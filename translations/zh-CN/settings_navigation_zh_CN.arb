@@ -377,6 +377,7 @@
   "nativeDashboardsTimerMinutes": "{count} 分钟",
   "nativeDashboardsTimerHours": "{count} 小时",
   "nativeDashboardsLibraryButton": "音乐库按钮",
+  "nativeDashboardsFollowedPlayer": "所选播放器",
   "nativeDashboardsFitContent": "适应内容",
   "nativeDashboardsPerformAction": "执行动作",
   "nativeDashboardsNavigate": "导航",
