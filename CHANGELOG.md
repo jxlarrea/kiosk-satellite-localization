@@ -4,6 +4,7 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Provider icons and List view, two switches under Settings > Media Player > Music Library, with their hints, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite discussion #1935).
 - Add Sensors, Gas and Water for the Energy flow card of native dashboards in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: the Sensors setting with its two options and its note, the Gas and Water parts, the line shown while Home Assistant's Energy settings have no sources and the Energy labels of a part's sensor over a period.
 - Add Period for the Energy flow card of native dashboards in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: its Now option and the note under the setting.
 - Add Refresh interval, a setting of the Markdown and Template cards of native dashboards, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
