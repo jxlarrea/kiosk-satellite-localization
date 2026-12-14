@@ -413,6 +413,8 @@
   "nativeDashboardsEnergyKiloFrom": "从此功率起显示 kW",
   "nativeDashboardsEnergyMaxPower": "圆点最快时的功率",
   "nativeDashboardsEnergySetup": "请添加电网、太阳能或电池传感器",
+  "nativeDashboardsEnergyPeriodNow": "现在",
+  "nativeDashboardsEnergyPeriodNote": "“现在”显示每个传感器的当前读数。其他时间段显示以 Wh 或 kWh 计量的电能传感器在该时间段内的累计值。",
   "nativeDashboardsQuickTimers": "快速计时器",
   "nativeDashboardsTimerInput": "计时器输入",
   "nativeDashboardsTimerKeypad": "数字键盘",

@@ -413,6 +413,8 @@
   "nativeDashboardsEnergyKiloFrom": "Hiển thị kW từ",
   "nativeDashboardsEnergyMaxPower": "Chấm nhanh nhất ở",
   "nativeDashboardsEnergySetup": "Thêm cảm biến lưới điện, điện mặt trời hoặc pin",
+  "nativeDashboardsEnergyPeriodNow": "Hiện tại",
+  "nativeDashboardsEnergyPeriodNote": "Hiện tại hiển thị số đo của từng cảm biến. Các khoảng thời gian khác hiển thị lượng điện mà cảm biến năng lượng tính bằng Wh hoặc kWh đã đếm trong khoảng đó.",
   "nativeDashboardsQuickTimers": "Hẹn giờ nhanh",
   "nativeDashboardsTimerInput": "Cách nhập hẹn giờ",
   "nativeDashboardsTimerKeypad": "Bàn phím số",

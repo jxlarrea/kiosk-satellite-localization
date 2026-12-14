@@ -413,6 +413,8 @@
   "nativeDashboardsEnergyKiloFrom": "Показувати kW від",
   "nativeDashboardsEnergyMaxPower": "Найшвидші точки при",
   "nativeDashboardsEnergySetup": "Додайте датчик мережі, сонця або акумулятора",
+  "nativeDashboardsEnergyPeriodNow": "Зараз",
+  "nativeDashboardsEnergyPeriodNote": "«Зараз» показує поточні показники кожного датчика. Будь-який інший період показує, скільки датчики енергії у Wh або kWh нарахували за нього.",
   "nativeDashboardsQuickTimers": "Швидкі таймери",
   "nativeDashboardsTimerInput": "Введення таймера",
   "nativeDashboardsTimerKeypad": "Цифрова клавіатура",

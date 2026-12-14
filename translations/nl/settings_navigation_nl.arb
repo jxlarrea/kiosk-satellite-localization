@@ -413,6 +413,8 @@
   "nativeDashboardsEnergyKiloFrom": "kW tonen vanaf",
   "nativeDashboardsEnergyMaxPower": "Snelste stippen bij",
   "nativeDashboardsEnergySetup": "Voeg een sensor voor het net, de zon of de batterij toe",
+  "nativeDashboardsEnergyPeriodNow": "Nu",
+  "nativeDashboardsEnergyPeriodNote": "Nu toont wat elke sensor meet. Elke andere periode toont wat energiesensoren in Wh of kWh in die periode hebben geteld.",
   "nativeDashboardsQuickTimers": "Snelle timers",
   "nativeDashboardsTimerInput": "Timerinvoer",
   "nativeDashboardsTimerKeypad": "Numeriek toetsenblok",

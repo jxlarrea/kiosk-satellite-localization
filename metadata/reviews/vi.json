@@ -34936,5 +34936,17 @@
     "translation": "6cfe4c07efebc7b18127a92b3107348c00a8ba60f24b194d2d9f0faa04e6b552",
     "author": "Xavier Larrea",
     "ownerAuthored": true
+  },
+  "nativeDashboardsEnergyPeriodNote": {
+    "source": "70b5d6154c2b1fbae286630175848f20401ec08ec4a3527aab227d2e5f326b03",
+    "translation": "dccdee2535e9a2e37dd4321482a65b3111b6c5a6ab01886b9f493025761529d3",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "nativeDashboardsEnergyPeriodNow": {
+    "source": "92f780cabc73ca1f0917da638664cfde3088fe72c0f0c15d2124630e8beeec6d",
+    "translation": "0273905b3206ef04739ddca544c47405f25189dd0a70cd89e8c0463a2886c488",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
   }
 }

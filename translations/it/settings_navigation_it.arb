@@ -413,6 +413,8 @@
   "nativeDashboardsEnergyKiloFrom": "Mostra kW da",
   "nativeDashboardsEnergyMaxPower": "Punti più veloci a",
   "nativeDashboardsEnergySetup": "Aggiungi un sensore di rete, solare o batteria",
+  "nativeDashboardsEnergyPeriodNow": "Adesso",
+  "nativeDashboardsEnergyPeriodNote": "Adesso mostra ciò che misura ogni sensore. Ogni altro periodo mostra ciò che i sensori di energia in Wh o kWh hanno contato in quel periodo.",
   "nativeDashboardsQuickTimers": "Timer rapidi",
   "nativeDashboardsTimerInput": "Inserimento timer",
   "nativeDashboardsTimerKeypad": "Tastierino numerico",

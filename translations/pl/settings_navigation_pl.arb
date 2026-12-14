@@ -413,6 +413,8 @@
   "nativeDashboardsEnergyKiloFrom": "Pokazuj kW od",
   "nativeDashboardsEnergyMaxPower": "Najszybsze punkty przy",
   "nativeDashboardsEnergySetup": "Dodaj czujnik sieci, fotowoltaiki lub akumulatora",
+  "nativeDashboardsEnergyPeriodNow": "Teraz",
+  "nativeDashboardsEnergyPeriodNote": "Teraz pokazuje bieżący odczyt każdego czujnika. Każdy inny okres pokazuje, ile czujniki energii w Wh lub kWh naliczyły w jego trakcie.",
   "nativeDashboardsQuickTimers": "Szybkie minutniki",
   "nativeDashboardsTimerInput": "Ustawianie minutnika",
   "nativeDashboardsTimerKeypad": "Klawiatura numeryczna",
