@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the Energy flow card of native dashboards in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: its name and description in the Add card picker, the Flow and List layouts, the names of its parts (Grid, Solar, Battery, Home, Low-carbon, Devices), the settings of each part and of a device, the notes under Grid, Battery, Home and Low-carbon, the Display settings and the line shown on a card with no sensor yet.
+
 - Add Ignore master volume, the switch under Settings > ESPHome > Notifications that plays the notification sound on the alarm stream, with its hint, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite #1929).
 
 - Add This kiosk's player with its hint, the first choice of the Player setting of a native dashboard's Mini media player card, above the Home Assistant media players, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
