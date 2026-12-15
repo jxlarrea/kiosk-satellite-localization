@@ -36732,5 +36732,23 @@
     "translation": "cc0e2c800106560327439517ed76a3307a3f34c5085cbbf66c4b172045c99e53",
     "author": "Xavier Larrea",
     "ownerAuthored": true
+  },
+  "launcherDisplayPerApp": {
+    "source": "9886a52ef3daac8db2d61e0c7b1e17f6d3fe9c0c6a1e4414ea83d4a97c3a31f9",
+    "translation": "e764d7f0e85bcdea9d5f79b7c9569fe744ac576762ea0e08646bb02af4ca0cd3",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "launcherDisplayPerAppHint": {
+    "source": "39644b2cae1bd03899c6c660cc7346c67d6d831e55cf94beb7d5af5fd3cadfeb",
+    "translation": "fb0f9650051125ab6efbd25d2f61420871bc13d2d5054b2ded4db814758f3a14",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "launcherDisplayDefault": {
+    "source": "696a6abdf692c9de3c2a4e547ee7cda71ed5a0b701de9d39ee33d08843dc83cb",
+    "translation": "291b4fc834dc08c6476873f6c062a43e3abb8d36220207002baf0a65490a3762",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
   }
 }
