@@ -4,6 +4,7 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Reword the hint of Show date and time under Settings > Camera > RTSP & ONVIF Streaming > Overlays in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese, since the stream's time now has its own 24-hour clock setting instead of following Android's (kiosk-satellite issue #1953).
 - Add Battery Saver Mode under Settings > Device, with its master controls, nine lock and background toggles, status rows, documentation link and service lock status text, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite issue #1941).
 - Add Display per app, a group under Settings > App Launcher, with its hint and the Default choice of each app's list, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite issue #1942).
 - Add Open apps in this display, a setting under Settings > App Launcher, with its hint and the line shown while the saved display is unplugged, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite issue #1942).
