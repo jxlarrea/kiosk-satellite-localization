@@ -4,6 +4,7 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Battery Saver Mode under Settings > Device, with its master controls, nine lock and background toggles, status rows, documentation link and service lock status text, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite issue #1941).
 - Add Display per app, a group under Settings > App Launcher, with its hint and the Default choice of each app's list, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite issue #1942).
 - Add Open apps in this display, a setting under Settings > App Launcher, with its hint and the line shown while the saved display is unplugged, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite issue #1942).
 - Add Provider icons and List view, two switches under Settings > Media Player > Music Library, with their hints, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite discussion #1935).
