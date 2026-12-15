@@ -39,6 +39,45 @@
       ]
     }
   },
+  "settingLauncherDisplayTitle": "Open apps in this display",
+  "@settingLauncherDisplayTitle": {
+    "context": "Settings > App Launcher",
+    "description": "Setting label. A list of the screens connected to the device follows.",
+    "x-locations": {
+      "device": [
+        "Settings > App Launcher > Open apps in this display"
+      ],
+      "remoteAdmin": [
+        "App Launcher > Open apps in this display"
+      ]
+    }
+  },
+  "settingLauncherDisplayDescription": "The display where apps open.",
+  "@settingLauncherDisplayDescription": {
+    "context": "Settings > App Launcher",
+    "description": "Help below this setting.",
+    "x-locations": {
+      "device": [
+        "Settings > App Launcher > Open apps in this display"
+      ],
+      "remoteAdmin": [
+        "App Launcher > Open apps in this display"
+      ]
+    }
+  },
+  "launcherDisplayMissing": "This display is not connected. Apps open on the kiosk display.",
+  "@launcherDisplayMissing": {
+    "context": "Settings > App Launcher",
+    "description": "Shown below Open apps in this display while the screen saved there is unplugged.",
+    "x-locations": {
+      "device": [
+        "Settings > App Launcher > Open apps in this display"
+      ],
+      "remoteAdmin": [
+        "App Launcher > Open apps in this display"
+      ]
+    }
+  },
   "settingLauncherAutoReturnTitle": "Return automatically",
   "@settingLauncherAutoReturnTitle": {
     "context": "Settings > App Launcher",
