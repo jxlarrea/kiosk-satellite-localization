@@ -622,19 +622,6 @@
       }
     }
   },
-  "todoListsNote": "Every to-do list in Home Assistant is here. Tap one for its name, color, icon and person.",
-  "@todoListsNote": {
-    "context": "Settings > To-do > Lists",
-    "description": "Note under the card of lists.",
-    "x-locations": {
-      "device": [
-        "Settings > To-do"
-      ],
-      "remoteAdmin": [
-        "To-do"
-      ]
-    }
-  },
   "todoEditColor": "Color",
   "@todoEditColor": {
     "context": "Settings > To-do > a list",
@@ -789,6 +776,16 @@
         "type": "String",
         "description": "The list's name."
       }
+    }
+  },
+  "recognitionCardTodoFocused": "To-do focused",
+  "@recognitionCardTodoFocused": {
+    "context": "Kiosk screen > recognition card",
+    "description": "Next to the person's picture on the small card on the kiosk screen: the To-do view showed the person's list because their face was recognized (Settings > To-do > Focus on who is at the kiosk). Keep it to two or three words.",
+    "x-locations": {
+      "device": [
+        "Kiosk screen > recognition card"
+      ]
     }
   },
   "todoVoiceSection": "Voice To-do",
