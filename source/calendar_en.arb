@@ -711,6 +711,58 @@
       ]
     }
   },
+  "calendarWidgetShowEvents": "Show calendar events",
+  "@calendarWidgetShowEvents": {
+    "context": "Screensaver > Widgets > Up next",
+    "description": "Switch of the Up next screensaver widget: it lists the coming calendar events.",
+    "x-locations": {
+      "device": [
+        "Settings > Screensaver > Widgets > Up next"
+      ],
+      "remoteAdmin": [
+        "Screensaver > Widgets > Up next"
+      ]
+    }
+  },
+  "calendarWidgetShowTodos": "Show to-do items",
+  "@calendarWidgetShowTodos": {
+    "context": "Screensaver > Widgets > Up next",
+    "description": "Switch of the Up next screensaver widget: it also lists to-do items from the Home Assistant to-do lists.",
+    "x-locations": {
+      "device": [
+        "Settings > Screensaver > Widgets > Up next"
+      ],
+      "remoteAdmin": [
+        "Screensaver > Widgets > Up next"
+      ]
+    }
+  },
+  "calendarWidgetShowTodosHint": "Overdue items and items due in the days shown.",
+  "@calendarWidgetShowTodosHint": {
+    "context": "Screensaver > Widgets > Up next",
+    "description": "Help text under the Show to-do items switch. Days shown is the name of the setting above it.",
+    "x-locations": {
+      "device": [
+        "Settings > Screensaver > Widgets > Up next"
+      ],
+      "remoteAdmin": [
+        "Screensaver > Widgets > Up next"
+      ]
+    }
+  },
+  "calendarWidgetItems": "Items shown",
+  "@calendarWidgetItems": {
+    "context": "Screensaver > Widgets > Up next",
+    "description": "Label of the number of lines the Up next widget lists, in place of Events shown, once it also lists to-do items.",
+    "x-locations": {
+      "device": [
+        "Settings > Screensaver > Widgets > Up next"
+      ],
+      "remoteAdmin": [
+        "Screensaver > Widgets > Up next"
+      ]
+    }
+  },
   "calendarVoiceSection": "Voice Calendar",
   "@calendarVoiceSection": {
     "context": "Settings > Calendar",
