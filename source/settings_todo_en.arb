@@ -169,6 +169,19 @@
       ]
     }
   },
+  "settingVisionMatchLinkTodoFocusDescription": "To-do > Ground Control Vision Match",
+  "@settingVisionMatchLinkTodoFocusDescription": {
+    "context": "Settings > Ground Control > Vision Match > Used in other settings",
+    "description": "Where the setting is, as a path of page names. Use the translated name of the To-do page. Ground Control and Vision Match are names: keep them unchanged.",
+    "x-locations": {
+      "device": [
+        "Settings > Ground Control > Vision Match > Used in other settings"
+      ],
+      "remoteAdmin": [
+        "Ground Control > Vision Match > Used in other settings"
+      ]
+    }
+  },
   "gestureOpenTodo": "Open the to-do lists",
   "@gestureOpenTodo": {
     "context": "Gestures > an action",

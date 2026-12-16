@@ -31318,5 +31318,10 @@
     "source": "ed473ac9cb515a0151a77fa616f402aaea377239a00fefd061aee0e1a7136a28",
     "translation": "628a69b79cb1b542955545c9edb602dd0f96fe5137ef69dc491d7824147ac787",
     "author": "Xavier Larrea"
+  },
+  "settingVisionMatchLinkTodoFocusDescription": {
+    "source": "3f82193a473e596ee978f0cc1573d4d4e07f6c4c65513cd9884d05b7e085929b",
+    "translation": "3422171519705983fe1d224c751d1270d128a07641a28851d9c00f21f04e7ee9",
+    "author": "Xavier Larrea"
   }
 }

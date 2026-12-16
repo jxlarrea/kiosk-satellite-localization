@@ -13,5 +13,6 @@
   "settingKioskAllowTodoDescription": "Ouvrir les listes de tâches depuis le menu du kiosque.",
   "settingsMenuTodoSummary": "Listes de tâches de Home Assistant",
   "fleetTheListsHiddenOnAKiosk": "les listes masquées sur un kiosque",
+  "settingVisionMatchLinkTodoFocusDescription": "Tâches > Ground Control Vision Match",
   "gestureOpenTodo": "Ouvrir les listes de tâches"
 }

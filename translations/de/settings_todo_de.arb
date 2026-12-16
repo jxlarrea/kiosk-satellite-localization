@@ -13,5 +13,6 @@
   "settingKioskAllowTodoDescription": "Die To-do-Listen über das Kiosk-Menü öffnen.",
   "settingsMenuTodoSummary": "To-do-Listen aus Home Assistant",
   "fleetTheListsHiddenOnAKiosk": "die auf einem Kiosk ausgeblendeten Listen",
+  "settingVisionMatchLinkTodoFocusDescription": "To-do-Listen > Ground Control Vision Match",
   "gestureOpenTodo": "To-do-Listen öffnen"
 }

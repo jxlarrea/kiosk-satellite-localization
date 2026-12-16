@@ -36452,5 +36452,11 @@
     "translation": "e651b4f5f035f00b93bd4557bfd7a2031aa304a369e7c62fb897b7cb713c870a",
     "author": "Xavier Larrea",
     "ownerAuthored": true
+  },
+  "settingVisionMatchLinkTodoFocusDescription": {
+    "source": "3f82193a473e596ee978f0cc1573d4d4e07f6c4c65513cd9884d05b7e085929b",
+    "translation": "6510385cb8bbd2e97549c40f67d45836c9c6ed1486040f6d14584d4979cdfe97",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
   }
 }

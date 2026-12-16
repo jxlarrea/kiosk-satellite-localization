@@ -13,5 +13,6 @@
   "settingKioskAllowTodoDescription": "Открывать списки дел из меню киоска.",
   "settingsMenuTodoSummary": "Списки дел из Home Assistant",
   "fleetTheListsHiddenOnAKiosk": "списки, скрытые на киоске",
+  "settingVisionMatchLinkTodoFocusDescription": "Списки дел > Ground Control Vision Match",
   "gestureOpenTodo": "Открыть списки дел"
 }

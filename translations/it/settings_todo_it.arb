@@ -13,5 +13,6 @@
   "settingKioskAllowTodoDescription": "Apre le liste di cose da fare dal menu del kiosk.",
   "settingsMenuTodoSummary": "Liste di cose da fare da Home Assistant",
   "fleetTheListsHiddenOnAKiosk": "le liste nascoste su un kiosk",
+  "settingVisionMatchLinkTodoFocusDescription": "Cose da fare > Ground Control Vision Match",
   "gestureOpenTodo": "Apri le liste di cose da fare"
 }

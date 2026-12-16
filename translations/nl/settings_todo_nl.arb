@@ -13,5 +13,6 @@
   "settingKioskAllowTodoDescription": "Open de takenlijsten vanuit het kioskmenu.",
   "settingsMenuTodoSummary": "Takenlijsten uit Home Assistant",
   "fleetTheListsHiddenOnAKiosk": "de lijsten die op een kiosk zijn verborgen",
+  "settingVisionMatchLinkTodoFocusDescription": "Takenlijsten > Ground Control Vision Match",
   "gestureOpenTodo": "Takenlijsten openen"
 }

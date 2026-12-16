@@ -13,5 +13,6 @@
   "settingKioskAllowTodoDescription": "Відкривати списки справ з меню кіоска.",
   "settingsMenuTodoSummary": "Списки справ з Home Assistant",
   "fleetTheListsHiddenOnAKiosk": "списки, приховані на кіоску",
+  "settingVisionMatchLinkTodoFocusDescription": "Списки справ > Ground Control Vision Match",
   "gestureOpenTodo": "Відкрити списки справ"
 }

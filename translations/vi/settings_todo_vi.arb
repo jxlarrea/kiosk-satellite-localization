@@ -13,5 +13,6 @@
   "settingKioskAllowTodoDescription": "Mở danh sách việc cần làm từ menu kiosk.",
   "settingsMenuTodoSummary": "Danh sách việc cần làm từ Home Assistant",
   "fleetTheListsHiddenOnAKiosk": "các danh sách bị ẩn trên một kiosk",
+  "settingVisionMatchLinkTodoFocusDescription": "Việc cần làm > Ground Control Vision Match",
   "gestureOpenTodo": "Mở danh sách việc cần làm"
 }

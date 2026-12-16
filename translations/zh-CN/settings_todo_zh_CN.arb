@@ -13,5 +13,6 @@
   "settingKioskAllowTodoDescription": "从 Kiosk 菜单打开待办事项清单。",
   "settingsMenuTodoSummary": "来自 Home Assistant 的待办事项清单",
   "fleetTheListsHiddenOnAKiosk": "在 Kiosk 上隐藏的清单",
+  "settingVisionMatchLinkTodoFocusDescription": "待办事项 > Ground Control Vision Match",
   "gestureOpenTodo": "打开待办事项清单"
 }
