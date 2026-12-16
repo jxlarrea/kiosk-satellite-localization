@@ -791,6 +791,45 @@
       }
     }
   },
+  "todoVoiceSection": "Voice To-do",
+  "@todoVoiceSection": {
+    "context": "Settings > To-do",
+    "description": "Heading of the group about managing the to-do lists by voice.",
+    "x-locations": {
+      "device": [
+        "Settings > To-do"
+      ],
+      "remoteAdmin": [
+        "To-do"
+      ]
+    }
+  },
+  "todoVoiceManage": "Manage to-do lists using Voice Satellite",
+  "@todoVoiceManage": {
+    "context": "Settings > To-do",
+    "description": "Row that opens the guide to adding, reading and checking off to-do items by voice. Keep Voice Satellite unchanged.",
+    "x-locations": {
+      "device": [
+        "Settings > To-do"
+      ],
+      "remoteAdmin": [
+        "To-do"
+      ]
+    }
+  },
+  "todoVoiceHint": "Needs the Kiosk Satellite to-do blueprint and an LLM conversation agent in Home Assistant.",
+  "@todoVoiceHint": {
+    "context": "Settings > To-do",
+    "description": "Description under that row. Keep Kiosk Satellite and Home Assistant unchanged. A blueprint is a Home Assistant template for a script.",
+    "x-locations": {
+      "device": [
+        "Settings > To-do"
+      ],
+      "remoteAdmin": [
+        "To-do"
+      ]
+    }
+  },
   "todoOverdue": "Overdue",
   "@todoOverdue": {
     "context": "To-do card",
