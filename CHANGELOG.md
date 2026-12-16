@@ -4,6 +4,7 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Hang up call by saying, a setting under Settings > Intercom > Talk, with its hint and its Stop word, Wake word and Stop word or wake word options, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite issue #1976).
 - Add Check for updates with its four schedules and Check on app start, two settings under Settings > Device > Updates, with their hints, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite issue #1967).
 - Add Stretch to fit readings, a switch under Min and Max in the settings of a native dashboard's Mini graph card, and the code editor's line for a lower_bound or upper_bound that is not a number, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite issue #1969).
 - Add Icon scale, a setting under Size in the settings of a native dashboard's Button, Tile, Template, Glance, Entities and Badges cards and of the cards that hold others, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite issue #1968).
