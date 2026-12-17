@@ -4,6 +4,7 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the warning under Settings > Camera > Enable camera when the selected camera stops delivering detection frames in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite issue #1992).
 - Add the Vacuum card of native dashboards in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: its name and description in the Add card picker, its Battery sensor and Animate icon settings, the names of its five buttons and the Vacuum commands feature of a Tile card (kiosk-satellite issue #1990).
 - Add View default, the first choice of Space between cards in the settings of a native dashboard's section, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
 - Add Space between cards and Space between sections, two rows under Layout in the Dashboard settings and the View settings of a native dashboard, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
