@@ -4,6 +4,7 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add View default, the first choice of Space between cards in the settings of a native dashboard's section, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
 - Add Space between cards and Space between sections, two rows under Layout in the Dashboard settings and the View settings of a native dashboard, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
 - Add Show background, a switch in the settings of a native dashboard's Badges card, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite issue #1974).
 - Add Hang up call by saying, a setting under Settings > Intercom > Talk, with its hint and its Stop word, Wake word and Stop word or wake word options, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite issue #1976).
