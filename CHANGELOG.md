@@ -4,6 +4,7 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add More lists, the row in the settings of a To-do card on native dashboards that picks the other lists a List or Chips card switches between, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite discussion #2002).
 - Add Colors and icons by state, the group in the settings of a native dashboard card that draws an entity's icon, with its hint and its Add color or icon button, in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
 - Add Clean rooms for a vacuum on native dashboards in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: the button's name, the dialog's Start cleaning button, the hint about the order the rooms are cleaned in and the line shown for a vacuum with no rooms set up.
 - Add the warning under Settings > Camera > Enable camera when the selected camera stops delivering detection frames in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite issue #1992).
