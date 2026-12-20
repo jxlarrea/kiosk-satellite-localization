@@ -11,7 +11,7 @@
   "kioskDownloading": "Đang tải xuống",
   "kioskOpen": "Mở",
   "kioskTip": "Mẹo",
-  "kioskMenuHint": "Vuốt từ cạnh trái để mở menu.",
+  "kioskMenuHint": "Vuốt sang phải để mở Điều khiển nhanh.",
   "kioskUnknownLink": "Liên kết kiosk không xác định",
   "kioskOpenAppFailed": "Không thể mở ứng dụng",
   "kioskWebViewMissing": "Chưa cài đặt Android System WebView",

@@ -11,7 +11,7 @@
   "kioskDownloading": "Загрузка",
   "kioskOpen": "Открыть",
   "kioskTip": "Подсказка",
-  "kioskMenuHint": "Проведите от левого края, чтобы открыть меню.",
+  "kioskMenuHint": "Проведите вправо, чтобы открыть Быстрое управление.",
   "kioskUnknownLink": "Неизвестная ссылка киоска",
   "kioskOpenAppFailed": "Не удалось открыть приложение",
   "kioskWebViewMissing": "Android System WebView не установлен",

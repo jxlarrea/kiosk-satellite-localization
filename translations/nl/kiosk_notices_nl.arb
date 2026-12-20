@@ -11,7 +11,7 @@
   "kioskDownloading": "Downloaden",
   "kioskOpen": "Openen",
   "kioskTip": "Tip",
-  "kioskMenuHint": "Veeg vanaf de linkerkant om het menu te openen.",
+  "kioskMenuHint": "Veeg naar rechts om Snelle bediening te openen.",
   "kioskUnknownLink": "Onbekende kiosk-link",
   "kioskOpenAppFailed": "Kon de app niet openen",
   "kioskWebViewMissing": "Android System WebView is niet geïnstalleerd",

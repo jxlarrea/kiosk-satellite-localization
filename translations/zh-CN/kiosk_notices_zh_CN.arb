@@ -11,7 +11,7 @@
   "kioskDownloading": "正在下载",
   "kioskOpen": "打开",
   "kioskTip": "提示",
-  "kioskMenuHint": "从屏幕左边缘滑动以打开菜单。",
+  "kioskMenuHint": "向右滑动即可打开快捷控制。",
   "kioskUnknownLink": "未知的 Kiosk 链接",
   "kioskOpenAppFailed": "无法打开应用",
   "kioskWebViewMissing": "未安装 Android System WebView",

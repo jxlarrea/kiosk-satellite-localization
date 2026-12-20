@@ -121,7 +121,7 @@
       "remoteAdmin": []
     }
   },
-  "kioskMenuHint": "Swipe from the left edge to open the menu.",
+  "kioskMenuHint": "Swipe right to open Quick Controls.",
   "@kioskMenuHint": {
     "context": "Kiosk screen > navigation, downloads and status notices",
     "description": "Translate the visible message. Keep placeholders and any technical names unchanged.",

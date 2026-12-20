@@ -11,7 +11,7 @@
   "kioskDownloading": "Pobieranie",
   "kioskOpen": "Otwórz",
   "kioskTip": "Wskazówka",
-  "kioskMenuHint": "Przesuń palcem od lewej krawędzi, aby otworzyć menu.",
+  "kioskMenuHint": "Przesuń w prawo, aby otworzyć Szybkie sterowanie.",
   "kioskUnknownLink": "Nieznany link kiosku",
   "kioskOpenAppFailed": "Nie udało się otworzyć aplikacji",
   "kioskWebViewMissing": "Android System WebView nie jest zainstalowany",

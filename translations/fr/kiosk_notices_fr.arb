@@ -11,7 +11,7 @@
   "kioskDownloading": "Téléchargement en cours",
   "kioskOpen": "Ouvrir",
   "kioskTip": "Astuce",
-  "kioskMenuHint": "Balayez depuis le bord gauche pour ouvrir le menu.",
+  "kioskMenuHint": "Balayez vers la droite pour ouvrir les Commandes rapides.",
   "kioskUnknownLink": "Lien de kiosque inconnu",
   "kioskOpenAppFailed": "Impossible d'ouvrir l'application",
   "kioskWebViewMissing": "Android System WebView n'est pas installé",

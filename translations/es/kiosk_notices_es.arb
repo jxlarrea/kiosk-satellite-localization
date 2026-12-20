@@ -11,7 +11,7 @@
   "kioskDownloading": "Descargando",
   "kioskOpen": "Abrir",
   "kioskTip": "Consejo",
-  "kioskMenuHint": "Desliza desde el borde izquierdo para abrir el menú.",
+  "kioskMenuHint": "Desliza hacia la derecha para abrir Controles rápidos.",
   "kioskUnknownLink": "Enlace del kiosko desconocido",
   "kioskOpenAppFailed": "No se pudo abrir la aplicación",
   "kioskWebViewMissing": "Android System WebView no está instalado",

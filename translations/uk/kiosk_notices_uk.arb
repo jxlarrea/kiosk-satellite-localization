@@ -11,7 +11,7 @@
   "kioskDownloading": "Завантаження…",
   "kioskOpen": "Відкрити",
   "kioskTip": "Підказка",
-  "kioskMenuHint": "Проведіть від лівого краю, щоб відкрити меню.",
+  "kioskMenuHint": "Проведіть праворуч, щоб відкрити Швидке керування.",
   "kioskUnknownLink": "Невідоме посилання кіоска",
   "kioskOpenAppFailed": "Не вдалося відкрити застосунок",
   "kioskWebViewMissing": "Android System WebView відсутній або вимкнений",
