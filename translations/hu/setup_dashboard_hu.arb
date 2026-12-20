@@ -1,0 +1,8 @@
+{
+  "@@locale": "hu",
+  "setupChooseDashboard": "Válassz vezérlőpultot",
+  "setupDashboardHelp": "Ezt fogja mutatni a kioszk induláskor.",
+  "setupSelectDashboard": "Vezérlőpult kiválasztása",
+  "setupSelectDashboardHelp": "Válaszd ki a vezérlőpultot, amelyet a kioszk megjelenít. Később megváltoztathatod a Beállításokban.",
+  "setupHeadlessGrants": "Ennek az eszköznek nincs képernyője, így az Android nem kérheti ezeket rajta. Add meg mindegyiket adb-n keresztül, majd fejezd be itt."
+}

@@ -1,0 +1,11 @@
+{
+  "@@locale": "hu",
+  "setupWelcome": "Üdvözlünk",
+  "setupConnect": "Csatlakozás",
+  "setupConnectSummary": "Home Assistant URL és token",
+  "setupDashboard": "Vezérlőpult",
+  "setupDashboardSummary": "Amit a kioszk mutat",
+  "setupRecommendedSummary": "Ajánlott beállítások",
+  "setupPermissions": "Engedélyek",
+  "setupPermissionsSummary": "Amire a beállításnak szüksége van"
+}
