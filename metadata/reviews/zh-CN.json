@@ -37346,5 +37346,53 @@
     "translation": "7c800efda946ab37106cb30b8f0dbda88e05e17467395d4e1d6f82f7de3d152d",
     "author": "Xavier Larrea",
     "ownerAuthored": true
+  },
+  "kioskTutorialOpenQuickControls": {
+    "source": "83e489fba231eb7411d70346d7be88ab350de11b7ef1c76516875a5da9a972d8",
+    "translation": "a38634436cff21bd73626c46e8f4f249e5487700dfa1dcc54c6820174a3a6bbd",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "kioskTutorialTopViews": {
+    "source": "cd00ece08b64329742ac0c8093db95d810aee0de41765764f461ac33b76640e3",
+    "translation": "00fd5a4242d8cf4f65594c54049d21d5ab2c15738072e2cea247a9faaa66fa44",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "kioskTutorialGotIt": {
+    "source": "d29b40b20611d84dcbf457d7bb89fd192d390bae30852640390d0b8ce582f7e0",
+    "translation": "de32e20193ad104208b76827aba34935d0f9864e271733f85915c19fbfacf902",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "kioskTutorialBody": {
+    "source": "352f48f176b487dc9a2b338f10a9bee7399ffc03a292c5b225dc21dc16e09355",
+    "translation": "40b78c34eb71eece5f335466a9fa6add67f913d2170eb519dee41d01bb085ecf",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "kioskTutorialTitle": {
+    "source": "f39282a07e537be6a4612331a8a4637c594b6b202c67ae4f1bf574e5909c250f",
+    "translation": "6ccb80815de0feb074159cae9de1da75d7cc9dabf95533d3ff0a0159eef6879f",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "kioskTutorialRightBottomViews": {
+    "source": "4873d036442a4aa4603a68eead95f6f31b84b0f6cde6262ddbe7ea82c35f507a",
+    "translation": "675cefde5d0c70adf040d8d0d7236fcb8a7671dc581b815344d68692a90b2bb8",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "kioskTutorialSides": {
+    "source": "ee1c8ceb34385e7ef65b003f929277ab3e9e1331aefd789cff35bfa011128953",
+    "translation": "62e8a51455aeb5b059ca35fd8708b10c97a9343bd928525748d7803c2cb54660",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "kioskTutorialEyebrow": {
+    "source": "c7baad0c06f64892e6b5a9d2b2c3e2bbbb01f664f9e138f922076582fe7e616c",
+    "translation": "cf374a77c268bf8200c2729af6b1f408685f485cec5e93e1e7b1fb0d66ab82d4",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
   }
 }

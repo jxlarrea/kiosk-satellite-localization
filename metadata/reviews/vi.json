@@ -37241,5 +37241,53 @@
     "translation": "c5e1cabc5276b3accba12cefed12a20307eacb984195706e9c0793c701c4dd88",
     "author": "Xavier Larrea",
     "ownerAuthored": true
+  },
+  "kioskTutorialOpenQuickControls": {
+    "source": "83e489fba231eb7411d70346d7be88ab350de11b7ef1c76516875a5da9a972d8",
+    "translation": "37ad936a2e0e28fb39eb424c35bde47a5ffb84f7685cf35b17b21bf694f59bc1",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "kioskTutorialGotIt": {
+    "source": "d29b40b20611d84dcbf457d7bb89fd192d390bae30852640390d0b8ce582f7e0",
+    "translation": "9bb829684063eb217d38c1c03fec108de018f646bc4e7156fa300d52687d9467",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "kioskTutorialSides": {
+    "source": "ee1c8ceb34385e7ef65b003f929277ab3e9e1331aefd789cff35bfa011128953",
+    "translation": "4fc9a43935b0f9fd577be323de8ed3b26eeb6aaaa3efe7347f6886bd8bc6ec10",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "kioskTutorialTitle": {
+    "source": "f39282a07e537be6a4612331a8a4637c594b6b202c67ae4f1bf574e5909c250f",
+    "translation": "6a299af1cf883b320d339f64bbdb0a8967df98c3f3536f28175375a7f121c7fd",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "kioskTutorialTopViews": {
+    "source": "cd00ece08b64329742ac0c8093db95d810aee0de41765764f461ac33b76640e3",
+    "translation": "dbb6041992129a09b0575e98b6f9638654114380255e048da96f89314b9cc83b",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "kioskTutorialEyebrow": {
+    "source": "c7baad0c06f64892e6b5a9d2b2c3e2bbbb01f664f9e138f922076582fe7e616c",
+    "translation": "2566630860a187d85a1666c0d2ce862eaafaa696083e33997ca3ffa099d928b0",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "kioskTutorialBody": {
+    "source": "352f48f176b487dc9a2b338f10a9bee7399ffc03a292c5b225dc21dc16e09355",
+    "translation": "5e287016c958d7625455b13ac4772b4a5ddbe5c790f3ce8583b949532613ea20",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "kioskTutorialRightBottomViews": {
+    "source": "4873d036442a4aa4603a68eead95f6f31b84b0f6cde6262ddbe7ea82c35f507a",
+    "translation": "f21c158c81dd10a0d50f06fac3a236ec802bdf22b3c52b1b0a534d536420ac4f",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
   }
 }

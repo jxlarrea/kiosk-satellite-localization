@@ -37246,5 +37246,53 @@
     "translation": "fb397a42956ccd3dcdc21d0d7b1f78a394519175a30e8d2f6c03e57c39e49b1b",
     "author": "Xavier Larrea",
     "ownerAuthored": true
+  },
+  "kioskTutorialGotIt": {
+    "source": "d29b40b20611d84dcbf457d7bb89fd192d390bae30852640390d0b8ce582f7e0",
+    "translation": "d96d52cc53700dcf2164958b259cf441609a8f29453fc3eccbd0238caa621111",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "kioskTutorialEyebrow": {
+    "source": "c7baad0c06f64892e6b5a9d2b2c3e2bbbb01f664f9e138f922076582fe7e616c",
+    "translation": "2cdd408e25d61589a98c85843a78a2831162f0f9a0a72cb8b96d3ace15f24ff2",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "kioskTutorialBody": {
+    "source": "352f48f176b487dc9a2b338f10a9bee7399ffc03a292c5b225dc21dc16e09355",
+    "translation": "341cdb38bdc646d1712e0760cb7acf5d6d61cc3a7f4a29da93cee0aa81124a87",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "kioskTutorialRightBottomViews": {
+    "source": "4873d036442a4aa4603a68eead95f6f31b84b0f6cde6262ddbe7ea82c35f507a",
+    "translation": "2f8d5d279c65cb0257c44882c7b3912bb2ccb645bb917e99e656f2b698872641",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "kioskTutorialSides": {
+    "source": "ee1c8ceb34385e7ef65b003f929277ab3e9e1331aefd789cff35bfa011128953",
+    "translation": "671c1d45415e49dd59a8f4b7305cfb352ab4ec6ef0b1dee3ddadfdebc8cf8a33",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "kioskTutorialTopViews": {
+    "source": "cd00ece08b64329742ac0c8093db95d810aee0de41765764f461ac33b76640e3",
+    "translation": "ae1e36eba4b8bc9e87e01b4b5e8646d0c7135e032f5ccd1df6e842b44caee302",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "kioskTutorialTitle": {
+    "source": "f39282a07e537be6a4612331a8a4637c594b6b202c67ae4f1bf574e5909c250f",
+    "translation": "25685b6c3c1e8373d9180a4582fc5a2419193db879c3c6bee1cbe1612fbfc798",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "kioskTutorialOpenQuickControls": {
+    "source": "83e489fba231eb7411d70346d7be88ab350de11b7ef1c76516875a5da9a972d8",
+    "translation": "a1395f213df4323e59d49e4d2d787c6801fdc81e84825a47a4b3221d90f97e74",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
   }
 }
