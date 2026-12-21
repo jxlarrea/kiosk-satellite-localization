@@ -1,7 +1,7 @@
 {
   "@@locale": "vi",
   "setupConnectHeading": "Kết nối tới Home Assistant",
-  "setupConnectLead": "Nhập URL Home Assistant và token truy cập dài hạn.",
+  "setupConnectLead": "Nhập URL Home Assistant và mã thông báo truy cập dài hạn.",
   "setupBaseUrl": "URL cơ sở Home Assistant",
   "setupToken": "Mã thông báo truy cập dài hạn",
   "setupScanQr": "Quét mã QR",

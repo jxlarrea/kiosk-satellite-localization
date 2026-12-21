@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Record the Vietnamese wording updates by Tan Tran from PR #23, with 49 reviewed messages. Apply 18 maintainer corrections: restore the key: value syntax in three code editor errors, keep Silence after as the setting name in the Keep music hints, name Lockdown Mode Chế độ khóa chặt everywhere, keep Enable AI logging as Meta's English label and fix the More menu, Show background, Clear all and the Timers card hint. Use Chế độ khóa chặt in the three Lockdown Mode permissions of Users & Roles as well.
+
 - Use Gyorsvezérlés for Quick Controls in the Hungarian Overview title, the Overview summaries in Settings and the hint of Allow Quick Controls, and reword the Hungarian footer credit.
 
 - Record the complete Hungarian translation by gnagy78 from PR #22, with 6,152 reviewed messages. Add the 54 messages added since the PR was synced as owner additions, including the Users step of the setup wizard, the Compass tutorial shown after setup and the Quick Controls settings. Update the 12 messages whose English changed since then, and translate the Pill card name, HTML5 Geolocation and the Home Assistant Media and Immich Media screensaver modes, which were left in English.

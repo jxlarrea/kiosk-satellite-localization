@@ -22,7 +22,7 @@
   "screensaverDetectionPeopleInView": "Số người trong khung hình: {count}.",
   "screensaverDetectionAiLogging": "Ghi nhật ký AI",
   "screensaverDetectionAiLoggingOn": "Bật. Trạng thái có người cập nhật trong vài giây và có kèm số người.",
-  "screensaverDetectionAiLoggingOff": "Bật \"Bật Ghi nhật ký AI\" trong dịch vụ AI của Meta để trạng thái có người cập nhật trong vài giây và có kèm số người. Tùy chọn vẫn bật sau khi khởi động lại.",
+  "screensaverDetectionAiLoggingOff": "Bật \"Enable AI logging\" trong dịch vụ AI của Meta để trạng thái có người cập nhật trong vài giây và có kèm số người. Tùy chọn vẫn bật sau khi khởi động lại.",
   "screensaverDetectionOpen": "Mở",
   "screensaverDetectionOpenRemote": "Mở trên thiết bị"
 }

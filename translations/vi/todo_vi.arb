@@ -30,7 +30,7 @@
   "todoDueTodayAt": "Hôm nay {time}",
   "todoDueOverdue": "Quá hạn · {date}",
   "todoDueDateAt": "{date} {time}",
-  "todoMore": "Thêm",
+  "todoMore": "Tùy chọn khác",
   "todoSortBy": "Sắp xếp theo",
   "todoSortManual": "Thứ tự của tôi",
   "todoSortDue": "Ngày đến hạn",
