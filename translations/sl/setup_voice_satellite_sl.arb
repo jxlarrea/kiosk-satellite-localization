@@ -1,9 +1,12 @@
 {
   "@@locale": "sl",
   "setupApplyRecommended": "Uporabi priporočene nastavitve kioska",
+  "setupKioskDefaultsHeading": "Privzete nastavitve kioska",
+  "setupCustomizeRecommended": "Prilagodi posamezne nastavitve (omogočeno: {enabled} od {total})",
   "setupPullRefresh": "Osvežitev s potegom navzdol",
   "setupAutoplay": "Samodejno predvajanje zvoka in videa",
   "setupVoiceLead": "Ta kiosk spremenite v glasovnega pomočnika za Home Assistant. Vse lahko pozneje spremenite.",
+  "setupVoiceAddAgainHint": "Po nastavitvi dodajte ta kiosk v sistemu Home Assistant v razdelku Nastavitve, Naprave in storitve, kjer je prikazan kot odkrit. Če je Home Assistant kiosk že imel, bo tam zahteval nov šifrirni ključ s strani ESPHome.",
   "setupRecommendedWall": "Zagon ob vklopu naprave, vedno vklopljen zaslon ter optimizirano predvajanje Home Assistant in poraba energije v ozadju.",
   "setupVoicePipelineHelp": "Cevovod Assist, ki se odziva na aktivacijsko besedo.",
   "setupVoiceEngineHelp": "Mehanizem, ki posluša aktivacijsko besedo."

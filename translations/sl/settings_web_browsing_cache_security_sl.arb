@@ -5,5 +5,12 @@
   "settingAllowMixedContentTitle": "Dovoli mešano vsebino",
   "settingAllowMixedContentDescription": "Stranem HTTPS dovoli nalaganje nezavarovanih virov HTTP. Pomaga, ko nadzorna plošča https:// prikazuje vsebino http://, ki jo vmeša Home Assistant.",
   "settingIgnoreSslErrorsTitle": "Prezri napake SSL",
-  "settingIgnoreSslErrorsDescription": "Sprejme nezaupanja vredna ali samopodpisana potrdila. Uporabljajte samo v svojem omrežju, saj onemogoči preverjanje potrdil."
+  "settingIgnoreSslErrorsDescription": "Sprejme nezaupanja vredna ali samopodpisana potrdila. Uporabljajte samo v svojem omrežju, saj onemogoči preverjanje potrdil.",
+  "settingBrowserUserAgentTitle": "Uporabniški agent po meri",
+  "settingBrowserUserAgentDescription": "Spletnim mestom se pošlje namesto privzetega uporabniškega agenta. Pustite prazno, če želite uporabiti privzetega.",
+  "webGeolocationSection": "Geolokacija HTML5",
+  "settingWebGeolocationTitle": "Omogoči dostop do geolokacije",
+  "settingWebGeolocationDescription": "Stranem, kot sta vremenski radar ali zemljevid, omogoči branje lokacije naprave. Zahtevajo jo lahko samo strani, naložene prek HTTPS.",
+  "webGeolocationPermissionHeld": "Strani lahko berejo lokacijo naprave.",
+  "webGeolocationPermissionMissing": "Brez tega strani ne morejo brati lokacije naprave."
 }

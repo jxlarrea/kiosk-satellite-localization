@@ -6,6 +6,8 @@
   "settingPullToRefreshDescription": "Stran znova naložite tako, da jo z vrha povlečete navzdol. Privzeto izklopljeno: na nadzorni plošči, po kateri se pomikate, se hitro zgodi nehoten poteg.",
   "settingPullToRefreshClearCacheTitle": "Počisti predpomnilnik ob osvežitvi s potegom",
   "settingPullToRefreshClearCacheDescription": "Poteg pred vnovičnim nalaganjem počisti tudi spletni predpomnilnik in modele aktivacijske besede, zato se vse naloži na novo. Prijava in shranjeni podatki strani se ohranijo.",
+  "settingBrowserRenderScaleTitle": "Merilo upodabljanja",
+  "settingBrowserRenderScaleDescription": "Nadzorne plošče in spletne strani izriše v nižji ločljivosti in jih poveča, da zapolnijo zaslon. Nižje vrednosti na zaslonih z visoko ločljivostjo zmanjšajo obremenitev grafičnega procesorja in segrevanje, besedilo pa je manj ostro. Sprememba znova naloži stran.",
   "settingBrowserZoomTitle": "Raven povečave",
   "settingBrowserZoomDescription": "Prilagodi velikost celotne strani. Nad 1x za stenske tablice, ki jih gledate od daleč; pod 1x na majhen zaslon spravi več nadzorne plošče.",
   "settingPinchToZoomTitle": "Omogoči povečavo z razmikom prstov",

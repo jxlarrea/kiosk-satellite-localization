@@ -2,6 +2,7 @@
   "@@locale": "sl",
   "setupConnectHeading": "Povezava s sistemom Home Assistant",
   "setupConnectLead": "Vnesite URL Home Assistant in dolgotrajni dostopni žeton.",
+  "setupTokenHelp": "Ustvarite ga v sistemu Home Assistant na zavihku Varnost v svojem profilu. Za polno delovanje je priporočen skrbniški žeton.",
   "setupBaseUrl": "Osnovni URL Home Assistant",
   "setupToken": "Dolgotrajni dostopni žeton",
   "setupScanQr": "Preberi kodo QR",

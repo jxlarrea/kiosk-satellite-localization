@@ -3,9 +3,13 @@
   "setupWelcome": "Dobrodošli",
   "setupConnect": "Povezava",
   "setupConnectSummary": "URL in žeton Home Assistant",
+  "setupUsers": "Uporabniki",
+  "setupUsersSummary": "Profili gospodinjstva",
   "setupDashboard": "Nadzorna plošča",
   "setupDashboardSummary": "Privzeti osrednji pogled",
   "setupRecommendedSummary": "Aktivacijska beseda in privzete nastavitve kioska",
+  "setupVoiceHeadlessSummary": "Pomočnik in aktivacijska beseda",
   "setupPermissions": "Dovoljenja",
-  "setupPermissionsSummary": "Kaj potrebuje nastavitev"
+  "setupPermissionsSummary": "Kaj potrebuje nastavitev",
+  "setupStepProgress": "Korak {current} od {total}"
 }

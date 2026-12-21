@@ -5,5 +5,7 @@
   "setupQrTitle": "Preberite kodo QR žetona",
   "setupQrHelp": "Prikaže se ob na novo ustvarjenem žetonu v vašem profilu Home Assistant.",
   "setupQrFlashOff": "Izklopi svetilko",
-  "setupQrFlashOn": "Vklopi svetilko"
+  "setupQrFlashOn": "Vklopi svetilko",
+  "setupQrScreenLightOff": "Izklopi zaslonsko osvetlitev",
+  "setupQrScreenLightOn": "Vklopi zaslonsko osvetlitev"
 }
