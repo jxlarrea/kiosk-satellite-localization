@@ -1,7 +1,7 @@
 {
   "@@locale": "hu",
   "settingKioskAllowDrawerTitle": "Menü engedélyezése gyorsműveletekkel",
-  "settingKioskAllowQuickControlsDescription": "A kilépési gesztus vagy PIN nélkül mutatja a menüt, az alább kiválasztott műveletekre korlátozva. Klasszikus navigációban szélső csúsztatás nyitja meg. Compass módban ez a Gyors vezérlők nézet.",
+  "settingKioskAllowQuickControlsDescription": "A kilépési gesztus vagy PIN nélkül mutatja a menüt, az alább kiválasztott műveletekre korlátozva. Klasszikus navigációban szélső csúsztatás nyitja meg. Compass módban ez a Gyorsvezérlés nézet.",
   "settingKioskAllowDashboardTitle": "Vezérlőpult",
   "settingKioskAllowDashboardDescription": "A kezdőoldal újratöltése.",
   "settingKioskAllowHaKioskTitle": "HA kioszk mód",

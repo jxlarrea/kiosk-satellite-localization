@@ -1,5 +1,5 @@
 {
   "@@locale": "hu",
-  "settingsMadeBy": "Készítette {heart} segítségével: {author}",
+  "settingsMadeBy": "{heart} Készítette: {author}",
   "settingsBuyCoffee": "Vegyél nekem egy kávét"
 }

@@ -8628,9 +8628,14 @@
   },
   "overviewQuick": {
     "source": "668203cdcb2a254837702f592056454027021c51e37bf0a39a15c2953f0f41ef",
-    "translation": "6c523f0d739a3fa78e52df5129821b16526c4990a310a134b3f628ed98d2f268",
+    "translation": "a4a31b58baab3b659c35977f7f483db5d3452c824045a901030094e244dadfa1",
     "author": "gnagy78",
-    "provenance": "bf1d7e9e1e6c4e6a68012b621595696940ad7e3262cb0a0160de9b7e72d69560"
+    "provenance": "bf1d7e9e1e6c4e6a68012b621595696940ad7e3262cb0a0160de9b7e72d69560",
+    "maintainerCorrection": {
+      "reviewer": "Xavier Larrea",
+      "originalTranslation": "6c523f0d739a3fa78e52df5129821b16526c4990a310a134b3f628ed98d2f268",
+      "reason": "Use Gyorsvezérlés, the term for Quick Controls everywhere else"
+    }
   },
   "overviewReload": {
     "source": "227c1f24d2df048aee2708003e21eca5bd649293f6059c36dfaf9b3912519497",
@@ -15468,9 +15473,14 @@
   },
   "settingsMadeBy": {
     "source": "a234ded904a60c040aff12d88a7fa4a6169cd1e060f8b6899b3aa746db1963cd",
-    "translation": "afe49177e9470c900fcd73d68342c5f30beb3018106cc1ac0b6fb3ed0c331ace",
+    "translation": "290c6fa50407f79c33995b75b4dae8def7de5b7f4bd03e8e07ebb1ca9a2c0652",
     "author": "gnagy78",
-    "provenance": "bf1d7e9e1e6c4e6a68012b621595696940ad7e3262cb0a0160de9b7e72d69560"
+    "provenance": "bf1d7e9e1e6c4e6a68012b621595696940ad7e3262cb0a0160de9b7e72d69560",
+    "maintainerCorrection": {
+      "reviewer": "Xavier Larrea",
+      "originalTranslation": "afe49177e9470c900fcd73d68342c5f30beb3018106cc1ac0b6fb3ed0c331ace",
+      "reason": "Reword the footer credit so it reads naturally"
+    }
   },
   "settingsBuyCoffee": {
     "source": "8d685519b7beba00db795f2e9112ed1aca97bde3c425b15f501ebcf83d235365",
@@ -17568,9 +17578,14 @@
   },
   "settingKioskAllowQuickControlsDescription": {
     "source": "4a076c5243267cd032eed86821bceddb1f91af4259847bd2ea0ff0600aaa3f5d",
-    "translation": "961d4fdf112352769dc12c0e6434073a6310a56f5f3155d0b65df47dc88cab0c",
+    "translation": "d281f08b901f525c652f50a75a9371fe4415c7df66996cc867a2b2cbcc2d84b1",
     "author": "gnagy78",
-    "provenance": "bf1d7e9e1e6c4e6a68012b621595696940ad7e3262cb0a0160de9b7e72d69560"
+    "provenance": "bf1d7e9e1e6c4e6a68012b621595696940ad7e3262cb0a0160de9b7e72d69560",
+    "maintainerCorrection": {
+      "reviewer": "Xavier Larrea",
+      "originalTranslation": "961d4fdf112352769dc12c0e6434073a6310a56f5f3155d0b65df47dc88cab0c",
+      "reason": "Use Gyorsvezérlés, the term for Quick Controls everywhere else"
+    }
   },
   "settingKioskAllowDashboardTitle": {
     "source": "940641c1ab7e17d2e29a64039b0662fd255240e68438232eba364197045012b3",
@@ -20182,9 +20197,14 @@
   },
   "settingsMenuOverviewSummary": {
     "source": "2e541f8c3699e517c69dfc2e5c52d83f0335e6f4e3f787e98bbe1d21b745922d",
-    "translation": "370f3c75b277f650ac17cf79b89272e936d195e322acff5a89d207eb3a052980",
+    "translation": "10008809ad0a6e6e46f4ab0d3cf3b0a18a481cc6b9d29e9ed21229e9d6167f08",
     "author": "gnagy78",
-    "provenance": "bf1d7e9e1e6c4e6a68012b621595696940ad7e3262cb0a0160de9b7e72d69560"
+    "provenance": "bf1d7e9e1e6c4e6a68012b621595696940ad7e3262cb0a0160de9b7e72d69560",
+    "maintainerCorrection": {
+      "reviewer": "Xavier Larrea",
+      "originalTranslation": "370f3c75b277f650ac17cf79b89272e936d195e322acff5a89d207eb3a052980",
+      "reason": "Use Gyorsvezérlés, the term for Quick Controls everywhere else"
+    }
   },
   "settingsMenuLockdown": {
     "source": "4e2d5727212a7327bb8ddc594a7154631e90ffc11400a1f3002fe8c5afa97e07",
@@ -20284,9 +20304,14 @@
   },
   "settingsMenuOverviewHeadlessSummary": {
     "source": "bdabc6fbeabf84578fdf33002172cc237c4247d669fcff45d5fd664fab8c43ac",
-    "translation": "8f101f6a87a4ebae6716c01461615b6bcfd9202ac5a692c7f4a2035051087520",
+    "translation": "83c736e1e04d8ccf772da01a390db726fb24b15a5c353c5ec1fdae53587e23bf",
     "author": "gnagy78",
-    "provenance": "bf1d7e9e1e6c4e6a68012b621595696940ad7e3262cb0a0160de9b7e72d69560"
+    "provenance": "bf1d7e9e1e6c4e6a68012b621595696940ad7e3262cb0a0160de9b7e72d69560",
+    "maintainerCorrection": {
+      "reviewer": "Xavier Larrea",
+      "originalTranslation": "8f101f6a87a4ebae6716c01461615b6bcfd9202ac5a692c7f4a2035051087520",
+      "reason": "Use Gyorsvezérlés, the term for Quick Controls everywhere else"
+    }
   },
   "settingsMenuHomeAssistantHeadlessSummary": {
     "source": "486e08f34d7617361e40a98275ab6df55b7521170228bbd50ad1dc0500317871",
