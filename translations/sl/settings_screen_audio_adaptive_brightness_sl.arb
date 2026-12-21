@@ -6,6 +6,8 @@
   "settingAdaptiveUseEntityDescription": "Raven svetlobe v prostoru prebere iz senzorja Home Assistant.",
   "settingAdaptiveLightEntityTitle": "Entiteta senzorja svetlobe",
   "settingAdaptiveLightEntityDescription": "Senzor Home Assistant, ki sporoča raven svetlobe v luksih.",
+  "settingAdaptiveResponseDelayTitle": "Zakasnitev odziva",
+  "settingAdaptiveResponseDelayDescription": "Po upadu svetlobe počaka toliko časa, preden zatemni zaslon, da ga mimobežne sence ne zatemnijo. Nastavite 0 za takojšnjo zatemnitev.",
   "settingAdaptiveMinBrightnessTitle": "Najmanjša svetlost",
   "settingAdaptiveMinBrightnessDescription": "Svetlost zaslona v temnem prostoru.",
   "settingAdaptiveMaxBrightnessTitle": "Največja svetlost",
