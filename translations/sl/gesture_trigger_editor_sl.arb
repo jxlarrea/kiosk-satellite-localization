@@ -43,5 +43,10 @@
   "gestureSequenceError": "Dodajte vsaj dva kota.",
   "gesturePluginTrigger": "Sprožilec vtičnika",
   "gesturePluginTriggerField": "Sprožilec",
-  "gesturePluginTriggerHelp": "Najprej v upravitelju vtičnikov omogočite vtičnik s sprožilci."
+  "gesturePluginTriggerHelp": "Najprej v upravitelju vtičnikov omogočite vtičnik s sprožilci.",
+  "gestureButton": "Gumb",
+  "gesturePress": "Pritisk",
+  "gestureDoublePress": "Dvojni pritisk",
+  "gestureHoldPress": "Pridržanje",
+  "gestureButtonDefaults": "Pritisk gumba, ki ga ne uporablja nobena kretnja, ohrani svojo običajno nalogo: gumb za dejanje sprejme, ustavi ali opusti, kar zvoni, sicer pa začne glasovni ukaz, gumb za mikrofon utiša integracijo Voice Satellite, gumba za glasnost pa spreminjata glasnost."
 }

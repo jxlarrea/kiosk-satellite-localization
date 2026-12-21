@@ -16,6 +16,7 @@
   "intercomPeerKey": "Drug ključ interkoma",
   "intercomNoAnswer": "Ni odgovora",
   "intercomDidNotAnswer": "Brez odziva",
+  "intercomConnectionLost": "Povezava je bila prekinjena",
   "intercomVoiceFailed": "Glasovna povezava ni uspela",
   "intercomCancelled": "Preklicano",
   "intercomPageMic": "Stran je prevzela mikrofon",
@@ -29,6 +30,7 @@
   "intercomIsCalling": "kliče",
   "intercomIsAnnouncing": "razglaša",
   "intercomCalling": "Klicanje …",
+  "intercomAnswersWithCameraIn": "Kamera se vklopi čez {seconds} s",
   "intercomAnswersIn": "Samodejni sprejem čez {seconds} s",
   "intercomRinging": "Zvonjenje",
   "intercomConnecting": "Povezovanje …",
@@ -57,5 +59,15 @@
   "intercomInCallName": "V klicu s kioskom {name}",
   "intercomNameAnnouncing": "{name} razglaša",
   "intercomHaMessage": "Home Assistant: {message}",
-  "intercomEndCall": "Končaj klic"
+  "intercomEndCall": "Končaj klic",
+  "intercomVoiceCall": "Glasovni klic",
+  "intercomVideoCall": "Videoklic",
+  "intercomVoiceOnly": "Samo glas",
+  "intercomVideoAnswer": "Z videom",
+  "intercomSwitchCamera": "Zamenjaj kamero",
+  "intercomCameraButton": "Kamera",
+  "intercomCameraOff": "Kamera je izklopljena",
+  "intercomYourCameraOff": "Vaša kamera je izklopljena",
+  "intercomVideoReconnecting": "Vnovično povezovanje videa …",
+  "intercomCameraOffNotice": "Kamera je izklopljena. Ta kiosk lahko prikazuje video, ne more pa ga pošiljati."
 }

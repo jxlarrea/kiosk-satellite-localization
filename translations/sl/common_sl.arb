@@ -30,6 +30,8 @@
   "commonSaveFailed": "Shranjevanje ni uspelo",
   "commonColorWhite": "Bela",
   "commonColorWarm": "Topla",
+  "commonColorRecent": "Nedavne",
+  "commonColorOpacity": "Neprosojnost",
   "commonColorAmber": "Jantarna",
   "commonColorRed": "Rdeča",
   "commonColorGreen": "Zelena",
@@ -44,5 +46,7 @@
   "commonLoading": "Nalaganje …",
   "commonChoose": "Izberi",
   "dlnaPortInvalid": "Vnesite vrata od 1024 do 65535 ali pustite polje prazno",
-  "commonSelectAll": "Izberi vse"
+  "commonSelectAll": "Izberi vse",
+  "commonClearAll": "Počisti vse",
+  "commonSkip": "Preskoči"
 }

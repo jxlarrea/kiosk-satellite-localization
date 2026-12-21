@@ -63,5 +63,8 @@
   "fleetErrorInvalidIdentity": "Ta naslov ni vrnil veljavne identitete kioska.",
   "fleetErrorAlreadyMember": "Ta kiosk že pripada tej floti.",
   "fleetErrorIsLeader": "Ta kiosk vodi floto.",
-  "fleetErrorOtherLeader": "Ta kiosk že sledi drugemu vodji."
+  "fleetErrorOtherLeader": "Ta kiosk že sledi drugemu vodji.",
+  "fleetPluginsNames": "Vtičniki: {names}",
+  "fleetCouldNotInstallNameReason": "Vtičnika {name} ni bilo mogoče namestiti: {reason}",
+  "fleetReinstallNameOnThisKioskToSyncIt": "Za sinhronizacijo znova namestite vtičnik {name} na tem kiosku"
 }

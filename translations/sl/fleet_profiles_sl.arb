@@ -38,5 +38,7 @@
   "fleetSyncToName": "Sinhroniziraj s kioskom {name}",
   "fleetDefault": "Privzeto",
   "fleetNone": "Brez",
-  "fleetSearchProfiles": "Poimenovani seznami, ki jih lahko dodelite sledilcu: kategorije, poverilnice, nadzorna plošča in izpuščene nastavitve."
+  "fleetSearchProfiles": "Poimenovani seznami, ki jih lahko dodelite sledilcu: kategorije, poverilnice, nadzorna plošča in izpuščene nastavitve.",
+  "fleetIncludeNativeDashboards": "Vključi izvorne nadzorne plošče",
+  "fleetIncludeNativeDashboardsHint": "Kioski s tem profilom si delijo vse izvorne nadzorne plošče. Glavno kopijo hrani vodja."
 }

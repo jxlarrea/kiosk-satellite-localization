@@ -15,6 +15,8 @@
   "drawerLockdown": "Način zaklepa",
   "drawerHoldOff": "Izklopi način zadržanja",
   "drawerHoldOn": "Vklopi način zadržanja",
+  "drawerBatterySaverOff": "Izklopi način varčevanja z baterijo",
+  "drawerBatterySaverOn": "Vklopi način varčevanja z baterijo",
   "drawerApps": "Aplikacije",
   "drawerClearCache": "Počisti spletni predpomnilnik",
   "drawerRestartDevice": "Znova zaženi napravo",
@@ -27,5 +29,7 @@
   "drawerHoldHelp": "Ohranjevalnik zaslona in časovniki so začasno ustavljeni · dotaknite se za izklop",
   "drawerThemeDark": "Temna",
   "drawerThemeLight": "Svetla",
-  "drawerThemeAndroid": "Kot v Androidu"
+  "drawerThemeAndroid": "Kot v Androidu",
+  "drawerItemsSearch": "Iskanje elementov menija",
+  "drawerItemsSettingsKept": "Vedno prikazano, dokler je oddaljeno skrbništvo izklopljeno."
 }

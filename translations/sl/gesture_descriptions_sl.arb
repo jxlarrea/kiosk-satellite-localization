@@ -22,5 +22,8 @@
   "gestureOpenApp": "Odpri aplikacijo {package}",
   "gestureRun": "Zaženi {value}",
   "gestureTriggerAction": "Sproži {value}",
-  "gestureFireEvent": "Sproži dogodek {value}"
+  "gestureFireEvent": "Sproži dogodek {value}",
+  "gestureDescribeButtonPress": "Pritisni gumb {button}",
+  "gestureDescribeButtonDouble": "Dvakrat pritisni gumb {button}",
+  "gestureDescribeButtonHold": "Pridrži gumb {button}"
 }

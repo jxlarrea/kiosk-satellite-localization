@@ -8,5 +8,12 @@
   "aboutDownloadProgress": "Prenašanje … {percent} %",
   "aboutDownloadFailed": "Posodobitev ni uspela: {error}",
   "aboutAlreadyCurrent": "Že posodobljeno",
-  "aboutInstallHelp": "Prenos poteka na tablici; namestitev morate potrditi na zaslonu tablice."
+  "aboutInstallHelp": "Prenos poteka na tablici; namestitev morate potrditi na zaslonu tablice.",
+  "aboutSystem": "Sistem",
+  "aboutSystemVersion": "Različica ROM",
+  "aboutSystemVerifying": "Preverjanje …",
+  "aboutSystemInstalling": "Nameščanje …",
+  "aboutSystemRestartHelp": "Naprava se za namestitev posodobitve dvakrat znova zažene in je nekaj minut brez povezave.",
+  "aboutSystemManual": "Na voljo je nova sistemska slika",
+  "aboutSystemManualHelp": "Različica {version} nove sistemske slike za Echo Dot se namesti ročno, ne kot posodobitev."
 }
