@@ -12,5 +12,9 @@
   "mediaDefaultFill": "Privzeto",
   "mediaFillOff": "Izklopljeno",
   "mediaFillSmart": "Pametno",
-  "mediaFillAlways": "Vedno"
+  "mediaFillAlways": "Vedno",
+  "settingSendspinFullscreenSplitHideArtTitle": "Skrij naslovnico albuma",
+  "settingSendspinFullscreenSplitHideArtDescription": "Ko je »Zdaj se predvaja« prikazan ob ohranjevalniku zaslona, prikaže samo podatke o skladbi in kontrolnike.",
+  "settingSendspinFullscreenSplitHideLyricsTitle": "Skrij besedilo pesmi",
+  "settingSendspinFullscreenSplitHideLyricsDescription": "Ko je »Zdaj se predvaja« prikazan ob ohranjevalniku zaslona, odstrani gumb za besedilo pesmi in besedilo pesmi."
 }

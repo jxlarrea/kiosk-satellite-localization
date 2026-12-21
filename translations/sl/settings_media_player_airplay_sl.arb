@@ -1,0 +1,13 @@
+{
+  "@@locale": "sl",
+  "settingAirplayEnabledTitle": "Omogoči sprejemnik AirPlay",
+  "settingAirplayEnabledDescription": "Naprava se v meniju AirPlay v napravi iPhone, iPad ali Mac prikaže kot zvočnik AirPlay.",
+  "settingAirplayNameTitle": "Ime zvočnika",
+  "settingAirplayNameDescription": "Ime v meniju AirPlay. Če je prazno, se uporabi ime naprave.",
+  "settingAirplaySenderVolumeTitle": "Sledi glasnosti pošiljatelja",
+  "settingAirplaySenderVolumeDescription": "Kontrolnik glasnosti v napravi iPhone, iPad ali Mac spreminja, kako glasno predvaja ta naprava. Če je izklopljeno, to določa samo glasnost te naprave.",
+  "settingAirplaySyncOffsetDescription": "Negativna vrednost predvaja to napravo prej, da se zvok uskladi z videom na pošiljatelju. Uveljavi se takoj.",
+  "settingAirplayTakeoverTitle": "Dovoli, da prevzame drug pošiljatelj",
+  "settingAirplayTakeoverDescription": "Druga naprava iPhone, iPad ali Mac lahko prevzame predvajanje, medtem ko predvaja prva. Če je izklopljeno, mora počakati, da prva prekine povezavo.",
+  "mediaAirplayHint": "Predvajanje zvoka iz naprave iPhone, iPad ali Mac"
+}

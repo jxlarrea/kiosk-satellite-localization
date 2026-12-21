@@ -4,11 +4,15 @@
   "settingSendspinPlayerSourceDescription": "Kaj prikazujeta in upravljata plavajoči predvajalnik in »Zdaj se predvaja«: ta naprava ali predvajalnik drugje.",
   "settingSendspinPlayerTitle": "Predvajalnik",
   "settingSendspinPlayerDescription": "Predvajalnik tega vira, ki ga želite prikazati in upravljati.",
+  "settingSendspinShowBluetoothTitle": "Pokaži Bluetooth",
+  "settingSendspinShowBluetoothDescription": "Ko je vhod Bluetooth dejaven, prikaže dejavnost v predvajalniku medijev.",
+  "settingSendspinMaGroupVolumeDescription": "Ko spremljani predvajalnik predvaja v skupini, drsnik za glasnost nastavi glasnost celotne skupine. Če je izklopljeno, samo glasnost tega predvajalnika.",
   "settingSendspinDuckPercentTitle": "Zmanjšaj glasnost med glasovnimi interakcijami",
   "settingSendspinDuckPercentDescription": "Med glasovnimi interakcijami in klici interkoma se glasba utiša na ta delež svoje glasnosti, nato se vrne.",
   "settingSendspinEsphomeEntitiesTitle": "Izpostavi entitete ESPHome",
   "settingSendspinEsphomeEntitiesDescription": "Gumbi za predvajanje, premor, naslednjo in prejšnjo skladbo za spremljani predvajalnik v sistemu Home Assistant, z njegovim stanjem, naslovom, izvajalcem in virom kot senzorji.",
   "settingSendspinVolumeKeysTitle": "Gumba za glasnost upravljata predvajalnik",
+  "settingSendspinVolumeKeysGroupDescription": "Gumba za glasnost te naprave spreminjata glasnost spremljanega predvajalnika namesto lastne. Ko ta naprava predvaja v skupini, spreminjata glasnost skupine. Samo ko je na zaslonu pogled »Zdaj se predvaja« ali kadar koli predvajalnik predvaja.",
   "settingSendspinVolumeKeyStepTitle": "Korak gumba za glasnost",
   "settingSendspinVolumeKeyStepDescription": "Za koliko en pritisk gumba za glasnost spremeni glasnost predvajalnika.",
   "mediaIntro": "Plavajoči predvajalnik in »Zdaj se predvaja« se prikažeta samo, ko izbrani predvajalnik predvaja skladbo ali ima naloženo čakalno vrsto. Če se nič ne predvaja in ni čakalne vrste, se ne prikaže nobeden.",
@@ -16,5 +20,8 @@
   "mediaOff": "Izklopljeno",
   "mediaKeysNowPlaying": "Ko je prikazan »Zdaj se predvaja«",
   "mediaKeysPlaying": "Ko predvajalnik predvaja",
-  "mediaAnotherPlayer": "drug predvajalnik"
+  "mediaAnotherPlayer": "drug predvajalnik",
+  "mediaOfflineSendspin": "Dokler je izbran predvajalnik {player}, predvajalnik Sendspin ostane brez povezave.",
+  "mediaOfflineAirplay": "Dokler je izbran predvajalnik {player}, sprejemnik AirPlay ostane izklopljen.",
+  "mediaOfflineBoth": "Dokler je izbran predvajalnik {player}, predvajalnik Sendspin in sprejemnik AirPlay ostaneta brez povezave."
 }

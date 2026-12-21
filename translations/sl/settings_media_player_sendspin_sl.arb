@@ -9,9 +9,17 @@
   "settingSendspinSyncOffsetTitle": "Zamik sinhronizacije zvoka (ms)",
   "settingSendspinSyncOffsetDescription": "Negativna vrednost predvaja to napravo prej, za zvočnike, ki zaostajajo za skupino (Bluetooth). Nastavite po posluhu; uveljavi se takoj.",
   "settingSendspinGroupVolumeDescription": "Ko ta naprava predvaja v skupini, drsnik za glasnost nastavi glasnost celotne skupine. Če je izklopljeno, samo glasnost te naprave. Potrebuje povezavo s strežnikom Music Assistant.",
+  "settingSendspinMasterVolumeTitle": "Upravljaj glasnost naprave",
+  "settingSendspinMasterVolumeDescription": "Music Assistant nastavlja glasnost, ki jo spreminjata gumba za glasnost, namesto glasnosti medijev. Tej glasnosti sledijo tudi zvoki pomočnika.",
   "mediaSendspinPage": "Predvajalnik Sendspin",
   "mediaSendspinHint": "To napravo spremeni v sinhroniziran predvajalnik Music Assistant",
   "mediaFlac": "FLAC (brez izgub)",
   "mediaOpus": "Opus (učinkovito)",
-  "mediaPcm": "PCM (nestisnjeno)"
+  "mediaPcm": "PCM (nestisnjeno)",
+  "settingSendspinRequirePairingTitle": "Zahtevaj seznanitev",
+  "settingSendspinRequirePairingDescription": "Na tej napravi lahko predvajajo samo seznanjeni strežniki Sendspin. Preden to vklopite, predvajalnik seznanite v strežniku Music Assistant.",
+  "mediaSendspinPairingTokenTitle": "Žeton za seznanitev",
+  "mediaSendspinPairingTokenHint": "Prilepite ga v »Ponovno konfiguriraj predvajalnik« v strežniku Music Assistant, da seznanite ta predvajalnik.",
+  "mediaSendspinPairingTokenStored": "Seznanjeno. Prilepite ga v »Ponovno konfiguriraj predvajalnik« v strežniku Music Assistant, da seznanite še en strežnik.",
+  "mediaSendspinPairedServer": "Seznanjeno s strežnikom {server}."
 }

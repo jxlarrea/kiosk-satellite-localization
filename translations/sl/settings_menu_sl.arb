@@ -49,6 +49,7 @@
   "settingsGroupHomeAssistant": "Home Assistant",
   "settingsGroupDisplay": "Prikaz",
   "settingsGroupMediaCameras": "Mediji in kamere",
+  "settingsGroupHousehold": "Gospodinjstvo",
   "settingsGroupKiosk": "Kiosk",
   "settingsGroupSystem": "Sistem",
   "settingsMenuMenu": "Meni",
@@ -56,5 +57,18 @@
   "settingsMenuLogout": "Odjava",
   "settingsMenuSwitchKiosk": "Zamenjaj kiosk",
   "settingsMenuThemeState": "Tema: {theme}",
-  "settingsMenuThemeAuto": "Samodejno"
+  "settingsMenuThemeAuto": "Samodejno",
+  "settingsMenuOverviewHeadlessSummary": "Stanje in hitri kontrolniki",
+  "settingsMenuHomeAssistantHeadlessSummary": "Povezava",
+  "settingsMenuAudio": "Zvok",
+  "settingsMenuAudioSummary": "Glasnost, mikrofon",
+  "settingsGroupMedia": "Mediji",
+  "settingsMenuDlnaHeadlessSummary": "Oddaljeno predvajanje zvoka",
+  "settingsMenuGesturesHeadlessSummary": "Kretnje z gumbi in ploskanjem",
+  "settingsMenuLeds": "Upravljanje lučk LED",
+  "settingsMenuLedsSummary": "Barve in učinki lučk stanja",
+  "settingsLedTimers": "Časovniki",
+  "settingsLedNotifications": "Obvestila",
+  "settingsLedIdle": "Nedejavno",
+  "settingsLedEffects": "Učinki"
 }

@@ -13,6 +13,8 @@
   "mediaLayoutArtOnly": "Samo naslovnica",
   "settingSendspinFullscreenDoubleTapTitle": "Zapri z dvojnim dotikom",
   "settingSendspinFullscreenDoubleTapDescription": "Dvojni dotik kjer koli v pogledu »Zdaj se predvaja« ga zapre. Gumb za zapiranje ne bo prikazan. Ne upošteva se, ko je »Zdaj se predvaja« prikazan ob ohranjevalniku zaslona.",
+  "settingSendspinFullscreenCloseButtonTitle": "Vedno pokaži gumb za zapiranje",
+  "settingSendspinFullscreenCloseButtonDescription": "Gumb za zapiranje prikaže tudi, ko je vklopljeno »Zapri z dvojnim dotikom«.",
   "settingSendspinFullscreenOnPlayTitle": "Odpri »Zdaj se predvaja« ob začetku predvajanja glasbe",
   "settingSendspinFullscreenOnPlayDescription": "Pogled »Zdaj se predvaja« odpre takoj, ko se začne predvajanje, namesto da čaka na čas nedejavnosti ohranjevalnika zaslona.",
   "settingSendspinFullscreenMotionTitle": "Zapri »Zdaj se predvaja« ob gibanju",
