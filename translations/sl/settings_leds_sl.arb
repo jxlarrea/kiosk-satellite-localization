@@ -49,7 +49,7 @@
   "settingLedVoiceBrightnessTitle": "Svetlost",
   "settingLedVoiceBrightnessDescription": "Kako močno lučke svetijo v tem primeru.",
   "settingLedVoiceLightColorTitle": "Barva",
-  "settingLedVoiceLightColorDescription": "Barva pod lokom, ki se med poslušanjem vrti, med razmišljanjem izmenjuje in med odgovarjanjem bledi.",
+  "settingLedVoiceLightColorDescription": "Barva pod lokom, ki se med poslušanjem vrti. Med razmišljanjem se barve izmenjujejo, med odgovarjanjem pa bledijo.",
   "settingLedVoiceAccentColorTitle": "Barva poudarka",
   "settingLedVoiceAccentColorDescription": "Lok, ki se premika okoli lučk.",
   "settingLedVoiceMutedTitle": "Pokaži ob utišanju",

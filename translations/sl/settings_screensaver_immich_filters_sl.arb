@@ -15,7 +15,7 @@
   "settingScreensaverImmichTakenFromTitle": "Od",
   "settingScreensaverImmichTakenFromDescription": "Preskoči medije, posnete pred tem datumom.",
   "settingScreensaverImmichTakenToTitle": "Do",
-  "settingScreensaverImmichTakenToDescription": "Preskoči medije, posnete po tem datumu. Sam dan se šteje.",
+  "settingScreensaverImmichTakenToDescription": "Preskoči medije, posnete po tem datumu. Izbrani datum je še vključen.",
   "screensaverMediaFilters": "Filtri",
   "screensaverMediaAnyone": "Kdor koli",
   "screensaverMediaAnyoneDevice": "Kdor koli.",
@@ -40,6 +40,6 @@
   "screensaverMediaSince": "Od",
   "screensaverMediaTimeframe": "Časovno obdobje",
   "screensaverMediaToday": "Danes",
-  "screensaverMediaDateFormat": "Uporabite obliko LLLL-MM-DD.",
+  "screensaverMediaDateFormat": "Uporabite obliko LLLL-MM-DD, na primer 2026-03-15.",
   "screensaverMediaNotDate": "To ni datum."
 }

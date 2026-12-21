@@ -3,11 +3,11 @@
   "settingBrowserCutoutModeTitle": "Izrez zaslona",
   "settingBrowserCutoutModeDescription": "Kaj storiti z območjem zaslona okoli izreza ali luknje za kamero. Izberite »Izogni se izrezu«, če kamera prekriva gumbe na vrhu nadzorne plošče.",
   "settingScreenOrientationTitle": "Usmerjenost zaslona",
-  "settingScreenOrientationDescription": "Zaslon prisili v eno usmerjenost. Uporabite to pri napravi brez senzorja za vrtenje ali pri napravi, ki je nameščena tako, da jo senzor napačno zazna.",
+  "settingScreenOrientationDescription": "Nastavi stalno usmerjenost zaslona. To možnost uporabite, če naprava nima senzorja vrtenja ali če je nameščena tako, da senzor napačno zazna njeno usmerjenost.",
   "settingScreenHideStatusBarTitle": "Skrij vrstico stanja",
-  "settingScreenHideStatusBarDescription": "Izklopite, da ostanejo ura in ikone obvestil na vrhu zaslona. Kioskni način jo vedno skrije.",
+  "settingScreenHideStatusBarDescription": "Če želite na vrhu zaslona ohraniti uro in ikone obvestil, to možnost izklopite. Kioskni način vedno skrije vrstico stanja.",
   "settingScreenHideNavigationBarTitle": "Skrij vrstico za krmarjenje",
-  "settingScreenHideNavigationBarDescription": "Izklopite, da ostanejo gumbi za krmarjenje na zaslonu, na tablicah skupaj z opravilno vrstico. Kioskni način jo vedno skrije.",
+  "settingScreenHideNavigationBarDescription": "Če želite na zaslonu ohraniti gumbe za krmarjenje in na tablicah tudi opravilno vrstico, to možnost izklopite. Kioskni način vedno skrije vrstico za krmarjenje.",
   "settingScreenShowOnLockScreenTitle": "Prikaži čez zaklenjeni zaslon",
   "settingScreenShowOnLockScreenDescription": "Prikaže nadzorno ploščo nad zaklenjenim zaslonom s kodo PIN, vzorcem ali geslom. Preostali del naprave ostane zaklenjen.",
   "settingKeepScreenOnTitle": "Ohrani zaslon vklopljen",
@@ -27,10 +27,10 @@
   "screenAudioPortrait": "Pokončno",
   "screenAudioReversePortrait": "Obrnjeno pokončno",
   "screenAudioPermission": "Dovoljenje",
-  "screenAudioBrightnessFallback": "Svetlost uporablja nadomestno rešitev",
+  "screenAudioBrightnessFallback": "Svetlost se prilagaja le v aplikaciji",
   "screenAudioBrightnessPermission": "Brez dovoljenja »Spreminjanje sistemskih nastavitev« spremembe svetlosti samo zatemnijo to aplikacijo, namesto da bi nastavile dejansko svetlost zaslona.",
   "screenAudioBrightnessPermissionRemote": "Brez dovoljenja »Spreminjanje sistemskih nastavitev« spremembe svetlosti samo zatemnijo aplikacijo, namesto da bi nastavile dejansko svetlost zaslona.",
   "screenAudioAlwaysOn": "Vedno vklopljen zaslon",
-  "screenAudioAlwaysOnClock": "Ta naprava ohranja prikazano zatemnjeno uro",
-  "screenAudioAlwaysOnHelp": "Izklop zaslona napravo preklopi v stanje pripravljenosti, vendar vedno vklopljen zaslon znova osvetli zaklenjeni zaslon in nobena aplikacija tega ne more preprečiti. V nastavitvah Androida pod Zaslon, blizu možnosti zaklenjenega zaslona, izklopite »Vedno pokaži čas in podatke«; nekatere različice sistema to imenujejo »vedno vklopljen zaslon«. Entiteta zaslona v sistemu Home Assistant ostane nedosegljiva, dokler tega ne storite."
+  "screenAudioAlwaysOnClock": "Na tej napravi ostane vidna zatemnjena ura",
+  "screenAudioAlwaysOnHelp": "Ob izklopu zaslona naprava preide v stanje spanja, vendar funkcija vedno vklopljenega zaslona znova osvetli zaklenjeni zaslon. Tega ne more preprečiti nobena aplikacija. V nastavitvah Androida v razdelku »Zaslon« pri možnostih zaklenjenega zaslona izklopite »Vedno pokaži čas in podatke«. V nekaterih različicah sistema se ta možnost imenuje »Vedno vklopljen zaslon«. Dokler je ne izklopite, entiteta zaslona v sistemu Home Assistant ni na voljo."
 }

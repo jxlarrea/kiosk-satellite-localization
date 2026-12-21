@@ -7,7 +7,7 @@
   "settingHaKioskHideSidebarTitle": "Skrij stransko vrstico",
   "settingHaKioskHideSidebarDescription": "Skrije stransko vrstico za krmarjenje, ko je vklopljen kioskni način HA.",
   "settingHaDashboardCarouselTitle": "Omogoči vrtiljak nadzorne plošče",
-  "settingHaDashboardCarouselDescription": "Z vlečenjem levo ali desno po nadzorni plošči se premikate med njenimi pogledi. Vlečenje po drsnikih, zemljevidih in drsnih karticah se ne upošteva.",
+  "settingHaDashboardCarouselDescription": "Za preklop med pogledi povlecite po nadzorni plošči v levo ali desno. Vlečenje po drsnikih, zemljevidih in karticah z drsenjem ne preklopi pogleda.",
   "settingHaCarouselOverCardsTitle": "Zajemi kretnje vlečenja nad karticami",
   "settingHaCarouselOverCardsDescription": "Preklopi pogled, tudi ko se vlečenje začne na kartici, ki se odziva na vlečenje. Drsniki še vedno delujejo normalno.",
   "settingHaHapticsTitle": "Omogoči haptični odziv",

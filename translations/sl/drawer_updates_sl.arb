@@ -2,7 +2,7 @@
   "@@locale": "sl",
   "drawerVersion": "Različica {version}",
   "drawerUpdateAvailable": "Na voljo je posodobitev",
-  "drawerUpdateInstall": "Različica {version} · dotaknite se za namestitev",
+  "drawerUpdateInstall": "Različica {version} · za namestitev se dotaknite tega obvestila",
   "drawerUpdateChecking": "Preverjanje posodobitev …",
   "drawerUpdateCurrent": "Posodobljeno",
   "drawerUpdateCurrentHelp": "Uporabljate najnovejšo različico.",

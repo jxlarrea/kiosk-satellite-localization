@@ -17,7 +17,7 @@
   "urlFilterAction": "Dejanje",
   "urlFilterActionBlock": "Blokiraj",
   "urlFilterActionAllow": "Dovoli samo",
-  "urlFilterActionAllowHint": "Kjer to pravilo velja, se naložijo samo strani, ki ustrezajo pravilu »Dovoli samo«. Prijava v Home Assistant in začetna nadzorna plošča se vedno naložita.",
+  "urlFilterActionAllowHint": "Kjer to pravilo velja, se naložijo samo strani, ki ustrezajo pravilu »Dovoli samo«. Prijavna stran sistema Home Assistant in začetna nadzorna plošča se vedno naložita.",
   "urlFilterScope": "Velja za",
   "urlFilterScopeAll": "Nadzorna plošča in zunanje strani",
   "urlFilterScopeDashboard": "Nadzorna plošča",

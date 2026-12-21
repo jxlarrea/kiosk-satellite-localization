@@ -3,7 +3,7 @@
   "pluginErrorRepositoryMismatch": "Izdaja v repozitoriju pripada drugemu vtičniku.",
   "pluginErrorRepositoryUrl": "Vnesite javni URL https://github.com/owner/repository",
   "pluginErrorRepositoryPath": "Uporabite URL repozitorija brez poti do datoteke ali veje",
-  "pluginErrorDownloadOutsideGithub": "Prenos vtičnika je bil preusmerjen zunaj storitve GitHub",
+  "pluginErrorDownloadOutsideGithub": "Prenos vtičnika je bil preusmerjen na naslov zunaj storitve GitHub",
   "pluginErrorInvalidRedirect": "Neveljavna preusmeritev GitHub",
   "pluginErrorRepositoryNotFound": "Javnega repozitorija, stabilne izdaje, datoteke kiosk-satellite-plugin.json, README.md ali datoteke izdaje ni bilo mogoče najti.",
   "pluginErrorGithubLimited": "GitHub je zavrnil zahtevo ali pa je bila dosežena omejitev zahtev. Poskusite znova pozneje.",
@@ -17,13 +17,13 @@
   "pluginErrorGithubDigest": "Zgoščena vrednost izdaje se mora ujemati z izvlečkom SHA-256 datoteke izdaje v storitvi GitHub",
   "pluginErrorTrustAuthor": "Potrdite, da zaupate avtorju vtičnika",
   "pluginErrorPreviewExpired": "Ta predogled je potekel. Pred namestitvijo znova odprite predogled repozitorija.",
-  "pluginErrorReviewedChecksum": "SHA-256 paketa se ne ujema s pregledano izdajo",
+  "pluginErrorReviewedChecksum": "Zgoščena vrednost SHA-256 paketa se ne ujema z vrednostjo pregledane izdaje",
   "pluginErrorNotInstalled": "Vtičnik ni nameščen",
   "pluginErrorUpdateZip": "Ta vtičnik je bil nameščen iz datoteke ZIP. Za posodobitev uporabite »Namesti iz datoteke ZIP«.",
   "pluginErrorAndroidOnly": "Vtičniki so na voljo v Androidu.",
-  "pluginErrorGithubRequest": "Zahteva GitHub ni uspela ({status})",
+  "pluginErrorGithubRequest": "Zahteva za storitev GitHub ni uspela ({status})",
   "pluginErrorReleaseAsset": "Izdaja mora imeti natanko eno naloženo datoteko {name}",
   "pluginErrorAssetPublisher": "Datoteko izdaje {name} mora objaviti GitHub Actions. Ročno naložene datoteke niso podprte.",
   "pluginErrorAssetSize": "Datoteka izdaje {name} presega omejitev velikosti ali je prazna",
-  "pluginErrorAssetUrl": "Neveljaven URL izdaje za {name}"
+  "pluginErrorAssetUrl": "URL datoteke izdaje {name} ni veljaven"
 }

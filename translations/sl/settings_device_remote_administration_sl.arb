@@ -22,5 +22,5 @@
   "deviceServerStopped": "Strežnik ne deluje.",
   "devicePortError": "Poslušanje na vratih {port} ni uspelo: {error}",
   "settingRemoteTlsTitle": "Uporabi HTTPS",
-  "settingRemoteTlsDescription": "Šifrira oddaljeno skrbništvo, API in WebSocket. Brskalnik vas bo morda prosil, da sprejmete potrdilo naprave."
+  "settingRemoteTlsDescription": "Šifrira povezave za oddaljeno skrbništvo, API in WebSocket. Brskalnik vas bo morda prosil, da sprejmete potrdilo naprave."
 }

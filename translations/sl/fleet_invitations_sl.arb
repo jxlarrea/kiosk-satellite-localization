@@ -15,7 +15,7 @@
   "fleetFollowsName": "Sledi kiosku {name}",
   "fleetLeadsAFleet": "Vodi floto",
   "fleetNoFleetManagement": "Brez upravljanja flote",
-  "fleetKiosksOnThisNetworkThatDoNotFollowThis": "Kioski v tem omrežju, ki ne sledijo temu kiosku. Izberite kiosk in določite, kaj bo prejel, nato se pošlje povabilo. Kiosk z različico brez upravljanja flote se pridruži, ko bo nameščena različica z njim.",
+  "fleetKiosksOnThisNetworkThatDoNotFollowThis": "Kioski v tem omrežju, ki ne sledijo temu kiosku. Izberite kiosk in določite, kaj bo prejel. Nato se pošlje povabilo. Če različica na kiosku ne podpira upravljanja flote, se bo kiosk pridružil, ko bo uporabljal različico s to funkcijo.",
   "fleetJoinedTheFleet": "Kiosk se je pridružil floti",
   "fleetSettingsFromTheLeaderArriveShortly": "Nastavitve vodje bodo kmalu prispele.",
   "fleetAddByIp": "Dodaj prek IP",
@@ -23,5 +23,5 @@
   "fleetFindingKiosk": "Iskanje kioska …",
   "fleetIpAddress": "Naslov IP",
   "fleetRemoteAdminPort": "Vrata oddaljenega skrbništva",
-  "fleetAddressHelp": "Vnesite naslov IP kioska in vrata oddaljenega skrbništva."
+  "fleetAddressHelp": "Vnesite naslov IP kioska in številko vrat za oddaljeno skrbništvo."
 }

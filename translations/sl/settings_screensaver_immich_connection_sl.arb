@@ -3,7 +3,7 @@
   "settingScreensaverImmichUrlTitle": "Naslov strežnika",
   "settingScreensaverImmichUrlDescription": "Naslov vašega strežnika Immich z vrati.",
   "settingScreensaverImmichApiKeyTitle": "Ključ API",
-  "settingScreensaverImmichApiKeyDescription": "Ustvari se v aplikaciji Immich pod Nastavitve računa → Ključi API.",
+  "settingScreensaverImmichApiKeyDescription": "Ključ ustvarite v aplikaciji Immich v razdelku Nastavitve računa → Ključi API.",
   "screensaverMediaImmichPage": "Ohranjevalnik zaslona z mediji Immich",
   "screensaverMediaImmichHint": "Strežnik, mediji, diaprojekcija, metapodatki, filtri",
   "screensaverMediaServerConnection": "Povezava s strežnikom",
@@ -16,7 +16,7 @@
   "screensaverMediaKeyRejected": "Ključ API je bil zavrnjen.",
   "screensaverMediaScopeMissing": "Ključu API manjka dovoljenje {scope}.",
   "screensaverMediaPermissionMissing": "Ključu API manjka dovoljenje: {error}",
-  "screensaverMediaServerError": "Strežnik je odgovoril {status}: {error}",
+  "screensaverMediaServerError": "Odgovor strežnika ({status}): {error}",
   "screensaverMediaUnreachable": "Naslov {url} ni dosegljiv.",
   "screensaverMediaTalkError": "Komunikacija s strežnikom ni uspela: {error}"
 }

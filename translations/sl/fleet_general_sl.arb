@@ -1,6 +1,6 @@
 {
   "@@locale": "sl",
-  "fleetFleetManagementNeedsTheRemoteAdmin": "Upravljanje flote potrebuje oddaljeno skrbništvo",
+  "fleetFleetManagementNeedsTheRemoteAdmin": "Za upravljanje flote je potrebno oddaljeno skrbništvo",
   "fleetKiosksFindEachOtherThroughItTurnOnRemote": "Kioski se najdejo prek njega. V razdelku »Naprava« vklopite »Oddaljeno upravljanje« in »Najdi druge kioske«, nato se vrnite sem.",
   "fleetLeadThisFleet": "Vodi to floto",
   "fleetSyncThisKioskSSettingsToItsFollowersRequires": "Sinhronizira nastavitve tega kioska z njegovimi sledilci. Vsi kioski morajo imeti isto različico.",

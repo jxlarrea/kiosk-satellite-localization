@@ -4,7 +4,7 @@
   "settingAnnouncementsEnabledDescription": "Predvaja razglase, ki jih Home Assistant pošlje z dejanjem announce.",
   "esphomeTtsSection": "Pretvorba besedila v govor",
   "settingAnnouncementsTtsEngineTitle": "Mehanizem za pretvorbo besedila v govor",
-  "settingAnnouncementsTtsEngineDescription": "Entiteta Home Assistant za pretvorbo besedila v govor, ki izgovarja razglase.",
+  "settingAnnouncementsTtsEngineDescription": "Entiteta sistema Home Assistant za pretvorbo besedila v govor, ki prebere razglase.",
   "settingAnnouncementsTtsLanguageTitle": "Jezik",
   "settingAnnouncementsTtsLanguageDescription": "Jezik, v katerem se izgovarjajo razglasi.",
   "settingAnnouncementsTtsVoiceTitle": "Glas",

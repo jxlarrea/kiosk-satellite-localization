@@ -1,9 +1,9 @@
 {
   "@@locale": "sl",
   "settingAudioMicDeviceTitle": "Mikrofon",
-  "settingAudioMicDeviceDescription": "Mikrofon, iz katerega zajemata zaznavanje aktivacijske besede in glasovni ukazi.",
+  "settingAudioMicDeviceDescription": "Mikrofon za zajem zvoka pri zaznavanju aktivacijske besede in glasovnih izmenjavah.",
   "settingAudioSpeakerDeviceTitle": "Zvočnik",
-  "settingAudioSpeakerDeviceDescription": "Izhod za zvoke integracije Voice Satellite; predvajanje medijev sledi sistemski poti.",
+  "settingAudioSpeakerDeviceDescription": "Izhod za zvoke integracije Voice Satellite. Za predvajanje medijev se uporablja sistemski zvočni izhod.",
   "screenAudioDevices": "Zvočne naprave",
   "screenAudioSelectedDevice": "Izbrana naprava",
   "screenAudioDisconnected": "{name} (ni povezano)"

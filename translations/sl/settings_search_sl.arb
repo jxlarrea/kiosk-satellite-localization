@@ -3,5 +3,5 @@
   "settingsSearchHint": "Iskanje po nastavitvah",
   "settingsSearchClear": "Počisti iskanje",
   "settingsSearchResults": "Rezultati iskanja",
-  "settingsSearchEmpty": "Nobena nastavitev se ne ujema z »{query}«."
+  "settingsSearchEmpty": "Za iskalni niz »{query}« ni ujemajočih se nastavitev."
 }

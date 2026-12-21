@@ -3,7 +3,7 @@
   "offlineDashboard": "Nadzorna plošča ni na voljo",
   "offlineNetwork": "Ni omrežne povezave",
   "offlinePageHelp": "Strani ni bilo mogoče naložiti.",
-  "offlineNetworkHelp": "Nadzorna plošča se vrne, ko bo omrežje znova na voljo.",
+  "offlineNetworkHelp": "Ko bo omrežje spet na voljo, se bo nadzorna plošča znova prikazala.",
   "offlineLost": "Omrežna povezava je prekinjena",
   "offlineRestored": "Omrežna povezava je znova vzpostavljena"
 }

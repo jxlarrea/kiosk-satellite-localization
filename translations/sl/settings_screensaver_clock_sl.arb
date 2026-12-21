@@ -3,12 +3,12 @@
   "settingScreensaverClockStyleTitle": "Slog",
   "settingScreensaverClockStyleDescription": "Kako je ura izrisana.",
   "settingScreensaverClockVerticalTitle": "Navpični način",
-  "settingScreensaverClockVerticalDescription": "Ure postavi nad minute, za pokončne zaslone.",
+  "settingScreensaverClockVerticalDescription": "Na pokončnih zaslonih prikaže ure nad minutami.",
   "settingScreensaverClockFontTitle": "Pisava",
   "settingScreensaverClockFontDescription": "Pisava, s katero je ura izrisana.",
   "settingScreensaverClockFontWeightTitle": "Debelina pisave",
   "settingScreensaverClockFontWeightDescription": "Kako debele so števke ure. »Privzeto« uporabi lastno debelino vsake pisave.",
-  "settingScreensaverClock24hTitle": "24-urna ura",
+  "settingScreensaverClock24hTitle": "24-urni prikaz časa",
   "settingScreensaverClock24hDescription": "Prikaže čas v 24-urni obliki namesto dop./pop.",
   "settingScreensaverClockSecondsTitle": "Pokaži sekunde",
   "settingScreensaverClockSecondsDescription": "Uri doda sekunde.",
@@ -73,11 +73,11 @@
   "screensaverNoPhoto": "Ni izbrane fotografije",
   "screensaverBackgroundHint": "Pot do slike v napravi ali URL slike",
   "screensaverImageUrlError": "Vnesite celoten URL slike",
-  "screensaverRefreshError": "Vnesite cele minute od 0 do 1440",
+  "screensaverRefreshError": "Vnesite celo število minut od 0 do 1440",
   "screensaverMaxCharacters": "Največje dovoljeno število znakov: {count}",
   "settingScreensaverClockAmPmTitle": "Pokaži dop./pop.",
   "settingScreensaverClockAmPmDescription": "Za časom doda dop. ali pop.",
   "settingScreensaverClockNightTurnOffMinutesTitle": "Ponoči izklopi zaslon po",
   "settingScreensaverClockNightTurnOffMinutesDescription": "Izklopi zaslon, ko nočni način traja nastavljeni čas, in ga znova vklopi, ko se prostor posvetli. Nastavite 0, da zaslon ostane vklopljen. Zahteva dovoljenje »Skrbnik naprave«.",
-  "screensaverNightTurnOffWarning": "Ko se zaslon dejansko izklopi, nadzor prevzame upravljanje porabe energije tablice. Mnogi modeli z Androidom se v tem stanju ne obnašajo pravilno: povezava Wi-Fi zaspi ali se prekine, entitete Home Assistant niso več na voljo, aplikacija lahko izgubi dostop do kamere, nekateri modeli pa ustavijo aplikacije v ozadju. Nekateri senzorji svetlobe ob izklopljenem zaslonu tudi prenehajo sporočati vrednosti, zato se zaslon morda ne bo sam znova vklopil, ko se prostor posvetli. Kaj se zgodi, je odvisno od proizvajalca.\n\nZanesljiva alternativa je »Namesto tega uporabi črn zaslon«. Zaslon je videti enako temen, aplikacija pa ohrani popoln nadzor."
+  "screensaverNightTurnOffWarning": "Ko se zaslon povsem izklopi, tablica sama prevzame nadzor nad porabo energije. Pri številnih modelih z Androidom se takrat pojavijo težave. Wi-Fi lahko preide v stanje spanja ali pa se povezava prekine. Entitete v sistemu Home Assistant lahko postanejo nedosegljive, aplikacija lahko izgubi dostop do kamere, nekateri modeli pa povsem ustavijo aplikacije v ozadju. Ko je zaslon izklopljen, nekateri senzorji svetlobe prenehajo sporočati izmerjene vrednosti. Zato se zaslon morda ne bo samodejno vklopil, ko bo v prostoru svetleje. Delovanje je odvisno od proizvajalca.\n\nZanesljiveje je izbrati možnost »Namesto tega uporabi črn zaslon«. Zaslon je videti enako temen, aplikacija pa ohrani popoln nadzor."
 }

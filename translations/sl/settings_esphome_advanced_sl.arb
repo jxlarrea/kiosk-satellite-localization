@@ -8,6 +8,6 @@
   "esphomeAdvancedHelp": "Pravi ali ponarejen naslov MAC za Wi-Fi",
   "esphomeMacInvalid": "Vnesite veljaven naslov MAC.",
   "esphomeMacHardware": "Sporoča se {mac}.",
-  "esphomeMacManual": "Sporoča se {mac}, vnesen spodaj.",
+  "esphomeMacManual": "Sporoča se spodaj vneseni naslov MAC: {mac}.",
   "esphomeMacUnavailable": "Android ne razkrije strojnega naslova te naprave."
 }

@@ -2,7 +2,7 @@
   "@@locale": "sl",
   "setupWelcome": "Dobrodošli",
   "setupConnect": "Povezava",
-  "setupConnectSummary": "URL in žeton Home Assistant",
+  "setupConnectSummary": "URL in žeton sistema Home Assistant",
   "setupUsers": "Uporabniki",
   "setupUsersSummary": "Profili gospodinjstva",
   "setupDashboard": "Nadzorna plošča",
@@ -10,6 +10,6 @@
   "setupRecommendedSummary": "Aktivacijska beseda in privzete nastavitve kioska",
   "setupVoiceHeadlessSummary": "Pomočnik in aktivacijska beseda",
   "setupPermissions": "Dovoljenja",
-  "setupPermissionsSummary": "Kaj potrebuje nastavitev",
+  "setupPermissionsSummary": "Kaj je potrebno za nastavitev",
   "setupStepProgress": "Korak {current} od {total}"
 }

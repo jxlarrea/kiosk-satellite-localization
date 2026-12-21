@@ -1,7 +1,7 @@
 {
   "@@locale": "sl",
   "settingScreensaverDismissOnFaceTitle": "Zapri ob obrazu",
-  "settingScreensaverDismissOnFaceDescription": "Zbudi zaslon, ko nekdo pogleda v kiosk, ne le ob gibanju. Kamera deluje samo med ohranjevalnikom zaslona. OPOZORILO: Potreben je osvetljen obraz; v temi namesto tega načrtujte zaznavanje gibanja.",
+  "settingScreensaverDismissOnFaceDescription": "Zaslon se zbudi, ko nekdo pogleda proti kiosku. Samo gibanje ne zadostuje. Kamera deluje le med prikazom ohranjevalnika zaslona. OPOZORILO: Obraz mora biti osvetljen. Za čas, ko je temno, namesto tega načrtujte zaznavanje gibanja.",
   "settingScreensaverDismissOnFaceScreenOffOnlyTitle": "Samo pri izklopljenem zaslonu",
   "settingScreensaverDismissOnFaceScreenOffOnlyDescription": "Ko je zaslon vklopljen in je zaznan obraz, ohranjevalnik zaslona ostane viden. Ko se zaslon izklopi, zaznavanje zbudi nadzorno ploščo. Dotik še vedno zapre ohranjevalnik zaslona.",
   "settingScreensaverPostponeOnFaceTitle": "Odloži ohranjevalnik zaslona ob obrazu",
@@ -10,7 +10,7 @@
   "settingFaceSensitivityDescription": "Višja vrednost zbudi zaslon ob manjših, bolj oddaljenih obrazih. Pri 1 mora biti obraz blizu zaslona; pri 100 se odzove na vsak obraz, ki ga kamera razloči.",
   "screensaverDetectionFacePage": "Zaznavanje obraza",
   "screensaverDetectionFaceHint": "Zapre ohranjevalnik zaslona, ko ga nekdo pogleda",
-  "screensaverDetectionMotionPrecedence": "»Zapri ob gibanju« je vklopljeno in ima prednost, zato zaznavanje obraza miruje, dokler ga ne izklopite.",
+  "screensaverDetectionMotionPrecedence": "Možnost »Zapri ob gibanju« je vklopljena in ima prednost. Zaznavanje obraza miruje, dokler te možnosti ne izklopite.",
   "screensaverDetectionFaceTuning": "Hitrost sličic, izbira kamere in zakasnitev zagona se nastavijo v nastavitvah kamere.",
   "screensaverDetectionAndroidUnsupported": "Ni na voljo v tej različici Androida.",
   "screensaverDetectionX86Unsupported": "Ni na voljo v napravah x86.",
@@ -27,12 +27,12 @@
   "settingScreensaverFaceDarkLooksTitle": "Išči obraze v temi",
   "settingScreensaverFaceDarkLooksDescription": "Ko je prostor temen, vsako sekundo išče obraze, tudi če se nič ne premika.",
   "settingScreensaverFaceLightTitle": "Osvetlitev obraza",
-  "settingScreensaverFaceLightDescription": "Vklopi luč, ko je obraz, ki gleda v kiosk, pretemen za prepoznavanje.",
+  "settingScreensaverFaceLightDescription": "Vklopi luč, če je obraz osebe, ki gleda proti kiosku, preslabo osvetljen za prepoznavanje.",
   "settingScreensaverFaceLightSourceTitle": "Vir svetlobe",
-  "settingScreensaverFaceLightSourceDescription": "Zaslonska luč se prikaže čez ohranjevalnik zaslona. Svetilka je bliskavica kamere.",
-  "screensaverFaceLightScreen": "Zaslonska luč",
-  "settingScreensaverFaceLightBrightnessTitle": "Svetlost zaslonske luči",
-  "settingScreensaverFaceLightBrightnessDescription": "Največja svetlost zaslonske luči.",
-  "settingScreensaverFaceLightFadeTitle": "Postopni vklop zaslonske luči",
-  "settingScreensaverFaceLightFadeDescription": "Kako dolgo traja, da zaslonska luč doseže nastavljeno svetlost."
+  "settingScreensaverFaceLightSourceDescription": "Zaslonska osvetlitev se prikaže čez ohranjevalnik zaslona. Svetilka je bliskavica kamere.",
+  "screensaverFaceLightScreen": "Zaslonska osvetlitev",
+  "settingScreensaverFaceLightBrightnessTitle": "Svetlost zaslonske osvetlitve",
+  "settingScreensaverFaceLightBrightnessDescription": "Največja svetlost zaslonske osvetlitve.",
+  "settingScreensaverFaceLightFadeTitle": "Postopni vklop zaslonske osvetlitve",
+  "settingScreensaverFaceLightFadeDescription": "Kako dolgo traja, da zaslonska osvetlitev doseže nastavljeno svetlost."
 }

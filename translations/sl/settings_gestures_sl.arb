@@ -14,7 +14,7 @@
   "gestureDeleteMessage": "Ali želite odstraniti to kretnjo? Sprožilec: {trigger}. Dejanje: {action}.",
   "gestureAdd": "Dodaj kretnjo",
   "gestureAddHelp": "Izberite kretnjo in dejanje, ki ga sproži.",
-  "gestureTouchHelp": "Kretnje se opazujejo, ne blokirajo: dotiki dosežejo tudi nadzorno ploščo, zato koti in oblike z več prsti preprečijo, da bi tam kar koli sprožili.",
+  "gestureTouchHelp": "Aplikacija kretnje zazna, vendar jih ne prestreže. Dotiki dosežejo tudi nadzorno ploščo. Z dotiki v kotih in kretnjami z več prsti preprečite, da bi na njej nehote sprožili dejanja.",
   "gestureClapper": "Ploskanje",
   "gestureReadFailed": "Nastavitev ni bilo mogoče prebrati.",
   "gestureHandGestures": "Kretnje z roko",

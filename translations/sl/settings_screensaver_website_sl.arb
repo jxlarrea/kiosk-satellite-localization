@@ -5,6 +5,6 @@
   "settingScreensaverWebsiteZoomTitle": "Raven povečave",
   "settingScreensaverWebsiteZoomDescription": "Spremeni velikost prikaza celotne zunanje spletne strani na ohranjevalniku zaslona.",
   "settingScreensaverWebsiteDoubleTapTitle": "Zapri z dvojnim dotikom",
-  "settingScreensaverWebsiteDoubleTapDescription": "Posamezni dotiki delujejo na spletni strani, namesto da zaprejo ohranjevalnik.",
+  "settingScreensaverWebsiteDoubleTapDescription": "Z enojnim dotikom upravljate spletno stran. Ohranjevalnik zaslona ostane odprt.",
   "screensaverWebsiteSection": "Ohranjevalnik zaslona s spletno stranjo"
 }

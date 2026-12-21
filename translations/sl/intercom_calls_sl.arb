@@ -6,9 +6,9 @@
   "intercomManyReady": "Pripravljeni kioski: {count}.",
   "intercomCallKiosk": "Pokliči kiosk",
   "intercomAnnounceAll": "Razglas vsem",
-  "intercomAnnounceHelp": "Govorite vsem kioskom. Samo v eno smer.",
+  "intercomAnnounceHelp": "Vaš glas se predvaja na vseh kioskih. Govorite lahko samo vi.",
   "intercomMissedFrom": "Zgrešen klic s kioska {name}",
-  "intercomRangFor": "Zvonjenje: {seconds} s.",
+  "intercomRangFor": "Zvonilo je {seconds} s.",
   "intercomCallBack": "Pokliči nazaj",
   "intercomDeclined": "Zavrnjeno",
   "intercomBusy": "Zasedeno",
@@ -20,7 +20,7 @@
   "intercomVoiceFailed": "Glasovna povezava ni uspela",
   "intercomCancelled": "Preklicano",
   "intercomPageMic": "Stran je prevzela mikrofon",
-  "intercomNobody": "Nihče ga ni mogel sprejeti",
+  "intercomNobody": "Nihče ni mogel sprejeti klica",
   "intercomDone": "Končano",
   "intercomEnded": "Klic je končan",
   "intercomMaxDurationReached": "Dosežena je najdaljša dovoljena dolžina klica",
@@ -68,6 +68,6 @@
   "intercomCameraButton": "Kamera",
   "intercomCameraOff": "Kamera je izklopljena",
   "intercomYourCameraOff": "Vaša kamera je izklopljena",
-  "intercomVideoReconnecting": "Vnovično povezovanje videa …",
+  "intercomVideoReconnecting": "Vnovično vzpostavljanje videopovezave …",
   "intercomCameraOffNotice": "Kamera je izklopljena. Ta kiosk lahko prikazuje video, ne more pa ga pošiljati."
 }

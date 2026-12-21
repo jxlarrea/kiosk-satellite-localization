@@ -8,7 +8,7 @@
   "settingTodoAllowEditTitle": "Dovoli dodajanje in urejanje opravil",
   "settingTodoAllowEditDescription": "Doda polje za dodajanje in urejevalnik opravil.",
   "settingTodoAllowDeleteTitle": "Dovoli brisanje opravil",
-  "settingTodoAllowDeleteDescription": "Doda »Izbriši« in »Počisti dokončana«.",
+  "settingTodoAllowDeleteDescription": "Doda gumba »Izbriši« in »Počisti dokončana«.",
   "settingTodoFaceFocusDescription": "Odpre seznam osebe, prepoznane pri kiosku.",
   "settingKioskAllowTodoDescription": "Odpiranje seznamov opravil iz menija kioska.",
   "settingsMenuTodoSummary": "Seznami opravil iz sistema Home Assistant",

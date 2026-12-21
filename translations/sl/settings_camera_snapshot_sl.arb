@@ -7,7 +7,7 @@
   "cameraSnapshotFailed": "Posnetek ni uspel.",
   "cameraSnapshotError": "Posnetek ni uspel: {error}",
   "cameraCameraDisabled": "Kamera je onemogočena v nastavitvah kamere.",
-  "cameraSnapshotBusy": "Posnetek že poteka.",
+  "cameraSnapshotBusy": "Zajemanje posnetka že poteka.",
   "cameraPermissionDenied": "Dovoljenje za kamero ni odobreno.",
   "cameraDetectionDisabled": "Posnetki ob zaznavanju so onemogočeni.",
   "cameraNoImage": "Kamera ni vrnila slike.",

@@ -1,7 +1,7 @@
 {
   "@@locale": "sl",
   "settingScreensaverDismissOnMotionTitle": "Zapri ob gibanju",
-  "settingScreensaverDismissOnMotionDescription": "Med ohranjevalnikom zaslona spremlja kamero in zbudi zaslon, ko se nekdo približa. Kamera deluje samo med ohranjevalnikom zaslona.",
+  "settingScreensaverDismissOnMotionDescription": "Spremlja sliko kamere in zbudi zaslon, ko se kdo približa. Kamera deluje le med prikazom ohranjevalnika zaslona.",
   "settingScreensaverDismissOnMotionScreenOffOnlyTitle": "Samo pri izklopljenem zaslonu",
   "settingScreensaverDismissOnMotionScreenOffOnlyDescription": "Ko je zaslon vklopljen in je zaznano gibanje, ohranjevalnik zaslona ostane viden. Ko se zaslon izklopi, zaznavanje zbudi nadzorno ploščo. Dotik še vedno zapre ohranjevalnik zaslona.",
   "settingScreensaverPostponeOnMotionTitle": "Odloži ohranjevalnik zaslona ob gibanju",

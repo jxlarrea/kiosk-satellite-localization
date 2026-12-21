@@ -5,14 +5,14 @@
   "settingHaRotationSecondsTitle": "Sekunde na pogled",
   "settingHaRotationSecondsDescription": "Kako dolgo vsak pogled ostane na zaslonu.",
   "settingHaRotationPauseSecondsTitle": "Premor menjavanja ob interakciji (v sekundah)",
-  "settingHaRotationPauseSecondsDescription": "Dotik zaslona za toliko časa ustavi menjavanje, vsak dotik pa odštevanje začne znova. Glasovne interakcije ustavijo menjavanje do konca. Pri 0 se menjavanje ob dotikih nadaljuje.",
+  "settingHaRotationPauseSecondsDescription": "Ob dotiku se menjavanje za toliko časa ustavi. Vsak nov dotik znova sproži odštevanje. Med glasovno interakcijo je menjavanje vedno ustavljeno do njenega konca. Pri vrednosti 0 dotiki ne ustavijo menjavanja.",
   "settingHaRotationCrossfadeTitle": "Prelivanje med pogledi",
   "settingHaRotationCrossfadeDescription": "Namesto takojšnjega preklopa pogled zbledi v ozadje in nato preide v naslednjega. Prehod na drugo nadzorno ploščo ali zunanjo stran je še vedno takojšen.",
   "settingHaRotationFadeSecondsTitle": "Trajanje prelivanja (v sekundah)",
-  "settingHaRotationFadeSecondsDescription": "Skupni čas pojemanja in pojavljanja. Nalaganje naslednjega pogleda lahko doda čas, zlasti ob prvem obisku.",
+  "settingHaRotationFadeSecondsDescription": "Skupno trajanje izginjanja trenutnega in prikazovanja naslednjega pogleda. Nalaganje naslednjega pogleda lahko prehod podaljša, zlasti ob prvem prikazu.",
   "haRotation": "Menjavanje pogledov nadzorne plošče",
   "haRotationHint": "Menjavanje pogledov, čas prikaza, prelivanje",
   "haExternalPages": "Zunanje strani",
   "haFadeError": "Izberite trajanje prelivanja od 0,2 do 5 sekund.",
-  "haPauseRemoteHelp": "Dotik za toliko časa ustavi menjavanje; vsak dotik ga začne znova. Glasovne interakcije ga vedno ustavijo do konca. Pri 0 se menjavanje nadaljuje."
+  "haPauseRemoteHelp": "Ob dotiku se menjavanje za toliko časa ustavi. Vsak nov dotik znova sproži odštevanje. Med glasovno interakcijo je menjavanje vedno ustavljeno do njenega konca. Pri vrednosti 0 dotiki ne ustavijo menjavanja."
 }

@@ -6,7 +6,7 @@
   "pluginLatest": "Najnovejše",
   "pluginSelected": "Izbrano",
   "pluginNoDataYet": "Še ni podatkov",
-  "pluginTapOrDragToInspectSamplesDoubleTapTo": "Za ogled vzorcev se dotaknite ali povlecite. Z dvojnim dotikom sledite najnovejšim.",
+  "pluginTapOrDragToInspectSamplesDoubleTapTo": "Za ogled vzorcev se dotaknite grafa ali povlecite po njem. Z dvojnim dotikom sledite najnovejšim vzorcem.",
   "pluginNoData": "Ni podatkov",
   "pluginOn": "Vklopljeno",
   "pluginEmpty": "Prazno",

@@ -7,7 +7,7 @@
   "pluginInstalledVersion": "Nameščena različica",
   "pluginAuthor": "Avtor",
   "pluginLicense": "Licenca",
-  "pluginPluginsRunCodeInsideKioskSatelliteAndCanAccess": "Vtičniki izvajajo kodo znotraj aplikacije Kiosk Satellite in lahko dostopajo do podatkov aplikacije in odobrenih dovoljenj Androida. Napačno delujoč ali zlonameren vtičnik lahko razkrije zasebne podatke ali onemogoči delovanje aplikacije. Nameščajte samo vtičnike avtorjev, ki jim zaupate.",
+  "pluginPluginsRunCodeInsideKioskSatelliteAndCanAccess": "Vtičniki izvajajo kodo v aplikaciji Kiosk Satellite. Dostopajo lahko do podatkov aplikacije in uporabljajo dovoljenja, ki so ji bila odobrena v Androidu. Če vtičnik deluje nepravilno ali je zlonameren, lahko razkrije zasebne podatke ali onemogoči delovanje aplikacije. Nameščajte samo vtičnike avtorjev, ki jim zaupate.",
   "pluginThisPluginCanChangeAndroidSettingsThroughDeviceOwner": "Ta vtičnik lahko spreminja nastavitve Androida prek dostopa lastnika naprave, ki ga ima aplikacija Kiosk Satellite.",
   "pluginNewPluginsStartDisabledUpdatesPreserveTheEnabledState": "Novi vtičniki so ob namestitvi onemogočeni. Posodobitve ohranijo stanje omogočenosti in delujoče vtičnike samodejno znova zaženejo.",
   "pluginTrustAndUpdate": "Zaupaj in posodobi",

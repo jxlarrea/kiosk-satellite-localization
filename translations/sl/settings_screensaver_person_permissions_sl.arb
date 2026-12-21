@@ -3,7 +3,7 @@
   "screensaverDetectionPermissions": "Zahtevana sistemska dovoljenja",
   "screensaverDetectionLogAccess": "Dostop do dnevnikov",
   "screensaverDetectionChecking": "Preverjanje …",
-  "screensaverDetectionReadable": "Senzor osebe v napravi je mogoče brati.",
+  "screensaverDetectionReadable": "Podatke senzorja osebe v napravi je mogoče prebrati.",
   "screensaverDetectionRestartRequired": "Odobreno. Za uveljavitev znova zaženite aplikacijo Kiosk Satellite.",
   "screensaverDetectionGrantHelp": "To dovoljenje je mogoče odobriti samo prek ADB. Celoten ukaz je v dokumentaciji za Meta Portal. Nato znova zaženite aplikacijo Kiosk Satellite.",
   "screensaverDetectionGrantRemoteHelp": "To dovoljenje je mogoče odobriti samo prek ADB. Spodaj je celoten ukaz, pripravljen za kopiranje. Nato znova zaženite aplikacijo Kiosk Satellite.",

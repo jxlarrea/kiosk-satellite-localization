@@ -9,7 +9,7 @@
   "setupImporting": "Uvažanje …",
   "setupRemoteRestoreHelp": "Uvozite konfiguracijo, izvoženo iz aplikacije Kiosk Satellite, in preskočite preostanek tega čarovnika.",
   "setupFinishOnDevice": "Dokončajte v napravi",
-  "setupFinishOnDeviceHelp": "Konfiguracija je uvožena. Odgovorite na pozive za dovoljenja na zaslonu tablice; ta stran se samodejno nadaljuje, ko se naloži nadzorna plošča.",
+  "setupFinishOnDeviceHelp": "Konfiguracija je uvožena. Na zaslonu tablice se odzovite na zahteve za dovoljenja. Ko se naloži nadzorna plošča, se bo postopek na tej strani samodejno nadaljeval.",
   "setupBackupObject": "Varnostna kopija mora vsebovati objekt JSON.",
   "setupBackupKind": "To ni konfiguracijska datoteka aplikacije Kiosk Satellite.",
   "setupBackupSettings": "Varnostna kopija ne vsebuje nastavitev."

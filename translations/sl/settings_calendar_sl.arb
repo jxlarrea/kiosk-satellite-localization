@@ -29,5 +29,5 @@
   "settingsMenuCalendarSummary": "Družinski koledarji iz sistema Home Assistant",
   "fleetTheCalendarsHiddenWithTheirChips": "koledarji, skriti z značkami",
   "settingCalendarFaceFocusTitle": "Osredotoči se na osebo pri kiosku",
-  "settingCalendarFaceFocusDescription": "Obkroži značko osebe pri kiosku, njen stolpec v pogledu »Dan« postavi na prvo mesto in za nove dogodke izbere njen koledar."
+  "settingCalendarFaceFocusDescription": "Obkroži značko osebe pri kiosku, v pogledu »Dan« najprej prikaže njen razpored in za nove dogodke izbere njen koledar."
 }

@@ -17,7 +17,7 @@
   "intercomOptionCall45": "45 minut",
   "intercomOptionCall60": "60 minut",
   "settingIntercomHangupKeyTitle": "Končaj klic ob pritisku tega gumba",
-  "settingIntercomHangupKeyDescription": "Med klicem gumb klic konča namesto običajnega dejanja.",
+  "settingIntercomHangupKeyDescription": "Med klicem s pritiskom na gumb namesto običajnega dejanja končate klic.",
   "intercomOptionHangupOff": "Onemogočeno",
   "intercomOptionHangupVolumeUp": "Povečaj glasnost",
   "intercomOptionHangupVolumeDown": "Zmanjšaj glasnost",
@@ -29,7 +29,7 @@
   "intercomOptionHangupRingingDecline": "Zavrni",
   "intercomOptionHangupRingingIgnore": "Prezri",
   "settingIntercomHangupVoiceTitle": "Končaj klic z izgovorjeno besedo",
-  "settingIntercomHangupVoiceDescription": "Beseda za ustavitev in aktivacijska beseda se med običajnim pogovorom najverjetneje sprožita in končata klic. Omogočite samo, če je res potrebno.",
+  "settingIntercomHangupVoiceDescription": "Med običajnim pogovorom bo kiosk zelo verjetno pomotoma zaznal besedo za ustavitev ali aktivacijsko besedo in končal klic. To možnost omogočite, samo če jo res potrebujete.",
   "intercomOptionHangupVoiceStopWord": "Beseda za ustavitev",
   "intercomOptionHangupVoiceWakeWord": "Aktivacijska beseda",
   "intercomOptionHangupVoiceBoth": "Beseda za ustavitev ali aktivacijska beseda",
@@ -47,5 +47,5 @@
   "intercomOptionVideoHigh": "Visoka",
   "intercomVideoSection": "Video",
   "settingIntercomAutoAnswerCameraTitle": "Sprejmi z vklopljeno kamero",
-  "settingIntercomAutoAnswerCameraDescription": "Samodejno sprejeti videoklici se odprejo z vklopljeno kamero."
+  "settingIntercomAutoAnswerCameraDescription": "Ob samodejnem sprejemu videoklica se kamera vklopi."
 }

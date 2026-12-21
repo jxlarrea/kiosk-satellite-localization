@@ -1,7 +1,7 @@
 {
   "@@locale": "sl",
   "settingKioskAllowDrawerTitle": "Dovoli meni s hitrimi dejanji",
-  "settingKioskAllowQuickControlsDescription": "Prikaže meni brez kretnje za izhod ali kode PIN, omejen na spodaj izbrana dejanja. Pri klasični navigaciji ga odpre poteg z roba. Pri navigaciji Compass je to pogled »Hitri kontrolniki«.",
+  "settingKioskAllowQuickControlsDescription": "Prikaže meni brez kretnje za izhod ali kode PIN, omejen na spodaj izbrana dejanja. Pri klasični navigaciji ga odpre poteg z roba. Pri navigaciji Compass je to pogled »hitri kontrolniki«.",
   "settingKioskAllowDashboardTitle": "Nadzorna plošča",
   "settingKioskAllowDashboardDescription": "Znova naloži začetno stran.",
   "settingKioskAllowHaKioskTitle": "Kioskni način HA",
@@ -9,9 +9,9 @@
   "settingKioskAllowCameraTitle": "Pogled kamer",
   "settingKioskAllowCameraDescription": "Odpre privzeti pogled kamer.",
   "settingKioskAllowIntercomTitle": "Interkom",
-  "settingKioskAllowIntercomDescription": "Klicanje drugih kioskov iz menija kioska.",
+  "settingKioskAllowIntercomDescription": "Omogoča klicanje drugih kioskov iz menija kioska.",
   "settingKioskAllowMusicTitle": "Music Assistant",
-  "settingKioskAllowMusicDescription": "Odpre spletni vmesnik Music Assistant.",
+  "settingKioskAllowMusicDescription": "Odpre spletni vmesnik strežnika Music Assistant.",
   "settingKioskAllowSendspinPlayerTitle": "Plavajoči predvajalnik",
   "settingKioskAllowSendspinPlayerDescription": "Pokaže ali skrije plavajoči predvajalnik in odpre »Zdaj se predvaja«.",
   "settingKioskAllowScreensaverTitle": "Zaženi ohranjevalnik zaslona",
@@ -29,6 +29,6 @@
   "kioskAllowedActions": "Dovoljena dejanja",
   "kioskAllowedHelp": "Katera hitra dejanja ponuja meni kioska",
   "settingKioskAllowedAppsTitle": "Dovoljene aplikacije",
-  "settingKioskAllowedAppsDescription": "Aplikacije zaganjalnika, ki so na voljo med kiosknim načinom.",
+  "settingKioskAllowedAppsDescription": "Aplikacije, ki jih zaganjalnik ponuja, ko je vklopljen kioskni način.",
   "kioskAllowedAppsEmpty": "Najprej dodajte aplikacije v razdelku Nastavitve > Zaganjalnik aplikacij."
 }

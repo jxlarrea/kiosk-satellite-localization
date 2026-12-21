@@ -1,4 +1,4 @@
 {
   "@@locale": "sl",
-  "androidAccessibilityHelp": "Zapre podokno z obvestili in zaslon nedavnih aplikacij, kadar koli se odpreta, medtem ko kioskni način ali način zaklepa ščiti zaslon. Kiosk Satellite ne bere vsebine zaslona."
+  "androidAccessibilityHelp": "Ko kioskni način ali način zaklepa ščiti zaslon, se podokno z obvestili ali zaslon nedavnih aplikacij zapre takoj po odprtju. Aplikacija Kiosk Satellite ne bere vsebine zaslona."
 }

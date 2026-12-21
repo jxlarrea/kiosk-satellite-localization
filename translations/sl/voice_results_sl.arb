@@ -1,9 +1,9 @@
 {
   "@@locale": "sl",
-  "voiceFinancialOpen": "Otvoritev: {value}",
-  "voiceFinancialHigh": "Najvišja: {value}",
-  "voiceFinancialLow": "Najnižja: {value}",
-  "voiceFinancialHigh24h": "Najvišja (24 h): {value}",
-  "voiceFinancialLow24h": "Najnižja (24 h): {value}",
-  "voiceFinancialMarketCap": "Tržna kap.: {value}"
+  "voiceFinancialOpen": "Začetna cena: {value}",
+  "voiceFinancialHigh": "Najvišja cena: {value}",
+  "voiceFinancialLow": "Najnižja cena: {value}",
+  "voiceFinancialHigh24h": "Najvišja cena (24 h): {value}",
+  "voiceFinancialLow24h": "Najnižja cena (24 h): {value}",
+  "voiceFinancialMarketCap": "Tržna kapitalizacija: {value}"
 }

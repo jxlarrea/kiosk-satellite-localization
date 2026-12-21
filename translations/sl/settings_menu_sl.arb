@@ -33,7 +33,7 @@
   "settingsMenuDevice": "Naprava",
   "settingsMenuDeviceSummary": "Ime, tema aplikacije, oddaljeni dostop",
   "settingsMenuFleet": "Upravljanje flote",
-  "settingsMenuFleetSummary": "Vodenje drugih kioskov ali sledenje",
+  "settingsMenuFleetSummary": "Vodenje drugih kioskov ali sledenje drugim kioskom",
   "settingsMenuPlugins": "Upravitelj vtičnikov",
   "settingsMenuPluginsSummary": "Namestitev in upravljanje vtičnikov",
   "settingsMenuLogs": "Dnevniki",

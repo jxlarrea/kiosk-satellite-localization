@@ -1,7 +1,7 @@
 {
   "@@locale": "sl",
   "voiceChimesPage": "Zvočni signali",
-  "voiceChimesPreview": "Predogled na kiosku",
+  "voiceChimesPreview": "Preizkusi zvok na kiosku",
   "voiceChimesPreviewFailed": "Zvoka ni bilo mogoče predvajati.",
   "voiceChimesHelp": "Izberite zvoke za ta kiosk. Datoteke po meri naložite tukaj. Zvoki, shranjeni v sistemu Home Assistant, se za lokalne zvočne signale ne uporabljajo.",
   "voiceChimeWakeTitle": "Zvok ob aktivaciji",
@@ -13,7 +13,7 @@
   "voiceChimeTimerTitle": "Zvok časovnika",
   "voiceChimeTimerDescription": "Ko se časovnik izteče, se ponavlja, dokler ga ne opustite.",
   "voiceChimeAnnounceTitle": "Zvok razglasa",
-  "voiceChimeAnnounceDescription": "Predvaja se pred razglasom Voice Satellite, razen če ima razglas svoj zvok.",
+  "voiceChimeAnnounceDescription": "Predvaja se pred razglasom integracije Voice Satellite, razen če ima razglas svoj zvok.",
   "settingVoiceWakeSoundTitle": "Predvajaj zvočne signale",
   "settingVoiceWakeSoundDescription": "Zvoki ob aktivaciji, ob koncu in ob napaki.",
   "voiceChimeWakeVolumeTitle": "Glasnost zvoka ob aktivaciji",

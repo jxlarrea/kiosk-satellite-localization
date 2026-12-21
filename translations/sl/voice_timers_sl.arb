@@ -1,13 +1,13 @@
 {
   "@@locale": "sl",
   "voiceTimerDefaultName": "Časovnik",
-  "voiceTimerDrag": "Povlecite za premik časovnikov",
-  "voiceTimerPauseHint": "Dotaknite se za začasno ustavitev. Dvakrat se dotaknite za preklic. Povlecite za premik.",
-  "voiceTimerResumeHint": "Dotaknite se za nadaljevanje. Dvakrat se dotaknite za preklic. Povlecite za premik.",
+  "voiceTimerDrag": "Časovnike premaknete tako, da povlečete ročico",
+  "voiceTimerPauseHint": "Z dotikom časovnik začasno ustavite, z dvojnim dotikom ga prekličete, z vlečenjem pa premaknete vse časovnike.",
+  "voiceTimerResumeHint": "Z dotikom nadaljujete odštevanje, z dvojnim dotikom časovnik prekličete, z vlečenjem pa premaknete vse časovnike.",
   "voiceTimerCancel": "Prekliči časovnik",
-  "voiceTimerActionError": "Časovnika ni bilo mogoče spremeniti. Preverite povezavo in po potrebi posodobite Voice Satellite.",
+  "voiceTimerActionError": "Časovnika ni bilo mogoče spremeniti. Preverite povezavo in po potrebi posodobite integracijo Voice Satellite.",
   "voiceTimerFinished": "Časovnik se je iztekel",
-  "voiceTimerDismissHint": "Dotaknite se, da opustite opozorilo časovnika.",
+  "voiceTimerDismissHint": "Opozorilo časovnika opustite z dotikom.",
   "voiceTimersViewTitle": "Časovniki",
   "voiceTimersEmpty": "Ni časovnikov",
   "voiceTimerPause": "Začasno ustavi",
@@ -16,7 +16,7 @@
   "voiceTimerTimesUp": "Čas se je iztekel",
   "voiceTimerPaused": "Začasno ustavljeno",
   "voiceTimersShareNone": "Ni izbranih kioskov",
-  "voiceTimersShareEmpty": "Ni bilo najdenih drugih kioskov. Na vsakem vklopite oddaljeno skrbništvo in »Najdi druge kioske«.",
+  "voiceTimersShareEmpty": "Ni bilo mogoče najti drugih kioskov. Na vsakem kiosku vklopite oddaljeno skrbništvo in možnost »Najdi druge kioske«.",
   "voiceTimersShareOffline": "Brez povezave",
   "timersVoiceSection": "Glasovni časovniki",
   "timersVoiceManage": "Upravljanje časovnikov z integracijo Voice Satellite",
@@ -30,5 +30,5 @@
   "voiceTimerSeconds": "Sekunde",
   "voiceTimerStartFailed": "Časovnika ni bilo mogoče zagnati.",
   "timersManage": "Upravljanje časovnikov",
-  "voiceTimerStartUnavailable": "Če želite tukaj nastavljati časovnike, na tem kiosku vklopite Voice Satellite."
+  "voiceTimerStartUnavailable": "Če želite tukaj nastavljati časovnike, na tem kiosku vklopite integracijo Voice Satellite."
 }

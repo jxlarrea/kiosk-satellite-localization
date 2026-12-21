@@ -1,7 +1,7 @@
 {
   "@@locale": "sl",
   "settingScreensaverDismissOnPersonTitle": "Zapri ob osebi",
-  "settingScreensaverDismissOnPersonDescription": "Med ohranjevalnikom zaslona bere senzor osebe v napravi in zbudi zaslon, ko je nekdo pred njo. Potrebuje spodnje dovoljenje »Dostop do dnevnikov«.",
+  "settingScreensaverDismissOnPersonDescription": "Med prikazom ohranjevalnika zaslona spremlja podatke senzorja osebe v napravi in zbudi zaslon, ko je pred napravo oseba. Zahteva spodaj navedeno dovoljenje »Dostop do dnevnikov«.",
   "settingScreensaverDismissOnPersonScreenOffOnlyTitle": "Samo pri izklopljenem zaslonu",
   "settingScreensaverDismissOnPersonScreenOffOnlyDescription": "Ko je zaslon vklopljen in nekdo pride, ohranjevalnik zaslona ostane viden. Ko se zaslon izklopi, zaznavanje zbudi nadzorno ploščo. Dotik še vedno zapre ohranjevalnik zaslona.",
   "settingScreensaverPostponeOnPersonTitle": "Odloži ohranjevalnik zaslona ob osebi",
@@ -21,8 +21,8 @@
   "screensaverDetectionClear": "Ni zaznano",
   "screensaverDetectionPeopleInView": "Osebe v vidnem polju: {count}.",
   "screensaverDetectionAiLogging": "Beleženje UI",
-  "screensaverDetectionAiLoggingOn": "Vklopljeno. Prisotnost se posodobi v nekaj sekundah in vključuje število oseb.",
-  "screensaverDetectionAiLoggingOff": "V storitvi UI podjetja Meta vklopite »Enable AI logging«, da se prisotnost posodablja v nekaj sekundah in vključuje število oseb. Nastavitev ostane vklopljena tudi po vnovičnem zagonu.",
+  "screensaverDetectionAiLoggingOn": "Vklopljeno. Podatki o prisotnosti se posodobijo v nekaj sekundah in vključujejo število oseb.",
+  "screensaverDetectionAiLoggingOff": "V storitvi UI podjetja Meta vklopite možnost »Enable AI logging«, da se bodo podatki o prisotnosti posodobili v nekaj sekundah in vključevali število oseb. Nastavitev ostane vklopljena tudi po vnovičnem zagonu.",
   "screensaverDetectionOpen": "Odpri",
   "screensaverDetectionOpenRemote": "Odpri v napravi"
 }

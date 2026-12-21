@@ -11,5 +11,5 @@
   "cameraViewerStartDelayedRetry": "Strežnik kamer ni mogel zagnati tega pretoka. Nov poskus čez {seconds} s",
   "cameraViewerMissingRetry": "Pretoka ni na strežniku kamer. Nov poskus čez {seconds} s",
   "cameraViewerLoginRetry": "Strežnik kamer je zavrnil prijavo. Nov poskus čez {seconds} s",
-  "cameraViewerDoubleTapHint": "Za zapiranje se dvakrat dotaknite"
+  "cameraViewerDoubleTapHint": "Za zapiranje se dvakrat dotaknite zaslona"
 }

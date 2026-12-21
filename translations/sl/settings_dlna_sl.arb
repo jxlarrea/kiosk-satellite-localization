@@ -5,6 +5,6 @@
   "settingDlnaAudioBackgroundTitle": "Ohrani zvok v ozadju",
   "settingDlnaAudioBackgroundDescription": "Poslani zvok se predvaja, ne da bi prevzel zaslon.",
   "settingDlnaPortTitle": "Vrata strežnika",
-  "settingDlnaPortDescription": "Vrata, na katerih deluje sprejemnik; izpolnijo se ob njegovem zagonu. Spremenite jih, da sprejemnik premaknete, ali jih izbrišite, da jih izbere znova.",
+  "settingDlnaPortDescription": "Številka vrat, ki jih uporablja sprejemnik, se vpiše ob zagonu. Če želite uporabiti druga vrata, spremenite številko. Če polje izpraznite, sprejemnik znova sam izbere vrata.",
   "settingDlnaPortPlaceholder": "Nastavijo se ob zagonu sprejemnika"
 }

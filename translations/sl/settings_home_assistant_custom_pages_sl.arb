@@ -20,6 +20,6 @@
   "haCustomPageUrlNotFound": "Strežnik na tem naslovu URL nima strani.",
   "haCustomPageUnreachable": "Home Assistant ni dosegljiv.",
   "haCustomPageUrlUnreachable": "Strežnik ni dosegljiv.",
-  "haCustomPageStatus": "Home Assistant je odgovoril s HTTP {code}.",
-  "haCustomPageUrlStatus": "Strežnik je odgovoril s HTTP {code}."
+  "haCustomPageStatus": "Home Assistant je vrnil kodo HTTP {code}.",
+  "haCustomPageUrlStatus": "Strežnik je vrnil kodo HTTP {code}."
 }

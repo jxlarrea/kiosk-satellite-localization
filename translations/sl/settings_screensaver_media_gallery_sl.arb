@@ -8,9 +8,9 @@
   "settingScreensaverGalleryTransitionTitle": "Prehod",
   "settingScreensaverGalleryTransitionDescription": "Kako ena fotografija preide v naslednjo.",
   "settingScreensaverGalleryFillTitle": "Zapolni zaslon",
-  "settingScreensaverGalleryFillDescription": "»Izklopljeno« ohrani celotno fotografijo med črnima pasovoma. »Pametno« poveča fotografije z razmerjem stranic, podobnim zaslonu, ostale pa uokviri na zamegljenem ozadju. »Vedno« poveča vse fotografije in odreže, kar ne gre na zaslon.",
+  "settingScreensaverGalleryFillDescription": "»Izklopljeno« prikaže celotno fotografijo med črnima pasovoma. »Pametno« poveča fotografije s podobnim razmerjem stranic, kot ga ima zaslon, preostale pa prikaže na zamegljenem ozadju. »Vedno« poveča vse fotografije in obreže dele, ki segajo čez rob zaslona.",
   "settingScreensaverGalleryEdgeTapsTitle": "Menjava diapozitivov z dotikom robov",
-  "settingScreensaverGalleryEdgeTapsDescription": "Dotik leve ali desne petine zaslona prikaže prejšnji ali naslednji diapozitiv, namesto da zapre ohranjevalnik.",
+  "settingScreensaverGalleryEdgeTapsDescription": "Z dotikom leve petine zaslona prikažete prejšnji diapozitiv, z dotikom desne pa naslednjega. Ohranjevalnik zaslona ostane odprt.",
   "screensaverMediaGalleryPage": "Ohranjevalnik zaslona z galerijo fotografij",
   "screensaverMediaGalleryHint": "Fotografije, čas prikaza, naključni vrstni red, prehod",
   "screensaverMediaLoadingPhotos": "Nalaganje fotografij …",
@@ -19,5 +19,5 @@
   "screensaverMediaSmallerSelection": "Poskusite z manjšim izborom.",
   "screensaverMediaNoPhotos": "Ni izbranih fotografij",
   "screensaverMediaSelected": "Izbrano: {count}",
-  "screensaverMediaPickOnDevice": "Nič ni izbrano. Izberite v napravi."
+  "screensaverMediaPickOnDevice": "Nič še ni izbrano. Izbiro opravite v napravi."
 }

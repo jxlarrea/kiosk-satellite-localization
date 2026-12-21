@@ -27,7 +27,7 @@
   "fleetNoKiosksAssigned": "Ni dodeljenih kioskov",
   "fleetAssignThisProfileToAKioskOnTheFleet": "Profil dodelite kiosku na strani Upravljanje flote.",
   "fleetDuplicate": "Podvoji",
-  "fleetCloneThisProfileIntoANewOne": "Ustvari nov profil kot kopijo tega.",
+  "fleetCloneThisProfileIntoANewOne": "Ustvari kopijo tega profila.",
   "fleetDuplicateProfile": "Podvoji profil",
   "fleetNameCopy": "{name} (kopija)",
   "fleetDeleteProfile": "Izbriši profil",

@@ -1,7 +1,7 @@
 {
   "@@locale": "sl",
   "settingIntercomAnswerModeTitle": "Način sprejemanja",
-  "settingIntercomAnswerModeDescription": "Pri zvonjenju se sprejem potrdi na zaslonu. Pri samodejnem sprejemu se klic odpre po zvočnem signalu.",
+  "settingIntercomAnswerModeDescription": "Pri možnosti »Zvonjenje« klic sprejmete na zaslonu. Pri možnosti »Samodejno sprejmi« se klic samodejno vzpostavi po zvočnem signalu.",
   "settingIntercomRingSecondsTitle": "Zvoni",
   "settingIntercomRingSecondsDescription": "Kako dolgo klic zvoni, preden velja za zgrešenega.",
   "settingIntercomRingSoundTitle": "Zvok zvonjenja",

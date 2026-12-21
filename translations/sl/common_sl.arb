@@ -45,7 +45,7 @@
   "commonNextMonth": "Naslednji mesec",
   "commonLoading": "Nalaganje …",
   "commonChoose": "Izberi",
-  "dlnaPortInvalid": "Vnesite vrata od 1024 do 65535 ali pustite polje prazno",
+  "dlnaPortInvalid": "Vnesite številko vrat od 1024 do 65535 ali pustite polje prazno",
   "commonSelectAll": "Izberi vse",
   "commonClearAll": "Počisti vse",
   "commonSkip": "Preskoči"

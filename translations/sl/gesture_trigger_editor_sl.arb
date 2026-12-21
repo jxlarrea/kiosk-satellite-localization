@@ -32,13 +32,13 @@
   "gestureClaps2": "2 ploska",
   "gestureClaps3": "3 ploski",
   "gestureClaps4": "4 ploski",
-  "gestureClapHelp": "Ploske zazna mikrofon, z zaznavanjem aktivacijske besede ali brez njega.",
+  "gestureClapHelp": "Mikrofon zazna ploske ne glede na to, ali je zaznavanje aktivacijske besede vklopljeno.",
   "gestureSequenceHelp": "Dotaknite se kotov po vrsti (od 2 do 8 korakov).",
   "gestureRemoveStep": "Odstrani zadnji korak",
   "gestureUndo": "Razveljavi",
   "gestureChooseAction": "Izberi dejanje",
   "gestureActionHelp": "Kaj ta kretnja sproži.",
-  "gestureChangeHelp": "Dotaknite se za spremembo.",
+  "gestureChangeHelp": "Za spremembo se dotaknite izbrane možnosti.",
   "gestureChooseError": "Izberite dejanje.",
   "gestureSequenceError": "Dodajte vsaj dva kota.",
   "gesturePluginTrigger": "Sprožilec vtičnika",
@@ -48,5 +48,5 @@
   "gesturePress": "Pritisk",
   "gestureDoublePress": "Dvojni pritisk",
   "gestureHoldPress": "Pridržanje",
-  "gestureButtonDefaults": "Pritisk gumba, ki ga ne uporablja nobena kretnja, ohrani svojo običajno nalogo: gumb za dejanje sprejme, ustavi ali opusti, kar zvoni, sicer pa začne glasovni ukaz, gumb za mikrofon utiša integracijo Voice Satellite, gumba za glasnost pa spreminjata glasnost."
+  "gestureButtonDefaults": "Če pritisku na gumb ni dodeljena nobena kretnja, gumb deluje kot običajno. Ko kaj zvoni, z gumbom za dejanje sprejmete klic, ustavite zvonjenje ali opustite opozorilo. Sicer s tem gumbom začnete glasovni ukaz. Gumb za mikrofon utiša integracijo Voice Satellite, gumba za glasnost pa spreminjata glasnost."
 }

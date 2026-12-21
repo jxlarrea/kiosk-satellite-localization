@@ -24,7 +24,7 @@
   "cameraStreamsFullscreen": "Celozaslonski pretok (neobvezno)",
   "cameraStreamsSnapshot": "Posnetek med povezovanjem",
   "cameraStreamsSnapshotOwn": "Iz te kamere",
-  "cameraStreamsSnapshotGo2Rtc": "Iz strežnika Go2RTC",
+  "cameraStreamsSnapshotGo2Rtc": "S strežnika Go2RTC",
   "cameraStreamsSnapshotHaCamera": "Iz kamere Home Assistant",
   "cameraStreamsSnapshotUrlSource": "Z naslova URL",
   "cameraStreamsSnapshotCamera": "Kamera za posnetek",

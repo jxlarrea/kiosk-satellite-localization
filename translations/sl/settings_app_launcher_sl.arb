@@ -7,12 +7,12 @@
   "settingLauncherDisplayDescription": "Zaslon, na katerem se odprejo aplikacije.",
   "launcherDisplayMissing": "Ta zaslon ni priključen. Aplikacije se odprejo na zaslonu kioska.",
   "launcherDisplayPerApp": "Zaslon za posamezno aplikacijo",
-  "launcherDisplayPerAppHint": "»Privzeto« sledi zaslonu, izbranemu zgoraj.",
+  "launcherDisplayPerAppHint": "Pri možnosti »Privzeto« se uporabi zgoraj izbrani zaslon.",
   "launcherDisplayDefault": "Privzeto",
   "settingLauncherAutoReturnTitle": "Samodejna vrnitev",
-  "settingLauncherAutoReturnDescription": "Vrne se v kiosk, ko se druge aplikacije nekaj časa nihče ne dotakne.",
+  "settingLauncherAutoReturnDescription": "Kiosk se znova prikaže, ko v drugi aplikaciji nekaj časa ni dotikov.",
   "settingLauncherAutoReturnSecondsTitle": "Vrnitev po (v sekundah)",
   "settingLauncherAutoReturnSecondsDescription": "Čas brez dotika v drugi aplikaciji, preden se kiosk vrne.",
-  "settingLauncherAutoReturnHoldTitle": "Počakaj med mediji in klici",
+  "settingLauncherAutoReturnHoldTitle": "Počakaj med predvajanjem medijev in klici",
   "settingLauncherAutoReturnHoldDescription": "Med predvajanjem videa ali glasbe in med klici se kiosk ne vrne."
 }

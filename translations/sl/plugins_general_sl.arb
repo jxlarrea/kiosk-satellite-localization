@@ -11,12 +11,12 @@
   "pluginThisPluginIsNoLongerInstalled": "Ta vtičnik ni več nameščen.",
   "pluginEnablePluginsToRunThisPlugin": "Za zagon tega vtičnika vklopite »Omogoči vtičnike«.",
   "pluginEnableThisPluginFromItsEntryRowToRun": "Za zagon omogočite ta vtičnik v njegovi vrstici na seznamu.",
-  "pluginUninstallName": "Ali želite odmestiti vtičnik {name}?",
-  "pluginUninstallNameDetail": "Odmesti vtičnik {name}",
+  "pluginUninstallName": "Ali želite odstraniti vtičnik {name}?",
+  "pluginUninstallNameDetail": "Odstrani vtičnik {name}",
   "pluginCheckForUpdatesForName": "Preveri posodobitve vtičnika {name}",
   "pluginAboutName": "O vtičniku {name}",
   "pluginThisRemovesThePluginAndItsSettings": "S tem odstranite vtičnik in njegove nastavitve.",
-  "pluginUninstall": "Odmesti",
+  "pluginUninstall": "Odstrani",
   "pluginNoUpdatesAvailable": "Ni razpoložljivih posodobitev.",
   "pluginThisPluginWasInstalledFromZipAndHasNo": "Ta vtičnik je bil nameščen iz datoteke ZIP in nima datoteke README iz repozitorija.",
   "pluginImageUnavailable": "Slika ni na voljo",
@@ -37,8 +37,8 @@
   "pluginStorage": "Shramba",
   "pluginStorageFiles": "Datoteke vtičnika",
   "pluginStorageClearTitle": "Ali želite počistiti datoteke vtičnika?",
-  "pluginStorageClearMessage": "S tem izbrišete datoteke vtičnika. Vtičnik, ki deluje, se znova zažene brez njih.",
+  "pluginStorageClearMessage": "S tem izbrišete datoteke vtičnika. Če je vtičnik zagnan, se brez teh datotek znova zažene.",
   "pluginStorageReadError": "Shrambe ni bilo mogoče prebrati.",
   "pluginStorageClearError": "Datotek ni bilo mogoče počistiti.",
-  "pluginStorageNote": "Datoteke, ki jih je vtičnik prenesel ali shranil na ta kiosk. Ob odmestitvi vtičnika se izbrišejo."
+  "pluginStorageNote": "Datoteke, ki jih je vtičnik prenesel ali shranil na ta kiosk. Ob odstranitvi vtičnika se izbrišejo."
 }

@@ -1,7 +1,7 @@
 {
   "@@locale": "sl",
   "setupPermissionLead": "Android bo zahteval ta dovoljenja. Vse se zahteva vnaprej, da vas kiosk pozneje nikoli ne prekinja.",
-  "setupRemotePermissionLead": "Android jih zahteva na sami tablici. Pojdite do nje in sprejmite pozive, nato končajte tukaj.",
+  "setupRemotePermissionLead": "Android bo ta dovoljenja zahteval na tablici. Na njej potrdite zahteve, nato tukaj dokončajte nastavitev.",
   "setupMicrophoneHelp": "Voice Satellite in interkom potrebujeta dostop do mikrofona",
   "setupNotificationListening": "Omogoča stalno obvestilo storitve Kiosk Satellite, ki pove, kaj ohranja v delovanju in kdaj kiosk posluša.",
   "setupBatteryService": "Storitvi Kiosk Satellite omogoča delovanje v ozadju, ne da bi bila začasno ustavljena ali prekinjena.",
@@ -11,6 +11,6 @@
   "setupScreenControl": "Upravljanje zaslona",
   "setupScreenControlHelp": "Aplikaciji Kiosk Satellite omogoča izklop zaslona na zahtevo (skrbnik naprave).",
   "setupGrantPermissions": "Odobri dovoljenja v napravi",
-  "setupRequestingPermissions": "Zahtevanje v napravi …",
+  "setupRequestingPermissions": "Zahtevanje dovoljenj v napravi …",
   "setupPermissionsRequested": "Dovoljenja so zahtevana v napravi"
 }
