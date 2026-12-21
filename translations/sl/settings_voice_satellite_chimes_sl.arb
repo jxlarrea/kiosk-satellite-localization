@@ -1,7 +1,6 @@
 {
   "@@locale": "sl",
   "voiceChimesPage": "Zvočni signali",
-  "voiceChimesHint": "Zvoki ob aktivaciji, ob koncu, ob napaki, časovnika in razglasa",
   "voiceChimesPreview": "Predogled na kiosku",
   "voiceChimesPreviewFailed": "Zvoka ni bilo mogoče predvajati.",
   "voiceChimesHelp": "Izberite zvoke za ta kiosk. Datoteke po meri naložite tukaj. Zvoki, shranjeni v sistemu Home Assistant, se za lokalne zvočne signale ne uporabljajo.",

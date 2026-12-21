@@ -3,7 +3,6 @@
   "settingScreensaverLocalFolderTitle": "Lokalna mapa",
   "settingScreensaverLocalFolderDescription": "Mapa v tej napravi, katere fotografije in videoposnetke prikazuje ohranjevalnik zaslona. Izbere se v napravi, pot pa lahko tukaj vnesete tudi na daljavo.",
   "settingScreensaverLocalIntervalTitle": "Sekunde na fotografijo",
-  "settingScreensaverLocalIntervalDescription": "Kako dolgo je vsaka fotografija prikazana pred naslednjo. Videoposnetki se predvajajo v celoti.",
   "settingScreensaverLocalShuffleTitle": "Naključni vrstni red",
   "settingScreensaverLocalShuffleDescription": "Mapo prikazuje v naključnem vrstnem redu namesto po imenu.",
   "settingScreensaverLocalRecursiveTitle": "Vključi podmape",

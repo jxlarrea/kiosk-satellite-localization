@@ -1,7 +1,7 @@
 {
   "@@locale": "sl",
   "setupConnectHeading": "Povezava s sistemom Home Assistant",
-  "setupConnectLead": "Osnovni URL vaše namestitve in dolgotrajni dostopni žeton, ustvarjen v profilu HA → Varnost → Dolgotrajni dostopni žetoni.",
+  "setupConnectLead": "Vnesite URL Home Assistant in dolgotrajni dostopni žeton.",
   "setupBaseUrl": "Osnovni URL Home Assistant",
   "setupToken": "Dolgotrajni dostopni žeton",
   "setupScanQr": "Preberi kodo QR",
@@ -18,7 +18,7 @@
   "setupInvalidBaseUrl": "Neveljaven osnovni URL",
   "setupBaseUrlHelp": "To je naslov, ki ga uporabljate za odpiranje sistema Home Assistant, npr. https://homeassistant.local:8123.",
   "setupEnterToken": "Vnesite dolgotrajni dostopni žeton",
-  "setupEnterTokenHelp": "Ustvarite ga v sistemu Home Assistant: odprite svoj profil → Varnost → Dolgotrajni dostopni žetoni.",
+  "setupEnterTokenHelp": "Ustvarite ga v sistemu Home Assistant na zavihku Varnost v svojem profilu. Za vse funkcije je priporočen skrbniški žeton.",
   "setupValidateContinue": "Preveri in nadaljuj",
   "setupUnexpectedResponse": "Nepričakovan odziv ({error})",
   "baseUrlInvalid": "Vnesite veljaven URL, npr. https://homeassistant.local:8123",

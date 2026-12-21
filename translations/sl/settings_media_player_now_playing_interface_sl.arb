@@ -23,8 +23,6 @@
   "mediaReturnChosenView": "Izbrani pogled",
   "settingSendspinFullscreenReturnViewTitle": "Pogled nadzorne plošče",
   "settingSendspinFullscreenReturnViewDescription": "Pogled, ki se prikaže po zaprtju »Zdaj se predvaja«.",
-  "settingSendspinFullscreenShortcutTitle": "Pokaži v meniju kioska",
-  "settingSendspinFullscreenShortcutDescription": "V meni kioska doda vnos, ki prikaže pogled »Zdaj se predvaja«. OPOZORILO: Če se nič ne predvaja ali ta predvajalnik nima čakalne vrste, se vnos ne prikaže.",
   "settingSendspinSpeakerPillTitle": "Pokaži značko za izbiro zvočnikov",
   "settingSendspinSpeakerPillDescription": "Po interakciji z zaslonom za 5 sekund prikaže izbiro zvočnikov. Dodajte ali odstranite zvočnike iz trenutne skupine.",
   "settingSendspinSpeakerPillPlayersTitle": "Filtriraj značko za izbiro zvočnikov",

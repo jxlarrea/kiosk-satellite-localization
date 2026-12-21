@@ -1,7 +1,7 @@
 {
   "@@locale": "sl",
-  "settingSendspinFullscreenTitle": "»Zdaj se predvaja« namesto ohranjevalnika zaslona",
-  "settingSendspinFullscreenDescription": "Med predvajanjem glasbe ohranjevalnik zaslona postane celozaslonski pogled »Zdaj se predvaja« z naslovnico albuma. Če se nič ne predvaja, deluje običajen ohranjevalnik zaslona.",
+  "settingSendspinFullscreenTitle": "Pokaži »Zdaj se predvaja« na ohranjevalniku zaslona",
+  "settingSendspinFullscreenDescription": "Med predvajanjem medijev prikaže »Zdaj se predvaja« na ohranjevalniku zaslona. Prikaz je celozaslonski, razen če je vklopljeno »Pokaži ob ohranjevalniku zaslona«.",
   "settingSendspinFullscreenSplitTitle": "Pokaži ob ohranjevalniku zaslona",
   "settingSendspinFullscreenSplitDescription": "Ohranjevalnik zaslona ostane viden poleg »Zdaj se predvaja«. Na pokončnih zaslonih je ohranjevalnik nad predvajalnikom. Majhni zasloni ohranijo celozaslonski predvajalnik.",
   "settingSendspinFullscreenPhotoFillTitle": "Zapolni zaslon",

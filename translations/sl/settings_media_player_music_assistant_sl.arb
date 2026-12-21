@@ -4,8 +4,6 @@
   "settingSendspinMaUrlDescription": "Naslov strežnika Music Assistant, kot ga prikazuje njegov spletni vmesnik. Običajno https in vrata 8095.",
   "settingSendspinMaTokenTitle": "Žeton za preverjanje pristnosti",
   "settingSendspinMaTokenDescription": "Dolgotrajni žeton iz strežnika Music Assistant (Nastavitve, nato Uporabniki). Za besedila pesmi zadostuje dostop za branje; bližnjica v meniju kioska odpre spletni vmesnik kot uporabnik, ki mu žeton pripada.",
-  "settingSendspinMaShortcutTitle": "Pokaži v meniju kioska",
-  "settingSendspinMaShortcutDescription": "V meni kioska doda vnos Music Assistant, ki odpre spletni vmesnik strežnika nad nadzorno ploščo. Potrebuje zgornji naslov strežnika.",
   "settingSendspinMaOpenFullscreenTitle": "Odpri neposredno v »Zdaj se predvaja«",
   "settingSendspinMaOpenFullscreenDescription": "Iz menija kioska ali s kretnjo »Odpri Music Assistant« odpre celozaslonski predvajalnik Music Assistant.",
   "settingSendspinMaAutoCloseTitle": "Zapri po nedejavnosti",

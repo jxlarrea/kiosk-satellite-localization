@@ -1,7 +1,6 @@
 {
   "@@locale": "sl",
   "settingClapStrictnessTitle": "Zaznavanje ploskanja",
-  "settingClapStrictnessDescription": "Strogo zahteva glasnejše, enakomerno razporejene ploske; poskusite, če hišni hrup sproža lažne zaznave.",
   "gestureStrictnessStandard": "Običajno",
   "gestureStrictnessStrict": "Strogo",
   "gestureOff": "Kretnje so izklopljene",

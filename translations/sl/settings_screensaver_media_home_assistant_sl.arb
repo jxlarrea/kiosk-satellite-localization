@@ -3,7 +3,6 @@
   "settingScreensaverMediaIdTitle": "Vir medijev",
   "settingScreensaverMediaIdDescription": "Medijski element, mapa ali kamera v sistemu Home Assistant. Za izbiro uporabite »Prebrskaj«.",
   "settingScreensaverMediaIntervalTitle": "Sekunde na sliko",
-  "settingScreensaverMediaIntervalDescription": "Kako dolgo je vsaka slika prikazana pred naslednjo. Videoposnetki se predvajajo v celoti.",
   "settingScreensaverMediaShuffleTitle": "Naključni vrstni red",
   "settingScreensaverMediaShuffleDescription": "Mapo predvaja v naključnem vrstnem redu.",
   "settingScreensaverMediaRecursiveTitle": "Vključi podmape",

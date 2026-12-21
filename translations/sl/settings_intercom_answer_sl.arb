@@ -5,7 +5,6 @@
   "settingIntercomRingSecondsTitle": "Zvoni",
   "settingIntercomRingSecondsDescription": "Kako dolgo klic zvoni, preden velja za zgrešenega.",
   "settingIntercomRingSoundTitle": "Zvok zvonjenja",
-  "settingIntercomRingSoundDescription": "Predvaja se z glasnostjo obvestil.",
   "settingIntercomAcceptAnnouncementsTitle": "Sprejemaj razglase",
   "settingIntercomAcceptAnnouncementsDescription": "Predvaja »Razglas vsem« z drugih kioskov.",
   "intercomOptionAnswerRing": "Zvonjenje",

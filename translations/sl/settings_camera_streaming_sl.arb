@@ -40,7 +40,6 @@
   "cameraCaptureRejected": "Druge velikosti kamere v trenutni nastavitvi zajemanja niso na voljo.",
   "cameraOverlaysHeading": "Prekrivanja",
   "settingCameraRtspDateTimeTitle": "Prikaži datum in čas",
-  "settingCameraRtspDateTimeDescription": "V zgornjem levem kotu videa prikaže datum in čas naprave v njeni obliki datuma in 12- ali 24-urnem zapisu.",
   "settingCameraRtspDateTimeBackgroundTitle": "Črno ozadje",
   "settingCameraRtspDateTimeBackgroundDescription": "Za boljšo vidnost doda črno ozadje za datumom in časom.",
   "settingCameraRtspTlsTitle": "Šifriraj pretok",

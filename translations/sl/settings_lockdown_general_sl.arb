@@ -2,8 +2,6 @@
   "@@locale": "sl",
   "settingLockdownEnabledTitle": "Omogoči način zaklepa",
   "settingLockdownEnabledDescription": "Onemogoči interakcijo z zaslonom, dokler ga ne izklopite v sistemu Home Assistant ali s kretnjo za izhod.",
-  "settingLockdownMenuTitle": "Pokaži v meniju kioska",
-  "settingLockdownMenuDescription": "V meni kioska doda vnos Način zaklepa, ki zaklene zaslon. Za odklep uporabite kretnjo za izhod, oddaljeno skrbništvo ali Home Assistant.",
   "settingLockdownBlackoutTitle": "Črn zaslon",
   "settingLockdownBlackoutDescription": "Med zaklepom zatemni zaslon v črno.",
   "settingLockdownAllowScreensaverTitle": "Dovoli ohranjevalnik zaslona",

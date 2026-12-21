@@ -6,8 +6,6 @@
   "settingScreensaverClockAlarmTakeoverDescription": "Alarm, ki zvoni, se prikaže na tem ohranjevalniku zaslona v njegovem slogu, namesto na lastnem zaslonu.",
   "settingScreensaverWeatherAlarmTakeoverTitle": "Prikaži alarme na ohranjevalniku",
   "settingScreensaverWeatherAlarmTakeoverDescription": "Alarm, ki zvoni, se prikaže na tem ohranjevalniku zaslona v njegovem slogu, namesto na lastnem zaslonu.",
-  "settingAlarmsMenuTitle": "Pokaži v meniju kioska",
-  "settingAlarmsMenuDescription": "V meni kioska doda vnos Alarmi.",
   "settingAlarmsVolumeTitle": "Glasnost alarma",
   "settingAlarmsVolumeDescription": "Kako glasno zvonijo alarmi, neodvisno od glasnosti medijev.",
   "settingAlarmsToneTitle": "Ton alarma",

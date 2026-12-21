@@ -3,7 +3,6 @@
   "settingScreensaverGalleryItemsTitle": "Fotografije",
   "settingScreensaverGalleryItemsDescription": "Fotografije in videoposnetki, ki jih prikazuje ta ohranjevalnik zaslona. Izbrani so iz galerije v napravi; nova izbira zamenja prejšnjo.",
   "settingScreensaverGalleryIntervalTitle": "Sekunde na fotografijo",
-  "settingScreensaverGalleryIntervalDescription": "Kako dolgo je vsaka fotografija prikazana pred naslednjo. Videoposnetki se predvajajo v celoti.",
   "settingScreensaverGalleryShuffleTitle": "Naključni vrstni red",
   "settingScreensaverGalleryShuffleDescription": "Izbor prikazuje v naključnem vrstnem redu.",
   "settingScreensaverGalleryTransitionTitle": "Prehod",

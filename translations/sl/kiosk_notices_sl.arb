@@ -11,7 +11,7 @@
   "kioskDownloading": "Prenašanje",
   "kioskOpen": "Odpri",
   "kioskTip": "Namig",
-  "kioskMenuHint": "Za odpiranje menija povlecite z levega roba.",
+  "kioskMenuHint": "Za odpiranje hitrih kontrolnikov povlecite v desno.",
   "kioskUnknownLink": "Neznana povezava kioska",
   "kioskOpenAppFailed": "Aplikacije ni bilo mogoče odpreti",
   "kioskWebViewMissing": "Android System WebView ni nameščen",

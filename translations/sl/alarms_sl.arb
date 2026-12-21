@@ -46,7 +46,6 @@
   "alarmsEaseHint": "V {seconds} s naraste do glasnosti alarma.",
   "alarmsSpeak": "Izgovori besedilo ob zvonjenju",
   "alarmsPhrase": "Besedilo",
-  "alarmsPhraseHint": "{label}, {time} in {day} se zamenjajo z oznako, časom in dnevom alarma.",
   "alarmsVoiceSection": "Glasovni alarmi",
   "alarmsVoiceManage": "Upravljanje alarmov z integracijo Voice Satellite",
   "alarmsVoiceHint": "Potrebna sta načrt za alarme Kiosk Satellite in pogovorni agent LLM v sistemu Home Assistant."

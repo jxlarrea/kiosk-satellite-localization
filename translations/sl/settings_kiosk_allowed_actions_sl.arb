@@ -1,7 +1,6 @@
 {
   "@@locale": "sl",
   "settingKioskAllowDrawerTitle": "Dovoli meni s hitrimi dejanji",
-  "settingKioskAllowDrawerDescription": "Poteg z roba odpre meni brez kretnje za izhod in kode PIN, omejen na spodaj izbrana dejanja.",
   "settingKioskAllowDashboardTitle": "Nadzorna plošča",
   "settingKioskAllowDashboardDescription": "Znova naloži začetno stran.",
   "settingKioskAllowHaKioskTitle": "Kioskni način HA",

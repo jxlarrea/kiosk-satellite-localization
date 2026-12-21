@@ -10,7 +10,6 @@
   "voiceThisKiosk": "Ta kiosk",
   "voiceSelectFailed": "V sistemu Home Assistant tega ni bilo mogoče spremeniti.",
   "settingVoiceSeamlessWakeTitle": "Govor takoj po aktivacijski besedi",
-  "settingVoiceSeamlessWakeDescription": "Preskoči zvok ob aktivaciji in ohrani, kar izgovorite takoj po aktivacijski besedi.",
   "settingVoiceFollowupDelayTitle": "Zakasnitev nadaljevanja pogovora",
   "settingVoiceFollowupDelayDescription": "Premor pred poslušanjem odgovora na vprašanje.",
   "settingVoiceFollowupChimeTitle": "Zvočni signal pred nadaljevanjem pogovora",

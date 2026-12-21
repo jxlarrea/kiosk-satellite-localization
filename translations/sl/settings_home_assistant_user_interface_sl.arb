@@ -6,8 +6,6 @@
   "settingHaKioskHideHeaderDescription": "Skrije orodno vrstico nadzorne plošče in zavihke pogledov, ko je vklopljen kioskni način HA. Pustite izklopljeno, če poglede preklapljate v glavi.",
   "settingHaKioskHideSidebarTitle": "Skrij stransko vrstico",
   "settingHaKioskHideSidebarDescription": "Skrije stransko vrstico za krmarjenje, ko je vklopljen kioskni način HA.",
-  "settingHaKioskMenuTitle": "Pokaži v meniju kioska",
-  "settingHaKioskMenuDescription": "V meni kioska doda vnos Kioskni način HA, ki ga vklopi in izklopi.",
   "settingHaDashboardCarouselTitle": "Omogoči vrtiljak nadzorne plošče",
   "settingHaDashboardCarouselDescription": "Z vlečenjem levo ali desno po nadzorni plošči se premikate med njenimi pogledi. Vlečenje po drsnikih, zemljevidih in drsnih karticah se ne upošteva.",
   "settingHaCarouselOverCardsTitle": "Zajemi kretnje vlečenja nad karticami",

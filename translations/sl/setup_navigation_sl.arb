@@ -4,8 +4,8 @@
   "setupConnect": "Povezava",
   "setupConnectSummary": "URL in žeton Home Assistant",
   "setupDashboard": "Nadzorna plošča",
-  "setupDashboardSummary": "Kaj kiosk prikazuje",
-  "setupRecommendedSummary": "Priporočene nastavitve",
+  "setupDashboardSummary": "Privzeti osrednji pogled",
+  "setupRecommendedSummary": "Aktivacijska beseda in privzete nastavitve kioska",
   "setupPermissions": "Dovoljenja",
   "setupPermissionsSummary": "Kaj potrebuje nastavitev"
 }

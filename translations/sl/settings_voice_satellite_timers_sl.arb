@@ -1,7 +1,5 @@
 {
   "@@locale": "sl",
-  "settingVoiceTimerPillsTitle": "Pokaži značke časovnikov",
-  "settingVoiceTimerPillsDescription": "Delujoči časovniki lebdijo nad zaslonom. Povlecite jih kamor koli.",
   "settingVoiceTimerNameInPillTitle": "Pokaži ime časovnika",
   "settingVoiceTimerNameInPillDescription": "Ime ob času v znački.",
   "settingVoiceTimerPillScaleTitle": "Velikost značk časovnikov",

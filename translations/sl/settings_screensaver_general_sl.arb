@@ -8,8 +8,6 @@
   "settingScreensaverModeDescription": "Kaj ohranjevalnik zaslona prikaže po izteku časa nedejavnosti. »Zatemnitev« samo zmanjša osvetlitev ozadja in pusti nadzorno ploščo na zaslonu.",
   "settingScreensaverPixelShiftTitle": "Premikanje slikovnih pik",
   "settingScreensaverPixelShiftDescription": "Sliko vsako minuto rahlo premakne, da zaščiti zaslone OLED. Ne velja za črni ohranjevalnik zaslona, katerega slikovne pike so že izklopljene.",
-  "settingScreensaverMenuTitle": "Pokaži v meniju kioska",
-  "settingScreensaverMenuDescription": "V meni kioska doda vnos »Zaženi ohranjevalnik zaslona«.",
   "settingScreensaverFollowAnimationScaleTitle": "Upoštevaj nastavitve animacij v Androidu",
   "settingScreensaverFollowAnimationScaleDescription": "Začasno ustavi animirane ohranjevalnike zaslona, ko so animacije v Androidu izklopljene.",
   "settingScreensaverDimLevelTitle": "Raven zatemnitve",

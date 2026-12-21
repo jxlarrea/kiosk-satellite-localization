@@ -1,8 +1,6 @@
 {
   "@@locale": "sl",
   "deviceExportConfig": "Izvozi konfiguracijo",
-  "deviceExportConfigHelp": "Vse nastavitve in lokalno shrambo strani shrani v datoteko.",
-  "deviceExportConfigRemoteHelp": "Prenese vse nastavitve in lokalno shrambo strani.",
   "deviceImportConfig": "Uvozi konfiguracijo",
   "deviceImportConfigHelp": "Nastavitve te naprave zamenja z nastavitvami iz izvožene datoteke.",
   "deviceExportFailed": "Izvoz ni uspel",

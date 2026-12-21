@@ -8,8 +8,6 @@
   "settingSendspinPausedHideMinutesDescription": "Kako dolgo začasno ustavljen predvajalnik ostane na zaslonu. Velja za plavajoči predvajalnik in pogled »Zdaj se predvaja«.",
   "settingSendspinDismissKeepsPlayingTitle": "Ob zaprtju nadaljuj predvajanje",
   "settingSendspinDismissKeepsPlayingDescription": "Ko plavajoči predvajalnik odrinete stran, se skrije, glasba pa se ne ustavi.",
-  "settingSendspinPlayerShortcutTitle": "Pokaži v meniju kioska",
-  "settingSendspinPlayerShortcutDescription": "V meni kioska doda vnos, ki pokaže ali skrije plavajoči predvajalnik. OPOZORILO: Če se nič ne predvaja ali ta predvajalnik nima čakalne vrste, se vnos ne prikaže.",
   "mediaFloatingPage": "Plavajoči predvajalnik",
   "mediaFloatingHint": "Majhna kartica nad nadzorno ploščo",
   "mediaCompact": "Kompaktno",

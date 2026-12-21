@@ -5,8 +5,6 @@
   "settingIntercomKeyTitle": "Ključ interkoma",
   "settingIntercomKeyDescription": "Kioski z istim ključem se lahko kličejo med seboj. Upravljanje flote ga lahko sinhronizira.",
   "settingIntercomKeyPlaceholder": "Ustvari se ob omogočanju interkoma",
-  "settingIntercomMenuTitle": "Pokaži v meniju kioska",
-  "settingIntercomMenuDescription": "V meni kioska doda vnos Interkom.",
   "intercomNeedsAdmin": "Interkom potrebuje oddaljeno skrbništvo",
   "intercomAdminHelp": "Kioski se prek njega najdejo in dosežejo. V razdelku »Naprava« vklopite »Oddaljeno upravljanje« in »Najdi druge kioske«, nato se vrnite sem.",
   "intercomChangeKey": "Spremeni ključ",

@@ -1,7 +1,6 @@
 {
   "@@locale": "sl",
   "settingScreensaverImmichIntervalTitle": "Sekunde na sliko",
-  "settingScreensaverImmichIntervalDescription": "Kako dolgo je vsaka slika prikazana pred naslednjo. Videoposnetki se predvajajo v celoti.",
   "settingScreensaverImmichShuffleTitle": "Naključni vrstni red",
   "settingScreensaverImmichShuffleDescription": "Medije prikazuje v naključnem vrstnem redu.",
   "settingScreensaverImmichTransitionTitle": "Prehod",

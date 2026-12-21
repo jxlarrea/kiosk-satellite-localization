@@ -8,7 +8,6 @@
   "pluginErrorChecksum": "SHA-256 paketa se ne ujema",
   "pluginErrorDifferentRepository": "Ta ID vtičnika pripada drugemu repozitoriju. Pred zamenjavo vira ga odmestite.",
   "pluginErrorRestartReplace": "Ta vtičnik se ni pravilno ustavil. Pred zamenjavo znova zaženite aplikacijo Kiosk Satellite.",
-  "pluginErrorPluginLimit": "Namestiti je mogoče največ 8 vtičnikov",
   "pluginErrorAlreadyInstalled": "Ta paket je že nameščen",
   "pluginErrorLoadedIntegrity": "Prej naloženi paket ni prestal preverjanja celovitosti. Pred vnovično namestitvijo znova zaženite aplikacijo Kiosk Satellite.",
   "pluginErrorRemovePackage": "Neuporabljenega paketa ni mogoče odstraniti",

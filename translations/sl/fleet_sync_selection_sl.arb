@@ -9,7 +9,6 @@
   "fleetSearchSettings": "Iskanje po nastavitvah",
   "fleetCountMoreTypeToNarrowTheList": "Še {count}. Za zožitev seznama vnesite besedilo.",
   "fleetNotSyncedNote": "Ni sinhronizirano: {note}",
-  "fleetTheAssignedSatellite": "dodeljeni satelit",
   "fleetMicrophoneAndSpeakerDevicesMicGain": "mikrofon in zvočnik, ojačanje mikrofona",
   "fleetTheDeviceCamera": "kamera naprave",
   "fleetTheFollowedPlayerTheSendspinPlayerId": "spremljani predvajalnik, ID predvajalnika Sendspin",
