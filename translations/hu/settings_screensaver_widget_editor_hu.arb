@@ -23,7 +23,7 @@
   "screensaverOverlayShowIcon": "Ikon megjelenítése",
   "screensaverOverlayShowIconHelp": "Az ikon az érték mellett.",
   "screensaverOverlayVisibleStates": "Látható állapotok",
-  "screensaverOverlayVisibleStatesHelp": "A widgetet csak akkor mutatja, ha az értéke ezek egyike, vesszővel elválasztva. Hagyd üresen, ha mindig látszódjon.",
+  "screensaverOverlayVisibleStatesHelp": "A widgetet csak akkor mutatja, ha az értéke ezek egyike, vesszővel elválasztva. Írj egy ! jelet egy érték elé, ha inkább elrejtenéd. Hagyd üresen, ha mindig látszódjon.",
   "screensaverOverlayFontSystem": "Rendszer",
   "screensaverOverlayFontSerif": "Talpas",
   "screensaverOverlayFontCondensed": "Keskeny",

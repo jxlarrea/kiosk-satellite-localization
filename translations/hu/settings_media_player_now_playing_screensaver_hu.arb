@@ -1,7 +1,7 @@
 {
   "@@locale": "hu",
-  "settingSendspinFullscreenTitle": "„Most szól” a képernyővédő helyett",
-  "settingSendspinFullscreenDescription": "Zenelejátszás közben a képernyővédő teljes képernyős Most szól nézetté válik albumképpel. Ha semmi sem szól, a szokásos képernyővédő fut.",
+  "settingSendspinFullscreenTitle": "„Most szól” megjelenítése a képernyővédőn",
+  "settingSendspinFullscreenDescription": "Médialejátszás közben a Most szól nézet jelenik meg a képernyővédőn. Teljes képernyőn látszik, hacsak a Megjelenítés a képernyővédő mellett nincs bekapcsolva.",
   "settingSendspinFullscreenSplitTitle": "Megjelenítés a képernyővédő mellett",
   "settingSendspinFullscreenSplitDescription": "A képernyővédő látható marad a Most szól mellett. Álló képernyőkön a képernyővédő a lejátszó fölé kerül. Kis képernyőkön megmarad a teljes képernyős lejátszó.",
   "settingSendspinFullscreenPhotoFillTitle": "Képernyő kitöltése",

@@ -1,7 +1,8 @@
 {
   "@@locale": "hu",
   "setupConnectHeading": "Csatlakozás a Home Assistanthoz",
-  "setupConnectLead": "A példányod alap URL-je és egy hosszú élettartamú hozzáférési token, amely a HA-profilod → Biztonság → Hosszú élettartamú hozzáférési tokenek alatt hozható létre.",
+  "setupConnectLead": "Add meg a Home Assistant URL-jét és egy hosszú élettartamú hozzáférési tokent.",
+  "setupTokenHelp": "Hozz létre egyet a Home Assistantban a profilod Biztonság lapján. A teljes funkcionalitáshoz adminisztrátori token ajánlott.",
   "setupBaseUrl": "Home Assistant alap URL",
   "setupToken": "Hosszú élettartamú hozzáférési token",
   "setupScanQr": "QR-kód beolvasása",
@@ -18,7 +19,7 @@
   "setupInvalidBaseUrl": "Érvénytelen alap URL",
   "setupBaseUrlHelp": "Ez az a cím, amellyel megnyitod a Home Assistantot, például https://homeassistant.local:8123.",
   "setupEnterToken": "Add meg a hosszú élettartamú hozzáférési tokent",
-  "setupEnterTokenHelp": "A Home Assistantban nyisd meg a profilodat → Biztonság → Hosszú élettartamú hozzáférési tokenek egy token létrehozásához.",
+  "setupEnterTokenHelp": "Hozz létre egyet a Home Assistantban a profilod Biztonság lapján. A teljes funkcionalitáshoz adminisztrátori token ajánlott.",
   "setupValidateContinue": "Ellenőrzés és folytatás",
   "setupUnexpectedResponse": "Váratlan válasz ({error})",
   "baseUrlInvalid": "Adj meg egy érvényes URL-t, például https://homeassistant.local:8123",

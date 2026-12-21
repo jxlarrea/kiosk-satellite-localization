@@ -169,7 +169,7 @@
   "nativeDashboardsUnit": "Mértékegység",
   "nativeDashboardsSeparator": "Elválasztó",
   "nativeDashboardsSeparatorHint": "Vonal, címmel ellátott vonal vagy üres hely a kártyák között.",
-  "nativeDashboardsPill": "Pill",
+  "nativeDashboardsPill": "Kapszula",
   "nativeDashboardsPillHint": "Lekerekített gomb, amely ki- és bekapcsol, vagy csúsztatással szintet állít, algombokkal.",
   "nativeDashboardsPopup": "Felugró ablak",
   "nativeDashboardsPopupHint": "Kártyák egy lapon, amely felcsúszik, amikor egy gomb vagy hivatkozás megnyitja.",

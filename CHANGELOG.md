@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Record the complete Hungarian translation by gnagy78 from PR #22, with 6,152 reviewed messages. Add the 54 messages added since the PR was synced as owner additions, including the Users step of the setup wizard, the Compass tutorial shown after setup and the Quick Controls settings. Update the 12 messages whose English changed since then, and translate the Pill card name, HTML5 Geolocation and the Home Assistant Media and Immich Media screensaver modes, which were left in English.
+
 - Add Users & Roles, the profile switcher and the Native Dashboards Profile switcher card in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: local users, Home Assistant, Music Assistant and Ground Control account links, customizable roles and permissions, per-kiosk default and allowed users, the Switch user gesture action and Fleet Sync credential controls.
 - Add AI logging in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: the row under the Occupancy status of the Meta Portal person sensor with its two descriptions and its Open and Open on device buttons, and the People in view line the Occupancy status shows while the AI metrics log is read (kiosk-satellite issue #2015).
 - Add the description of Adjust the group volume for a followed Music Assistant player in Spanish, German, French, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: the switch under Settings > Media Player that makes the volume slider set the whole group's volume while the followed player plays in a group.

@@ -46,5 +46,7 @@
   "commonLoading": "Betöltés…",
   "commonChoose": "Kiválasztás",
   "dlnaPortInvalid": "Adj meg egy 1024 és 65535 közötti portot, vagy hagyd üresen",
-  "commonSelectAll": "Összes kijelölése"
+  "commonSelectAll": "Összes kijelölése",
+  "commonClearAll": "Kijelölés törlése",
+  "commonSkip": "Kihagyás"
 }
