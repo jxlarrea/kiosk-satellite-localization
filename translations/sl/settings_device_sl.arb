@@ -42,5 +42,16 @@
   "deviceWebViewHint": "Različica mehanizma, upodabljalnik in uporabniški agent",
   "devicePasswordSet": "•••••• (nastavljeno)",
   "deviceSaveFailed": "Te nastavitve ni bilo mogoče shraniti. Poskusite znova.",
-  "deviceOpenSettingsDevice": "Odpri nastavitve v napravi"
+  "deviceOpenSettingsDevice": "Odpri nastavitve v napravi",
+  "deviceHardwareButtons": "Strojni gumbi",
+  "deviceHardwareButtonsHeld": "Kretnje in integracija Voice Satellite prejemajo pritiske gumbov naprave.",
+  "deviceHardwareButtonsMissing": "Gumbi naprave nimajo učinka, dokler storitev za gumbe ni vklopljena.",
+  "deviceHeadlessAdbMicrophone": "Ta naprava nima zaslona. Odobrite ga prek adb: adb shell pm grant me.jxl.kiosk_satellite android.permission.RECORD_AUDIO",
+  "deviceHeadlessAdbNotifications": "Ta naprava nima zaslona. Odobrite ga prek adb: adb shell pm grant me.jxl.kiosk_satellite android.permission.POST_NOTIFICATIONS",
+  "deviceHeadlessAdbLocation": "Ta naprava nima zaslona. Odobrite ga prek adb: adb shell pm grant me.jxl.kiosk_satellite android.permission.ACCESS_FINE_LOCATION",
+  "deviceHeadlessAdbBluetooth": "Ta naprava nima zaslona. Odobrite ga prek adb: adb shell pm grant me.jxl.kiosk_satellite android.permission.BLUETOOTH_SCAN, nato enako za BLUETOOTH_CONNECT",
+  "deviceHeadlessAdbBattery": "Ta naprava nima zaslona. Odobrite ga prek adb: adb shell dumpsys deviceidle whitelist +me.jxl.kiosk_satellite",
+  "deviceHeadlessAdbStorage": "Ta naprava nima zaslona. Odobrite ga prek adb: adb shell pm grant me.jxl.kiosk_satellite android.permission.READ_EXTERNAL_STORAGE, nato enako za WRITE_EXTERNAL_STORAGE",
+  "deviceHeadlessAdbButtons": "Ta naprava nima zaslona. Storitev za gumbe vklopite prek adb: adb shell settings put secure enabled_accessibility_services me.jxl.kiosk_satellite/.HeadlessKeyService, nato še adb shell settings put secure accessibility_enabled 1",
+  "deviceHeadlessAdbButtonsRestart": "Storitev za gumbe je vklopljena, vendar se ni zagnala. Za zagon znova zaženite napravo: adb reboot"
 }

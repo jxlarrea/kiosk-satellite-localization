@@ -6,6 +6,8 @@
   "settingBtproxyScanDutyDescription": "Kolikšen del časa radio posluša. Nižja vrednost zmanjša obremenitev procesorja; naprave, ki se redko oglašajo, se pojavijo pozneje.",
   "settingBtproxyScreenOffScanTitle": "Nadaljuj iskanje pri izklopljenem zaslonu",
   "settingBtproxyScreenOffScanDescription": "Vklopite, če posrednik pri izklopljenem zaslonu preneha posredovati. Bolj obremeni procesor.",
+  "settingBtproxyDeviceMacTitle": "Za Bluetooth uporabi naslov MAC naprave",
+  "settingBtproxyDeviceMacDescription": "Integracijam, kot je Bermuda, omogoči povezavo tega posrednika z njegovo napravo. Spremeni naslov posrednika v sistemu Home Assistant.",
   "settingBtproxyConnectionsTitle": "Dovoli povezave z napravami",
   "settingBtproxyConnectionsDescription": "Home Assistant se lahko prek tega posrednika poveže z napravami Bluetooth.",
   "settingBtproxyMacLookupTitle": "Poišči proizvajalce naprav na spletu",

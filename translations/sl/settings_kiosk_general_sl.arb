@@ -22,9 +22,18 @@
   "settingKioskDisablePullRefreshDescription": "Med kiosknim načinom ne upošteva kretnje vlečenja za osvežitev.",
   "settingKioskDisableGesturesTitle": "Onemogoči kretnje",
   "settingKioskDisableGesturesDescription": "Med kiosknim načinom ne upošteva kretenj s strani Kretnje.",
+  "settingKioskDisableGlanceActionsTitle": "Onemogoči dejanja dotika za »Na prvi pogled«",
+  "settingKioskDisableGlanceActionsDescription": "Med kiosknim načinom ne upošteva dejanj dotika entitet »Na prvi pogled«.",
   "kioskGestureTaps5": "5 hitrih dotikov",
   "kioskGestureTaps7": "7 hitrih dotikov",
   "kioskGestureTaps5Hold": "5 hitrih dotikov, zadnji pridržan",
   "kioskGestureTaps7Hold": "7 hitrih dotikov, zadnji pridržan",
-  "kioskGestureNone": "Onemogočeno (samo oddaljeno skrbništvo)"
+  "kioskGestureNone": "Onemogočeno (samo oddaljeno skrbništvo)",
+  "kioskGroundControlVisionMatch": "Ground Control Vision Match",
+  "settingKioskFaceSkipPinTitle": "Kdo lahko preskoči PIN",
+  "settingKioskFaceSkipPinDescription": "Pri možnosti »Izbrane osebe« se meni po kretnji za izhod odpre brez kode PIN, ko je na kiosku prepoznana ena od spodaj izbranih oseb.",
+  "kioskFaceSkipPinNobody": "Nihče",
+  "kioskFaceSkipPinPeople": "Izbrane osebe",
+  "settingKioskFacePeopleTitle": "Osebe",
+  "settingKioskFacePeopleDescription": "Izberite, kdo lahko preskoči PIN. Če ni izbran nihče, ga lahko preskoči vsaka prepoznana oseba."
 }

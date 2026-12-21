@@ -5,6 +5,7 @@
   "esphomeBluetoothSearch": "Dovoljenje »Naprave v bližini«, ki ga posrednik Bluetooth potrebuje za iskanje.",
   "esphomeLocationMissing": "Brez tega sprejemnika GPS ni mogoče brati in senzorji lokacije ostanejo neznani.",
   "esphomeLocationServicesOff": "Lokacija je v nastavitvah naprave izklopljena, zato sprejemnik ne posreduje ničesar.",
+  "esphomeLocationApproximate": "Dovoljena je samo približna lokacija, sprejemnik GPS pa potrebuje natančno lokacijo.",
   "esphomeLocationGranted": "Senzorji lokacije lahko berejo sprejemnik GPS.",
   "esphomeBluetoothGranted": "Posrednik lahko išče naprave Bluetooth v bližini.",
   "esphomeBluetoothMissing": "Brez tega posrednik ne more iskati naprav.",

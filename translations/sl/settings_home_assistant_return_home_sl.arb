@@ -7,5 +7,6 @@
   "haReturnHint": "Vrnitev na domači pogled, ko kiosk miruje",
   "haReturnDisabled": "Izklopljeno, ko je vklopljeno menjavanje pogledov nadzorne plošče.",
   "haReturnNoPath": "Nastavljena nadzorna plošča nima poti pogleda za vrnitev.",
-  "haReturnPath": "Po izteku časa se vrne na »{path}«."
+  "haReturnPath": "Po izteku časa se vrne na »{path}«.",
+  "haReturnCompass": "Pri navigaciji Compass se vsak pogled nadzorne plošče v postavitvi po izteku časa vrne na pogled, ki je izbran zanj."
 }

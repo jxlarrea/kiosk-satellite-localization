@@ -8,6 +8,8 @@
   "settingNotificationsChimeFileDescription": "Zvočne datoteke se berejo iz mape Android/data/me.jxl.kiosk_satellite/files/sounds v napravi, ki je dostopna tudi iz upravitelja datotek.",
   "settingNotificationsVolumeTitle": "Glasnost obvestil",
   "settingNotificationsVolumeDescription": "Kako glasno se predvaja zvok obvestila, neodvisno od glasnosti medijev in pomočnika.",
+  "settingNotificationsAlarmStreamTitle": "Prezri glavno glasnost",
+  "settingNotificationsAlarmStreamDescription": "Zvok obvestila predvaja prek zvočnega toka za alarme. Glavna glasnost nanj potem ne vpliva.",
   "esphomeNotifications": "Obvestila",
   "esphomeNotificationsHelp": "Prosojnost, zameglitev, zvok obvestila, preizkusno obvestilo",
   "esphomeAppearance": "Videz",

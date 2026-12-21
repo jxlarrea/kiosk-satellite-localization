@@ -1,6 +1,7 @@
 {
   "@@locale": "sl",
   "settingKioskAllowDrawerTitle": "Dovoli meni s hitrimi dejanji",
+  "settingKioskAllowQuickControlsDescription": "Prikaže meni brez kretnje za izhod ali kode PIN, omejen na spodaj izbrana dejanja. Pri klasični navigaciji ga odpre poteg z roba. Pri navigaciji Compass je to pogled »Hitri kontrolniki«.",
   "settingKioskAllowDashboardTitle": "Nadzorna plošča",
   "settingKioskAllowDashboardDescription": "Znova naloži začetno stran.",
   "settingKioskAllowHaKioskTitle": "Kioskni način HA",
@@ -19,10 +20,15 @@
   "settingKioskAllowHoldDescription": "Vklopi ali izklopi način zadržanja.",
   "settingKioskAllowLockdownTitle": "Način zaklepa",
   "settingKioskAllowLockdownDescription": "Zaklene zaslon do kretnje za izhod ali oddaljenega odklepa.",
+  "settingKioskAllowBatterySaverTitle": "Način varčevanja z baterijo",
+  "settingKioskAllowBatterySaverDescription": "Vklopi ali izklopi način varčevanja z baterijo.",
   "settingKioskAllowThemeTitle": "Izbirnik teme",
   "settingKioskAllowThemeDescription": "Preklaplja med svetlo in temno temo.",
   "settingKioskAllowAppsTitle": "Aplikacije",
   "settingKioskAllowAppsDescription": "Odpre zaganjalnik aplikacij. Če je vklopljeno »Onemogoči gumb za začetni zaslon«, zagon aplikacije odpne kiosk, dokler se ne vrne.",
   "kioskAllowedActions": "Dovoljena dejanja",
-  "kioskAllowedHelp": "Katera hitra dejanja ponuja meni kioska"
+  "kioskAllowedHelp": "Katera hitra dejanja ponuja meni kioska",
+  "settingKioskAllowedAppsTitle": "Dovoljene aplikacije",
+  "settingKioskAllowedAppsDescription": "Aplikacije zaganjalnika, ki so na voljo med kiosknim načinom.",
+  "kioskAllowedAppsEmpty": "Najprej dodajte aplikacije v razdelku Nastavitve > Zaganjalnik aplikacij."
 }
