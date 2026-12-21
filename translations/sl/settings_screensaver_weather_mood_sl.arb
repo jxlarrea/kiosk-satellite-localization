@@ -45,6 +45,7 @@
   "settingScreensaverWeatherBarOpacityDescription": "Potemni spodnjo vrstico, da ostanejo podatki o vremenu berljivi.",
   "settingScreensaverWeatherBarTitlesTitle": "Pokaži nazive",
   "settingScreensaverWeatherBarTitlesDescription": "Nad vsako vrednostjo prikaže ime odčitka. Ko je izklopljeno, so vrednosti enako velike kot temperatura.",
+  "screensaverWeatherBarHighLowDescription": "Prikaže današnjo najvišjo in najnižjo temperaturo, če ima vremenska entiteta dnevno napoved.",
   "screensaverWeatherBarHumidityDescription": "Prikaže vlažnost, če jo vremenska entiteta sporoča.",
   "screensaverWeatherBarWindDescription": "Prikaže hitrost vetra, če jo vremenska entiteta sporoča.",
   "screensaverWeatherBarVisibilityDescription": "Prikaže vidljivost, če jo vremenska entiteta sporoča.",

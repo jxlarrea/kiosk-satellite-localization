@@ -22,6 +22,8 @@
   "screensaverOverlayShowNameHelp": "Ime pod vrednostjo.",
   "screensaverOverlayShowIcon": "Pokaži ikono",
   "screensaverOverlayShowIconHelp": "Ikona ob vrednosti.",
+  "screensaverOverlayVisibleStates": "Vidna stanja",
+  "screensaverOverlayVisibleStatesHelp": "Pripomoček je prikazan samo, ko je njegova vrednost ena od teh vrednosti, ločenih z vejicami. Pred vrednost postavite !, da pripomoček pri njej namesto tega skrijete. Pustite prazno, da je vedno prikazan.",
   "screensaverOverlayFontSystem": "Sistemska",
   "screensaverOverlayFontSerif": "Serifna",
   "screensaverOverlayFontCondensed": "Zožena",

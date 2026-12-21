@@ -10,6 +10,8 @@
   "settingScreensaverImmichMetadataCameraDescription": "Prikaže goriščno razdaljo, zaslonko in ISO.",
   "settingScreensaverImmichMetadataLocationTitle": "Lokacija",
   "settingScreensaverImmichMetadataLocationDescription": "Prikaže kraj, kjer je bila fotografija posneta.",
+  "settingScreensaverImmichMetadataDescriptionTitle": "Opis",
+  "settingScreensaverImmichMetadataDescriptionDescription": "Na dnu zaslona prikaže opis fotografije.",
   "settingScreensaverImmichMetadataPositionTitle": "Položaj metapodatkov",
   "settingScreensaverImmichMetadataPositionDescription": "V katerem kotu so podatki.",
   "settingScreensaverImmichMetadataTextShadowTitle": "Senca besedila",

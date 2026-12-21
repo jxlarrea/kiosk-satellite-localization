@@ -15,5 +15,12 @@
   "voiceChimeAnnounceTitle": "Zvok razglasa",
   "voiceChimeAnnounceDescription": "Predvaja se pred razglasom Voice Satellite, razen če ima razglas svoj zvok.",
   "settingVoiceWakeSoundTitle": "Predvajaj zvočne signale",
-  "settingVoiceWakeSoundDescription": "Zvoki ob aktivaciji, ob koncu in ob napaki."
+  "settingVoiceWakeSoundDescription": "Zvoki ob aktivaciji, ob koncu in ob napaki.",
+  "voiceChimeWakeVolumeTitle": "Glasnost zvoka ob aktivaciji",
+  "voiceChimeDoneVolumeTitle": "Glasnost zvoka ob koncu",
+  "voiceChimeErrorVolumeTitle": "Glasnost zvoka ob napaki",
+  "voiceChimeTimerVolumeTitle": "Glasnost zvoka časovnika",
+  "voiceChimeAnnounceVolumeTitle": "Glasnost zvoka razglasa",
+  "voiceChimeVolumeDescription": "Delež glasnosti pomočnika.",
+  "voiceChimesSoundsHint": "Zvoki ob aktivaciji, ob koncu, ob napaki in ob razglasu"
 }

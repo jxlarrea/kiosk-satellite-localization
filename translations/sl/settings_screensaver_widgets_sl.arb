@@ -1,5 +1,7 @@
 {
   "@@locale": "sl",
+  "settingScreensaverWidgetsEnabledTitle": "Omogoči pripomočke ohranjevalnika zaslona",
+  "settingScreensaverWidgetsEnabledDescription": "Majhni prekrivni elementi v kotih ohranjevalnika zaslona.",
   "settingScreensaverWidgetsTitle": "Pripomočki",
   "settingScreensaverWidgetsDescription": "Majhni prekrivni elementi v kotih ohranjevalnika zaslona.",
   "settingScreensaverWidgetScaleTitle": "Splošna velikost pripomočkov",
@@ -13,6 +15,7 @@
   "settingScreensaverVignetteStrengthTitle": "Moč vinjete",
   "settingScreensaverVignetteStrengthDescription": "Temnost senčenja za pripomočki za boljšo berljivost na svetlih fotografijah. Pri 0 je izklopljeno.",
   "screensaverOverlayWidgetsEmpty": "Še ni pripomočkov",
+  "screensaverOverlayShow": "Pokaži ta pripomoček",
   "screensaverOverlayRemove": "Odstrani pripomoček",
   "screensaverOverlayAdd": "Dodaj pripomoček",
   "screensaverOverlayAddHelp": "Majhna ura, vreme, baterija ali entiteta v kotu.",

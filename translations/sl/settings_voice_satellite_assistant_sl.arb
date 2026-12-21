@@ -10,6 +10,7 @@
   "voiceThisKiosk": "Ta kiosk",
   "voiceSelectFailed": "V sistemu Home Assistant tega ni bilo mogoče spremeniti.",
   "settingVoiceSeamlessWakeTitle": "Govor takoj po aktivacijski besedi",
+  "settingVoiceSeamlessWakeAssistDescription": "Preskoči zvok ob aktivaciji in ohrani, kar izrečete takoj po aktivacijski besedi. Samo za cevovode Assist, ne za pogovore v realnem času.",
   "settingVoiceFollowupDelayTitle": "Zakasnitev nadaljevanja pogovora",
   "settingVoiceFollowupDelayDescription": "Premor pred poslušanjem odgovora na vprašanje.",
   "settingVoiceFollowupChimeTitle": "Zvočni signal pred nadaljevanjem pogovora",
@@ -18,6 +19,8 @@
   "settingVoiceTtsOutputDescription": "Zvočni signali, odgovori, razglasi in opozorila časovnikov se predvajajo na tem zvočniku.",
   "settingVoiceTtsOutputModeTitle": "Predvajaj kot",
   "settingVoiceTtsOutputModeDescription": "Razglas omogoči zvočniku, da glasbo začasno ustavi in jo nato nadaljuje. »Običajno predvajanje« je za zvočnike, ki razglase prezrejo: glasbo potem znova zažene.",
+  "settingVoiceTtsOutputVolumeTitle": "Glasnost razglasov",
+  "settingVoiceTtsOutputVolumeDescription": "Zvočniki Sonos in Music Assistant predvajajo zvoke s to glasnostjo, nato se vrnejo na svojo. Nastavite 0, da ohranite glasnost zvočnika.",
   "voiceOptionAnnouncement": "Razglas",
   "voiceOptionNormalPlayback": "Običajno predvajanje"
 }

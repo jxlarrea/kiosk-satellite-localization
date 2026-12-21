@@ -15,6 +15,7 @@
   "searchMasterVolume": "Glasnost naprave, ki ji sorazmerno sledita drsnika za glasnost medijev in pomočnika.",
   "searchSmallClock": "Pripomoček z uro v kotu ohranjevalnika zaslona.",
   "searchBattery": "Pripomoček z baterijo v kotu ohranjevalnika zaslona: napolnjenost te naprave.",
+  "searchWeatherForecast": "Pripomoček z napovedjo v kotu ohranjevalnika zaslona: prihodnji dnevi z najvišjimi in najnižjimi temperaturami.",
   "searchPersonPermission": "Dovoljenje »Dostop do dnevnikov«, ki ga potrebuje senzor osebe v napravi.",
   "searchSonosSpeakers": "Zvočniki Sonos, ki jih ta naprava pozna, iskanje po omrežju in polje za naslov."
 }

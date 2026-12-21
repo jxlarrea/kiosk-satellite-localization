@@ -18,5 +18,11 @@
   "screensaverDetectionMinutesAgo": "pred {count} min",
   "screensaverDetectionHoursAgo": "pred {count} h",
   "screensaverDetectionDetected": "Zaznano",
-  "screensaverDetectionClear": "Ni zaznano"
+  "screensaverDetectionClear": "Ni zaznano",
+  "screensaverDetectionPeopleInView": "Osebe v vidnem polju: {count}.",
+  "screensaverDetectionAiLogging": "Beleženje UI",
+  "screensaverDetectionAiLoggingOn": "Vklopljeno. Prisotnost se posodobi v nekaj sekundah in vključuje število oseb.",
+  "screensaverDetectionAiLoggingOff": "V storitvi UI podjetja Meta vklopite »Enable AI logging«, da se prisotnost posodablja v nekaj sekundah in vključuje število oseb. Nastavitev ostane vklopljena tudi po vnovičnem zagonu.",
+  "screensaverDetectionOpen": "Odpri",
+  "screensaverDetectionOpenRemote": "Odpri v napravi"
 }

@@ -8,5 +8,6 @@
   "settingFacePreviewScaleDescription": "Prilagodi velikost predogleda, da se bolje prilega vašemu zaslonu.",
   "settingFacePreviewPositionTitle": "Položaj predogleda",
   "settingFacePreviewPositionDescription": "V katerem kotu je predogled.",
-  "screensaverDetectionPreviewSection": "Predogled kamere"
+  "screensaverDetectionPreviewSection": "Predogled kamere",
+  "facePreviewRecognized": "Prepoznano"
 }
