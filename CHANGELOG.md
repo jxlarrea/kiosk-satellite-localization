@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Read only, a switch in the settings of a calendar under Settings > Calendar that keeps the kiosk from adding, changing or deleting its events, with its description, in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite issue #2065).
+
 - Add Plugin views in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: the Plugin view choice and hint in Compass layout settings, the Plugin views role permission and per-view allowlist controls under Users & Roles and the Open, Close and Toggle plugin view gesture actions.
 
 - Record the Vietnamese wording updates by Tan Tran from PR #23, with 49 reviewed messages. Apply 18 maintainer corrections: restore the key: value syntax in three code editor errors, keep Silence after as the setting name in the Keep music hints, name Lockdown Mode Chế độ khóa chặt everywhere, keep Enable AI logging as Meta's English label and fix the More menu, Show background, Clear all and the Timers card hint. Use Chế độ khóa chặt in the three Lockdown Mode permissions of Users & Roles as well.
