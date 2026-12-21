@@ -47,6 +47,6 @@
   "commonChoose": "Chọn",
   "dlnaPortInvalid": "Nhập cổng từ 1024 đến 65535, hoặc để trống",
   "commonSelectAll": "Chọn tất cả",
-  "commonClearAll": "Bỏ chọn tất cả",
+  "commonClearAll": "Tẩy trống tất cả",
   "commonSkip": "Bỏ qua"
 }
