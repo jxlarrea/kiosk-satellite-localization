@@ -1,0 +1,5 @@
+{
+  "@@locale": "vi",
+  "voiceDisconnected": "Chưa kết nối Home Assistant",
+  "voiceValidate": "Hãy xác thực kết nối trong mục Thiết lập Home Assistant trước."
+}

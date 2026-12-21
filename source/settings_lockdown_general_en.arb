@@ -20,23 +20,23 @@
       ]
     }
   },
-  "settingLockdownMenuTitle": "Show in the kiosk menu",
-  "@settingLockdownMenuTitle": {
-    "context": "Lockdown Mode > Show in the kiosk menu",
+  "settingLockdownAutoUnlockMinutesTitle": "Unlock automatically after",
+  "@settingLockdownAutoUnlockMinutesTitle": {
+    "context": "Lockdown Mode > Unlock automatically after",
     "description": "Setting label.",
     "x-locations": {
       "remoteAdmin": [
-        "Lockdown Mode > Show in the kiosk menu"
+        "Lockdown Mode > Unlock automatically after"
       ]
     }
   },
-  "settingLockdownMenuDescription": "Add a Lockdown Mode entry to the kiosk menu that locks the screen. Use the exit gesture, Remote Admin or Home Assistant to unlock it.",
-  "@settingLockdownMenuDescription": {
-    "context": "Lockdown Mode > Show in the kiosk menu",
+  "settingLockdownAutoUnlockMinutesDescription": "Turns Lockdown Mode off after this long when it is started from the kiosk menu. Set to 0 to stay locked.",
+  "@settingLockdownAutoUnlockMinutesDescription": {
+    "context": "Lockdown Mode > Unlock automatically after",
     "description": "Help below this setting.",
     "x-locations": {
       "remoteAdmin": [
-        "Lockdown Mode > Show in the kiosk menu"
+        "Lockdown Mode > Unlock automatically after"
       ]
     }
   },
@@ -77,6 +77,46 @@
     "x-locations": {
       "remoteAdmin": [
         "Lockdown Mode > Allow screensaver"
+      ]
+    }
+  },
+  "settingLockdownAllowGlanceTitle": "Allow At a Glance tap actions",
+  "@settingLockdownAllowGlanceTitle": {
+    "context": "Lockdown Mode > Allow At a Glance tap actions",
+    "description": "Setting label: the At a Glance entities on the screensaver still run their tap actions while the screen is locked. Use the translated name of At a Glance.",
+    "x-locations": {
+      "remoteAdmin": [
+        "Lockdown Mode > Allow At a Glance tap actions"
+      ]
+    }
+  },
+  "settingLockdownAllowGlanceDescription": "Lets the At a Glance entities run their tap actions on the screensaver while locked. The rest of the screen stays locked.",
+  "@settingLockdownAllowGlanceDescription": {
+    "context": "Lockdown Mode > Allow At a Glance tap actions",
+    "description": "Help below this setting.",
+    "x-locations": {
+      "remoteAdmin": [
+        "Lockdown Mode > Allow At a Glance tap actions"
+      ]
+    }
+  },
+  "settingLockdownAllowVoiceTitle": "Allow Voice Satellite",
+  "@settingLockdownAllowVoiceTitle": {
+    "context": "Lockdown Mode > Allow Voice Satellite",
+    "description": "Setting label: the wake word keeps working while the screen is locked. Voice Satellite is a name: keep it unchanged.",
+    "x-locations": {
+      "remoteAdmin": [
+        "Lockdown Mode > Allow Voice Satellite"
+      ]
+    }
+  },
+  "settingLockdownAllowVoiceDescription": "Keeps listening for the wake word while locked. Touches stay blocked.",
+  "@settingLockdownAllowVoiceDescription": {
+    "context": "Lockdown Mode > Allow Voice Satellite",
+    "description": "Help below this setting. Use the same term for the wake word as elsewhere in the app.",
+    "x-locations": {
+      "remoteAdmin": [
+        "Lockdown Mode > Allow Voice Satellite"
       ]
     }
   },
@@ -127,6 +167,71 @@
     "x-locations": {
       "device": [
         "Settings > Search > Lockdown Mode"
+      ]
+    }
+  },
+  "settingLockdownFaceDisableTitle": "Disable Lockdown Mode for",
+  "@settingLockdownFaceDisableTitle": {
+    "context": "Settings > Lockdown Mode > Ground Control Vision Match",
+    "description": "Setting label.",
+    "x-locations": {
+      "device": [
+        "Settings > Lockdown Mode > Ground Control Vision Match"
+      ],
+      "remoteAdmin": [
+        "Lockdown Mode > Ground Control Vision Match"
+      ]
+    }
+  },
+  "settingLockdownFaceDisableDescription": "With Chosen people, Lockdown Mode is turned off when one of the people picked below is recognized at the kiosk. Leave this on Nobody if you lock the screen to clean it.",
+  "@settingLockdownFaceDisableDescription": {
+    "context": "Settings > Lockdown Mode > Ground Control Vision Match",
+    "description": "Setting help.",
+    "x-locations": {
+      "device": [
+        "Settings > Lockdown Mode > Ground Control Vision Match > Disable Lockdown Mode for"
+      ],
+      "remoteAdmin": [
+        "Lockdown Mode > Ground Control Vision Match > Disable Lockdown Mode for"
+      ]
+    }
+  },
+  "settingLockdownFacePeopleDescription": "Choose who Lockdown Mode is turned off for. If nobody is chosen, it is turned off for anyone recognized.",
+  "@settingLockdownFacePeopleDescription": {
+    "context": "Settings > Lockdown Mode > Ground Control Vision Match",
+    "description": "Setting help.",
+    "x-locations": {
+      "device": [
+        "Settings > Lockdown Mode > Ground Control Vision Match > People"
+      ],
+      "remoteAdmin": [
+        "Lockdown Mode > Ground Control Vision Match > People"
+      ]
+    }
+  },
+  "settingLockdownFaceRelockTitle": "Turn Lockdown Mode back on",
+  "@settingLockdownFaceRelockTitle": {
+    "context": "Settings > Lockdown Mode > Ground Control Vision Match",
+    "description": "Setting label.",
+    "x-locations": {
+      "device": [
+        "Settings > Lockdown Mode > Ground Control Vision Match"
+      ],
+      "remoteAdmin": [
+        "Lockdown Mode > Ground Control Vision Match"
+      ]
+    }
+  },
+  "settingLockdownFaceRelockDescription": "Turn Lockdown Mode back on 10 seconds after none of the chosen people are in view.",
+  "@settingLockdownFaceRelockDescription": {
+    "context": "Settings > Lockdown Mode > Ground Control Vision Match",
+    "description": "Setting help.",
+    "x-locations": {
+      "device": [
+        "Settings > Lockdown Mode > Ground Control Vision Match > Turn Lockdown Mode back on"
+      ],
+      "remoteAdmin": [
+        "Lockdown Mode > Ground Control Vision Match > Turn Lockdown Mode back on"
       ]
     }
   }

@@ -36,6 +36,8 @@
   "commonColorBlue": "Синій",
   "commonColorCyan": "Блакитний",
   "commonColorDim": "Тьмяний",
+  "commonColorRecent": "Нещодавні",
+  "commonColorOpacity": "Непрозорість",
   "commonEdit": "Редагувати",
   "commonMoveUp": "Перемістити вгору",
   "commonMoveDown": "Перемістити вниз",
@@ -44,5 +46,7 @@
   "commonLoading": "Завантаження…",
   "commonChoose": "Вибрати",
   "dlnaPortInvalid": "Введіть порт від 1024 до 65535 або залиште поле порожнім",
-  "commonSelectAll": "Вибрати все"
+  "commonSelectAll": "Вибрати все",
+  "commonClearAll": "Очистити все",
+  "commonSkip": "Пропустити"
 }

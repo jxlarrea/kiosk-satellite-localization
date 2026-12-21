@@ -4,12 +4,15 @@
   "settingSendspinPlayerSourceDescription": "Що показує та керує плаваючий плеєр і режим «Зараз грає»: цей пристрій або плеєр деінде.",
   "settingSendspinPlayerTitle": "Плеєр",
   "settingSendspinPlayerDescription": "Плеєр цього джерела для показу та керування.",
+  "settingSendspinShowBluetoothTitle": "Показувати Bluetooth",
+  "settingSendspinShowBluetoothDescription": "Показувати активність у медіаплеєрі, коли активний вхід Bluetooth.",
+  "settingSendspinMaGroupVolumeDescription": "Поки плеєр, за яким слідують, грає у групі, повзунок гучності встановлює гучність усієї групи. Якщо вимкнено - лише цього плеєра.",
   "settingSendspinDuckPercentTitle": "Зменшувати гучність під час голосових взаємодій",
   "settingSendspinDuckPercentDescription": "Музика знижується до цієї частки своєї гучності під час голосових взаємодій і викликів інтеркому, а потім повертається.",
   "settingSendspinEsphomeEntitiesTitle": "Експортувати сутності ESPHome",
   "settingSendspinEsphomeEntitiesDescription": "Кнопки відтворення, паузи, наступного й попереднього треку для плеєра, за яким слідують, у Home Assistant, а також його стан, назва, виконавець і джерело як датчики.",
   "settingSendspinVolumeKeysTitle": "Кнопки гучності керують плеєром",
-  "settingSendspinVolumeKeysDescription": "Кнопки гучності цього пристрою змінюють гучність плеєра, за яким слідують, замість власної. Лише поки на екрані режим «Зараз грає», або завжди, коли плеєр відтворює.",
+  "settingSendspinVolumeKeysGroupDescription": "Кнопки гучності цього пристрою змінюють гучність плеєра, за яким слідують, замість власної. Поки цей пристрій грає у групі, вони змінюють гучність групи. Лише поки на екрані режим «Зараз грає», або завжди, коли плеєр відтворює.",
   "settingSendspinVolumeKeyStepTitle": "Крок кнопки гучності",
   "settingSendspinVolumeKeyStepDescription": "Наскільки одне натискання кнопки гучності зсуває гучність плеєра.",
   "mediaIntro": "Плаваючий плеєр і режим «Зараз грає» з'являються, лише коли у вибраного плеєра грає трек або завантажена черга. Якщо нічого не відтворюється і черга порожня, жоден із них не з'явиться.",
@@ -18,5 +21,7 @@
   "mediaKeysNowPlaying": "Поки показано «Зараз грає»",
   "mediaKeysPlaying": "Поки плеєр відтворює",
   "mediaAnotherPlayer": "інший плеєр",
-  "mediaLocalOffline": "Власний плеєр Sendspin цього пристрою залишається офлайн, доки керується {player}."
+  "mediaOfflineSendspin": "Плеєр Sendspin залишається офлайн, доки вибрано {player}.",
+  "mediaOfflineAirplay": "Приймач AirPlay залишається вимкненим, доки вибрано {player}.",
+  "mediaOfflineBoth": "Плеєр Sendspin і приймач AirPlay залишаються офлайн, доки вибрано {player}."
 }

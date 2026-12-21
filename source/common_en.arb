@@ -150,6 +150,16 @@
     "context": "Common:Dialogs",
     "description": "Shared dialog action, time picker label or color preset."
   },
+  "commonColorRecent": "Recent",
+  "@commonColorRecent": {
+    "context": "Common:Dialogs",
+    "description": "Heading of the color picker's row of the last colors saved with it."
+  },
+  "commonColorOpacity": "Opacity",
+  "@commonColorOpacity": {
+    "context": "Common:Dialogs",
+    "description": "Label of the color picker's slider for how see-through the color is, in percent. Shown when picking a native dashboard card color."
+  },
   "commonColorAmber": "Amber",
   "@commonColorAmber": {
     "context": "Common:Dialogs",
@@ -235,5 +245,15 @@
   "@commonSelectAll": {
     "context": "Common:Actions",
     "description": "Select every item in a multi-selection list."
+  },
+  "commonClearAll": "Clear all",
+  "@commonClearAll": {
+    "context": "Common:Actions",
+    "description": "Deselect every item in a multi-selection list."
+  },
+  "commonSkip": "Skip",
+  "@commonSkip": {
+    "context": "Common:Actions",
+    "description": "Button to skip an optional setup step."
   }
 }

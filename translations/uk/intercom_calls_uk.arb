@@ -16,6 +16,7 @@
   "intercomPeerKey": "Інший ключ інтеркому",
   "intercomNoAnswer": "Немає відповіді",
   "intercomDidNotAnswer": "Не відповів",
+  "intercomConnectionLost": "З'єднання втрачено",
   "intercomVoiceFailed": "Помилка голосового зв'язку",
   "intercomCancelled": "Скасовано",
   "intercomPageMic": "Сторінка зайняла мікрофон",
@@ -57,5 +58,16 @@
   "intercomNameAnnouncing": "{name} оголошує",
   "intercomHaMessage": "Home Assistant: {message}",
   "intercomEndCall": "Завершити виклик",
-  "intercomMaxDurationReached": "Досягнуто максимальної тривалості виклику"
+  "intercomMaxDurationReached": "Досягнуто максимальної тривалості виклику",
+  "intercomVoiceCall": "Голосовий виклик",
+  "intercomVideoCall": "Відеовиклик",
+  "intercomVoiceOnly": "Лише голос",
+  "intercomVideoAnswer": "Відео",
+  "intercomCameraButton": "Камера",
+  "intercomCameraOff": "Камеру вимкнено",
+  "intercomYourCameraOff": "Вашу камеру вимкнено",
+  "intercomVideoReconnecting": "Відновлення відео…",
+  "intercomCameraOffNotice": "Камеру вимкнено. Цей кіоск може показувати відео, але не надсилати його.",
+  "intercomAnswersWithCameraIn": "Камера ввімкнеться через {seconds} с",
+  "intercomSwitchCamera": "Перемкнути камеру"
 }

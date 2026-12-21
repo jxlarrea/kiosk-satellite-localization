@@ -1,7 +1,6 @@
 {
   "@@locale": "zh_CN",
   "voiceChimesPage": "提示音",
-  "voiceChimesHint": "唤醒、完成、错误、计时器和播报声音",
   "voiceChimesPreview": "在 Kiosk 上预览",
   "voiceChimesPreviewFailed": "无法播放声音。",
   "voiceChimesHelp": "为此 Kiosk 选择声音，可在此上传自定义文件。Home Assistant 中存储的声音不用于本地提示音。",
@@ -16,5 +15,12 @@
   "voiceChimeAnnounceTitle": "播报提示音",
   "voiceChimeAnnounceDescription": "在 Voice Satellite 播报前播放提示音。播报自带提示音时，不再播放此提示音。",
   "settingVoiceWakeSoundTitle": "播放提示音",
-  "settingVoiceWakeSoundDescription": "唤醒、完成和错误提示音。"
+  "settingVoiceWakeSoundDescription": "唤醒、完成和错误提示音。",
+  "voiceChimeWakeVolumeTitle": "唤醒提示音音量",
+  "voiceChimeDoneVolumeTitle": "完成提示音音量",
+  "voiceChimeErrorVolumeTitle": "错误提示音音量",
+  "voiceChimeTimerVolumeTitle": "计时器提示音音量",
+  "voiceChimeAnnounceVolumeTitle": "播报提示音音量",
+  "voiceChimeVolumeDescription": "占助手音量的百分比。",
+  "voiceChimesSoundsHint": "唤醒、完成、错误和播报声音"
 }

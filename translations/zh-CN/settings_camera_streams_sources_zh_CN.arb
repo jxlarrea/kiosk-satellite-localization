@@ -22,8 +22,19 @@
   "cameraStreamsStreamName": "视频流名称",
   "cameraStreamsGo2RtcStreamName": "Go2RTC 视频流名称",
   "cameraStreamsFullscreen": "全屏视频流（可选）",
+  "cameraStreamsSnapshot": "连接时的快照",
+  "cameraStreamsSnapshotOwn": "来自此摄像头",
+  "cameraStreamsSnapshotGo2Rtc": "来自 Go2RTC",
+  "cameraStreamsSnapshotHaCamera": "来自 Home Assistant 摄像头",
+  "cameraStreamsSnapshotUrlSource": "来自 URL",
+  "cameraStreamsSnapshotCamera": "快照摄像头",
+  "cameraStreamsSnapshotUrl": "快照地址",
   "cameraStreamsWhep": "WHEP 地址",
   "cameraStreamsSaveCameraFailed": "无法保存摄像头",
   "cameraStreamsDeleteCameraHelp": "它会从所有画面中移除。",
-  "cameraStreamsLoadFailed": "无法加载摄像头。"
+  "cameraStreamsLoadFailed": "无法加载摄像头。",
+  "cameraStreamsDeleteUnused": "删除未使用的摄像头",
+  "cameraStreamsDeleteUnusedConfirm": "要删除未使用的摄像头吗？",
+  "cameraStreamsOneUnusedCamera": "{count} 个摄像头不在任何画面中。",
+  "cameraStreamsManyUnusedCameras": "{count} 个摄像头不在任何画面中。"
 }

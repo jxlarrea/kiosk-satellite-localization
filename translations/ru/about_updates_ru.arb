@@ -8,5 +8,12 @@
   "aboutDownloadProgress": "Загрузка… {percent}%",
   "aboutDownloadFailed": "Обновление не удалось: {error}",
   "aboutAlreadyCurrent": "Уже установлена последняя версия",
-  "aboutInstallHelp": "Загрузка выполняется на планшете; установку нужно подтвердить на экране планшета."
+  "aboutInstallHelp": "Загрузка выполняется на планшете; установку нужно подтвердить на экране планшета.",
+  "aboutSystem": "Система",
+  "aboutSystemVersion": "Версия ROM",
+  "aboutSystemVerifying": "Проверка…",
+  "aboutSystemInstalling": "Установка…",
+  "aboutSystemRestartHelp": "Устройство дважды перезагружается для установки обновления и несколько минут не в сети.",
+  "aboutSystemManual": "Доступен новый образ",
+  "aboutSystemManualHelp": "Версия {version} нового образа Echo Dot устанавливается вручную, а не как обновление."
 }

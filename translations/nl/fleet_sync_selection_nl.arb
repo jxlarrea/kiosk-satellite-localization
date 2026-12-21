@@ -9,7 +9,6 @@
   "fleetSearchSettings": "Instellingen zoeken",
   "fleetCountMoreTypeToNarrowTheList": "{count} meer. Typ om de lijst te verkleinen.",
   "fleetNotSyncedNote": "Niet gesynchroniseerd: {note}",
-  "fleetTheAssignedSatellite": "de toegewezen satelliet",
   "fleetMicrophoneAndSpeakerDevicesMicGain": "microfoon- en luidsprekerapparaten, microfoonversterking",
   "fleetTheDeviceCamera": "de apparaatcamera",
   "fleetTheFollowedPlayerTheSendspinPlayerId": "de gevolgde speler, de Sendspin-speler-ID",
@@ -24,5 +23,10 @@
   "fleetOpenAiApiKey": "OpenAI-API-sleutel",
   "fleetXaiApiKey": "xAI-API-sleutel",
   "fleetGeminiApiKey": "Gemini-API-sleutel",
-  "fleetMcpServerToken": "MCP-servertoken"
+  "fleetVercelApiKey": "Vercel AI Gateway-API-sleutel",
+  "fleetMcpServerToken": "MCP-servertoken",
+  "fleetPlugins": "Plug-ins",
+  "fleetPluginSecrets": "Geheimen van plug-ins",
+  "fleetNoPluginsInstalledOnThisKiosk": "Geen plug-ins geïnstalleerd op deze kiosk",
+  "fleetKiosksOnThisProfileInstallTheseAndTakeTheir": "Kiosken met dit profiel installeren deze en nemen hun instellingen over van deze kiosk."
 }

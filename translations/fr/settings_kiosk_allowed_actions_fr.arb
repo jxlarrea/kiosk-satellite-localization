@@ -1,7 +1,7 @@
 {
   "@@locale": "fr",
   "settingKioskAllowDrawerTitle": "Autoriser le menu avec actions rapides",
-  "settingKioskAllowDrawerDescription": "Un balayage depuis le bord ouvre le menu sans le geste de sortie ni le code PIN, limité aux actions sélectionnées ci-dessous.",
+  "settingKioskAllowQuickControlsDescription": "Affiche le menu sans le geste de sortie ni le code PIN, limité aux actions sélectionnées ci-dessous. En navigation Classique, un balayage depuis le bord l'ouvre. Dans Compass, c'est la vue Commandes rapides.",
   "settingKioskAllowDashboardTitle": "Tableau de bord",
   "settingKioskAllowDashboardDescription": "Recharger la page de démarrage.",
   "settingKioskAllowHaKioskTitle": "Mode kiosque HA",
@@ -20,10 +20,15 @@
   "settingKioskAllowHoldDescription": "Activer ou désactiver le mode maintien.",
   "settingKioskAllowLockdownTitle": "Mode verrouillage",
   "settingKioskAllowLockdownDescription": "Verrouiller l'écran jusqu'au geste de sortie ou à un déverrouillage à distance.",
+  "settingKioskAllowBatterySaverTitle": "Mode économie d'énergie",
+  "settingKioskAllowBatterySaverDescription": "Activer ou désactiver le mode économie d'énergie.",
   "settingKioskAllowThemeTitle": "Sélecteur de thème",
   "settingKioskAllowThemeDescription": "Basculer entre les thèmes clair et sombre.",
   "settingKioskAllowAppsTitle": "Applications",
   "settingKioskAllowAppsDescription": "Ouvrir le lanceur d'applications. Lorsque « Désactiver le bouton d'accueil » est activé, le lancement d'une application désépingle le kiosque jusqu'à son retour.",
   "kioskAllowedActions": "Actions autorisées",
-  "kioskAllowedHelp": "Quelles actions rapides le menu du kiosque propose"
+  "kioskAllowedHelp": "Quelles actions rapides le menu du kiosque propose",
+  "settingKioskAllowedAppsTitle": "Applications autorisées",
+  "settingKioskAllowedAppsDescription": "Les applications du lanceur proposées lorsque le mode kiosque est activé.",
+  "kioskAllowedAppsEmpty": "Ajoutez d'abord des applications dans Paramètres > Lanceur d'applications."
 }

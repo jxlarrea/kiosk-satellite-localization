@@ -8,5 +8,6 @@
   "settingFacePreviewScaleDescription": "调整预览大小以适应屏幕尺寸。",
   "settingFacePreviewPositionTitle": "预览位置",
   "settingFacePreviewPositionDescription": "预览显示的屏幕角落。",
-  "screensaverDetectionPreviewSection": "摄像头预览"
+  "screensaverDetectionPreviewSection": "摄像头预览",
+  "facePreviewRecognized": "已识别"
 }

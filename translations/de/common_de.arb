@@ -36,6 +36,8 @@
   "commonColorBlue": "Blau",
   "commonColorCyan": "Cyan",
   "commonColorDim": "Gedimmt",
+  "commonColorRecent": "Zuletzt verwendet",
+  "commonColorOpacity": "Deckkraft",
   "commonEdit": "Editieren",
   "commonMoveUp": "Nach oben verschieben",
   "commonMoveDown": "Nach unten verschieben",
@@ -44,5 +46,7 @@
   "commonLoading": "Laden...",
   "commonChoose": "Auswählen",
   "dlnaPortInvalid": "Wähle einen Port zwischen 1024 und 65535, oder lasse ihn frei",
-  "commonSelectAll": "Alles auswählen"
+  "commonSelectAll": "Alles auswählen",
+  "commonClearAll": "Auswahl aufheben",
+  "commonSkip": "Überspringen"
 }

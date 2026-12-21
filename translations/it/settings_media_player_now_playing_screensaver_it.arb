@@ -1,0 +1,20 @@
+{
+  "@@locale": "it",
+  "settingSendspinFullscreenTitle": "Mostra In riproduzione sul salvaschermo",
+  "settingSendspinFullscreenDescription": "Mostra In riproduzione sul salvaschermo durante la riproduzione multimediale. Viene mostrata a schermo intero a meno che Mostra accanto al salvaschermo non sia attivo.",
+  "settingSendspinFullscreenSplitTitle": "Mostra accanto al salvaschermo",
+  "settingSendspinFullscreenSplitDescription": "Mantiene il salvaschermo visibile accanto a In riproduzione. Sugli schermi verticali il salvaschermo viene messo sopra il lettore. Sugli schermi piccoli resta il lettore a schermo intero.",
+  "settingSendspinFullscreenPhotoFillTitle": "Riempi lo schermo",
+  "settingSendspinFullscreenPhotoFillDescription": "Sostituisce l'impostazione di riempimento delle foto mentre il salvaschermo condivide lo schermo con In riproduzione. Predefinito usa l'impostazione di ciascun salvaschermo. Disattivato mantiene l'intera foto tra bande nere. Intelligente ingrandisce le foto con proporzioni vicine a quelle dello schermo e inquadra le altre su uno sfondo sfocato. Sempre ingrandisce ogni foto, tagliando ciò che non entra.",
+  "settingSendspinFullscreenOverrideBrightnessTitle": "Sostituisci la luminosità del salvaschermo",
+  "settingSendspinFullscreenOverrideBrightnessDescription": "Usa la luminosità normale dello schermo invece di quella del salvaschermo mentre In riproduzione è affiancata a un salvaschermo. Sostituisce anche la luminosità dei salvaschermo programmati.",
+  "mediaScreensaverHeading": "Salvaschermo",
+  "mediaDefaultFill": "Predefinito",
+  "mediaFillOff": "Disattivato",
+  "mediaFillSmart": "Intelligente",
+  "mediaFillAlways": "Sempre",
+  "settingSendspinFullscreenSplitHideArtTitle": "Nascondi la copertina",
+  "settingSendspinFullscreenSplitHideArtDescription": "Mostra solo i dettagli del brano e i controlli mentre In riproduzione è affiancata a un salvaschermo.",
+  "settingSendspinFullscreenSplitHideLyricsTitle": "Nascondi i testi",
+  "settingSendspinFullscreenSplitHideLyricsDescription": "Rimuove il pulsante dei testi e i testi mentre In riproduzione è affiancata a un salvaschermo."
+}

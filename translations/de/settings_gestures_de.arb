@@ -1,9 +1,10 @@
 {
   "@@locale": "de",
   "settingClapStrictnessTitle": "Klatscherkennung",
-  "settingClapStrictnessDescription": "Der strikte Modus erfordert lautere und gleichmäßiger verteilte Klatscher. Probiere ihn aus, wenn Haushaltsgeräusche die Gesten versehentlich auslösen.",
+  "settingClapDetectionDescription": "Der strikte Modus erfordert lautere und gleichmäßiger verteilte Klatscher. Großer Raum gibt Klatschern in einem halligen Raum Zeit zum Ausklingen.",
   "gestureStrictnessStandard": "Standard",
   "gestureStrictnessStrict": "Strikt",
+  "gestureStrictnessLargeRoom": "Großer Raum",
   "gestureOff": "Gesten sind deaktiviert",
   "gestureOffHelp": "Die Option „Gesten deaktivieren“ ist in den Kioskmodus-Einstellungen aktiviert.",
   "gestureEmpty": "Keine Gesten konfiguriert",
@@ -20,5 +21,12 @@
   "settingHandGestureHoldSecondsTitle": "Haltedauer",
   "settingHandGestureHoldSecondsDescription": "Halte dieselbe Fingergeste so lange, bevor die Aktion ausgeführt wird. Erhöhe die Dauer, um versehentliches Auslösen zu reduzieren.",
   "gestureHoldInstant": "Sofort",
-  "gestureHoldSeconds": "{seconds} s"
+  "gestureHoldSeconds": "{seconds} s",
+  "gestureGroundControlVisionMatch": "Ground Control Vision Match",
+  "settingGesturesFaceWhoTitle": "Fingergesten für",
+  "settingGesturesFaceWhoDescription": "Mit Ausgewählte Personen laufen „Finger zeigen“-Gesten nur, solange eine der unten ausgewählten Personen am Kiosk erkannt wird.",
+  "gesturesFaceWhoOptionAnyone": "Alle",
+  "gesturesFaceWhoOptionPeople": "Ausgewählte Personen",
+  "settingGesturesFacePeopleTitle": "Personen",
+  "settingGesturesFacePeopleDescription": "Wähle, wer Fingergesten verwenden kann. Ist niemand ausgewählt, kann das jede erkannte Person."
 }

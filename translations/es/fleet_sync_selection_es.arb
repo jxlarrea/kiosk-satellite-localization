@@ -9,7 +9,6 @@
   "fleetSearchSettings": "Buscar ajustes",
   "fleetCountMoreTypeToNarrowTheList": "{count} más. Escribe para filtrar la lista.",
   "fleetNotSyncedNote": "No se sincroniza: {note}",
-  "fleetTheAssignedSatellite": "el satélite asignado",
   "fleetMicrophoneAndSpeakerDevicesMicGain": "los dispositivos de micrófono y altavoz y la ganancia del micrófono",
   "fleetTheDeviceCamera": "la cámara del dispositivo",
   "fleetTheFollowedPlayerTheSendspinPlayerId": "el reproductor seguido y el identificador del reproductor Sendspin",
@@ -24,5 +23,10 @@
   "fleetOpenAiApiKey": "Clave de API de OpenAI",
   "fleetXaiApiKey": "Clave de API de xAI",
   "fleetGeminiApiKey": "Clave de API de Gemini",
-  "fleetMcpServerToken": "Token del servidor MCP"
+  "fleetVercelApiKey": "Clave de API de Vercel AI Gateway",
+  "fleetMcpServerToken": "Token del servidor MCP",
+  "fleetPlugins": "Plugins",
+  "fleetPluginSecrets": "Secretos de plugins",
+  "fleetNoPluginsInstalledOnThisKiosk": "No hay plugins instalados en este kiosko",
+  "fleetKiosksOnThisProfileInstallTheseAndTakeTheir": "Los kioskos con este perfil los instalan y toman su configuración de este kiosko."
 }

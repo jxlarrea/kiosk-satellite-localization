@@ -8,5 +8,12 @@
   "aboutDownloadProgress": "Wird heruntergeladen ... {percent}%",
   "aboutDownloadFailed": "Update fehlgeschlagen: {error}",
   "aboutAlreadyCurrent": "Die Anwendung ist bereits auf dem neuesten Stand",
-  "aboutInstallHelp": "Der Download erfolgt auf dem Tablet. Die Installation muss auf dem Tablet bestätigt werden."
+  "aboutInstallHelp": "Der Download erfolgt auf dem Tablet. Die Installation muss auf dem Tablet bestätigt werden.",
+  "aboutSystem": "System",
+  "aboutSystemVersion": "ROM-Version",
+  "aboutSystemVerifying": "Wird geprüft ...",
+  "aboutSystemInstalling": "Wird installiert ...",
+  "aboutSystemRestartHelp": "Das Gerät startet zur Installation des Updates zweimal neu und ist dabei einige Minuten offline.",
+  "aboutSystemManual": "Neues Image verfügbar",
+  "aboutSystemManualHelp": "Version {version} des neuen Echo-Dot-Images wird von Hand installiert, nicht als Update."
 }

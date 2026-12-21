@@ -36,6 +36,8 @@
   "commonColorBlue": "蓝色",
   "commonColorCyan": "青色",
   "commonColorDim": "暗色",
+  "commonColorRecent": "最近使用",
+  "commonColorOpacity": "不透明度",
   "commonEdit": "编辑",
   "commonMoveUp": "上移",
   "commonMoveDown": "下移",
@@ -44,5 +46,7 @@
   "commonLoading": "正在加载…",
   "commonChoose": "选择",
   "dlnaPortInvalid": "请输入 1024 至 65535 之间的端口，或留空",
-  "commonSelectAll": "全选"
+  "commonSelectAll": "全选",
+  "commonClearAll": "全部清除",
+  "commonSkip": "跳过"
 }

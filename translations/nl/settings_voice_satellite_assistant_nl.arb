@@ -10,7 +10,7 @@
   "voiceThisKiosk": "Deze kiosk",
   "voiceSelectFailed": "Dit kon niet worden gewijzigd in Home Assistant.",
   "settingVoiceSeamlessWakeTitle": "Praat direct na het wekwoord",
-  "settingVoiceSeamlessWakeDescription": "Sla het wekgeluid over en neem op wat je direct na het wekwoord zegt.",
+  "settingVoiceSeamlessWakeAssistDescription": "Sla het wekgeluid over en neem op wat je direct na het wekwoord zegt. Alleen voor Assist-pijplijnen, niet voor realtime gesprekken.",
   "settingVoiceFollowupDelayTitle": "Follow-upvertraging",
   "settingVoiceFollowupDelayDescription": "De pauze voordat er naar je antwoord op een vervolgvraag wordt geluisterd.",
   "settingVoiceFollowupChimeTitle": "Wekgeluid voor een vervolgvraag",
@@ -19,6 +19,8 @@
   "settingVoiceTtsOutputDescription": "Wekgeluiden, antwoorden, aankondigingen en timerwaarschuwingen worden via deze luidspreker afgespeeld.",
   "settingVoiceTtsOutputModeTitle": "Afspelen als",
   "settingVoiceTtsOutputModeDescription": "Bij een aankondiging kan de luidspreker de muziek pauzeren en daarna hervatten. Bij normaal afspelen start de muziek achteraf opnieuw. Gebruik dit voor luidsprekers die aankondigingen niet ondersteunen.",
+  "settingVoiceTtsOutputVolumeTitle": "Volume van aankondigingen",
+  "settingVoiceTtsOutputVolumeDescription": "Sonos- en Music Assistant-luidsprekers spelen de geluiden af op dit volume en gaan daarna terug naar hun eigen volume. Zet op 0 om het volume van de luidspreker te houden.",
   "voiceOptionAnnouncement": "Aankondiging",
   "voiceOptionNormalPlayback": "Normaal afspelen"
 }

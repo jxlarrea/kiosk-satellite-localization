@@ -4,12 +4,15 @@
   "settingSendspinPlayerSourceDescription": "Legt fest, was der schwebende Player und „Jetzt läuft“ anzeigen und steuern: dieses Gerät oder einen Player an einem anderen Ort.",
   "settingSendspinPlayerTitle": "Player",
   "settingSendspinPlayerDescription": "Der Player dieser Quelle, der angezeigt und gesteuert werden soll.",
+  "settingSendspinShowBluetoothTitle": "Bluetooth-Eingang anzeigen",
+  "settingSendspinShowBluetoothDescription": "Zeigt Aktivitäten im Medienplayer an, wenn der Bluetooth-Eingang aktiv ist.",
+  "settingSendspinMaGroupVolumeDescription": "Wenn der gesteuerte Player in einer Gruppe wiedergibt, steuert die Lautstärkeregelung die gesamte Gruppe. Ist diese Option deaktiviert, wird nur die Lautstärke dieses Players angepasst.",
   "settingSendspinDuckPercentTitle": "Lautstärke während Sprachinteraktionen reduzieren",
   "settingSendspinDuckPercentDescription": "Während Sprachinteraktionen und Intercom-Anrufen wird die Musik auf diesen Prozentsatz ihrer ursprünglichen Lautstärke abgesenkt. Anschließend wird die vorherige Lautstärke wiederhergestellt.",
   "settingSendspinEsphomeEntitiesTitle": "ESPHome-Entitäten freigeben",
   "settingSendspinEsphomeEntitiesDescription": "Tasten für Wiedergabe, Pause, Weiter und Zurück für den gesteuerten Player in Home Assistant, dazu sein Status, Titel, Interpret und seine Quelle als Sensoren.",
   "settingSendspinVolumeKeysTitle": "Player mit den Lautstärketasten steuern",
-  "settingSendspinVolumeKeysDescription": "Die Lautstärketasten dieses Geräts ändern die Lautstärke des gesteuerten Players. Dies gilt entweder nur, solange „Jetzt läuft“ angezeigt wird, oder immer während der Player Musik wiedergibt.",
+  "settingSendspinVolumeKeysGroupDescription": "Die Lautstärketasten dieses Geräts ändern die Lautstärke des gesteuerten Players. Wenn dieses Gerät in einer Gruppe wiedergibt, ändern sie die Lautstärke der Gruppe. Dies gilt entweder nur, solange „Jetzt läuft“ angezeigt wird, oder immer während der Player Musik wiedergibt.",
   "settingSendspinVolumeKeyStepTitle": "Schrittweite der Lautstärketasten",
   "settingSendspinVolumeKeyStepDescription": "Wie stark sich die Lautstärke des Players pro Tastendruck verändert.",
   "mediaIntro": "Der schwebende Player und „Jetzt läuft“ erscheinen nur, wenn der ausgewählte Player aktuell einen Titel wiedergibt oder eine Warteschlange geladen hat. Wenn nichts wiedergegeben wird und keine Warteschlange vorhanden ist, werden sie nicht angezeigt.",
@@ -18,5 +21,7 @@
   "mediaKeysNowPlaying": "Während „Jetzt läuft“ angezeigt wird",
   "mediaKeysPlaying": "Während der Player wiedergibt",
   "mediaAnotherPlayer": "anderer Player",
-  "mediaLocalOffline": "Der Sendspin-Player dieses Geräts bleibt getrennt, während {player} gesteuert wird."
+  "mediaOfflineSendspin": "Der Sendspin-Player bleibt getrennt, solange {player} ausgewählt ist.",
+  "mediaOfflineAirplay": "Der AirPlay-Empfänger bleibt aus, solange {player} ausgewählt ist.",
+  "mediaOfflineBoth": "Der Sendspin-Player und der AirPlay-Empfänger bleiben getrennt, solange {player} ausgewählt ist."
 }

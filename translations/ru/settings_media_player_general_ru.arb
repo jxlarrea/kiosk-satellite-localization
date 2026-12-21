@@ -4,12 +4,15 @@
   "settingSendspinPlayerSourceDescription": "Что показывают и чем управляют плавающий плеер и «Сейчас играет»: это устройство или плеер в другом месте.",
   "settingSendspinPlayerTitle": "Плеер",
   "settingSendspinPlayerDescription": "Плеер этого источника для показа и управления.",
+  "settingSendspinShowBluetoothTitle": "Показывать Bluetooth",
+  "settingSendspinShowBluetoothDescription": "Показывать активность в медиаплеере, когда активен вход Bluetooth.",
+  "settingSendspinMaGroupVolumeDescription": "Пока отслеживаемый плеер играет в группе, ползунок громкости задаёт громкость всей группы. Выключено: только этого плеера.",
   "settingSendspinDuckPercentTitle": "Приглушать при голосовом взаимодействии",
   "settingSendspinDuckPercentDescription": "Музыка опускается до этой доли громкости при голосовом взаимодействии и звонках интеркома, затем возвращается.",
   "settingSendspinEsphomeEntitiesTitle": "Предоставить сущности ESPHome",
   "settingSendspinEsphomeEntitiesDescription": "Кнопки «воспроизвести», «пауза», «следующий» и «предыдущий» для отслеживаемого плеера в Home Assistant, с его состоянием, названием, исполнителем и источником как датчиками.",
   "settingSendspinVolumeKeysTitle": "Кнопки громкости управляют плеером",
-  "settingSendspinVolumeKeysDescription": "Кнопки громкости этого устройства меняют громкость отслеживаемого плеера вместо собственной. Только пока вид «Сейчас играет» на экране или пока плеер воспроизводит.",
+  "settingSendspinVolumeKeysGroupDescription": "Кнопки громкости этого устройства меняют громкость отслеживаемого плеера вместо собственной. Пока это устройство играет в группе, они меняют громкость группы. Только пока вид «Сейчас играет» на экране или пока плеер воспроизводит.",
   "settingSendspinVolumeKeyStepTitle": "Шаг кнопки громкости",
   "settingSendspinVolumeKeyStepDescription": "Насколько одно нажатие кнопки громкости меняет громкость плеера.",
   "mediaIntro": "Плавающий плеер и «Сейчас играет» показываются, только пока у выбранного плеера идёт трек или загружена очередь. Без воспроизведения и очереди их нет.",
@@ -18,5 +21,7 @@
   "mediaKeysNowPlaying": "Пока показан «Сейчас играет»",
   "mediaKeysPlaying": "Пока плеер воспроизводит",
   "mediaAnotherPlayer": "другой плеер",
-  "mediaLocalOffline": "Собственный плеер Sendspin этого устройства остаётся не в сети, пока управляется {player}."
+  "mediaOfflineSendspin": "Плеер Sendspin остаётся не в сети, пока выбран {player}.",
+  "mediaOfflineAirplay": "Приёмник AirPlay остаётся выключенным, пока выбран {player}.",
+  "mediaOfflineBoth": "Плеер Sendspin и приёмник AirPlay остаются не в сети, пока выбран {player}."
 }

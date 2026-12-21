@@ -1,0 +1,393 @@
+{
+  "@@locale": "en",
+  "settingCalendarDefaultViewTitle": "Default view",
+  "@settingCalendarDefaultViewTitle": {
+    "context": "Settings > Calendar > Display",
+    "description": "Setting label.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar > Default view"
+      ],
+      "remoteAdmin": [
+        "Calendar > Default view"
+      ]
+    }
+  },
+  "settingCalendarDefaultViewDescription": "The view Calendar opens on.",
+  "@settingCalendarDefaultViewDescription": {
+    "context": "Settings > Calendar > Display",
+    "description": "Setting description.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar > Default view"
+      ],
+      "remoteAdmin": [
+        "Calendar > Default view"
+      ]
+    }
+  },
+  "settingCalendarWeekStartTitle": "Week starts on",
+  "@settingCalendarWeekStartTitle": {
+    "context": "Settings > Calendar > Display",
+    "description": "Setting label.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar > Week starts on"
+      ],
+      "remoteAdmin": [
+        "Calendar > Week starts on"
+      ]
+    }
+  },
+  "settingCalendarWeekStartAppLanguageDescription": "Follows the app language unless set.",
+  "@settingCalendarWeekStartAppLanguageDescription": {
+    "context": "Settings > Calendar > Display",
+    "description": "Setting description.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar > Week starts on"
+      ],
+      "remoteAdmin": [
+        "Calendar > Week starts on"
+      ]
+    }
+  },
+  "settingCalendarWeatherEntityTitle": "Weather",
+  "@settingCalendarWeatherEntityTitle": {
+    "context": "Settings > Calendar > Display",
+    "description": "Setting label.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar > Weather"
+      ],
+      "remoteAdmin": [
+        "Calendar > Weather"
+      ]
+    }
+  },
+  "settingCalendarWeatherEntityDescription": "Adds the forecast to each day.",
+  "@settingCalendarWeatherEntityDescription": {
+    "context": "Settings > Calendar > Display",
+    "description": "Setting description.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar > Weather"
+      ],
+      "remoteAdmin": [
+        "Calendar > Weather"
+      ]
+    }
+  },
+  "settingCalendarShowTodoTitle": "Show to-do lists",
+  "@settingCalendarShowTodoTitle": {
+    "context": "Settings > Calendar > To-do",
+    "description": "Setting label. A switch that shows the to-do lists of Home Assistant in the Calendar view.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar > Show to-do lists"
+      ],
+      "remoteAdmin": [
+        "Calendar > Show to-do lists"
+      ]
+    }
+  },
+  "settingCalendarShowTodoDescription": "Adds the to-do lists to the calendar.",
+  "@settingCalendarShowTodoDescription": {
+    "context": "Settings > Calendar > To-do",
+    "description": "Setting description. The lists stand beside the calendar on a wide screen and open from a To-do button on a small one.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar > Show to-do lists"
+      ],
+      "remoteAdmin": [
+        "Calendar > Show to-do lists"
+      ]
+    }
+  },
+  "settingCalendarTodoListsTitle": "Lists",
+  "@settingCalendarTodoListsTitle": {
+    "context": "Settings > Calendar > To-do",
+    "description": "Setting label. Picks which to-do lists the Calendar view shows.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar > Lists"
+      ],
+      "remoteAdmin": [
+        "Calendar > Lists"
+      ]
+    }
+  },
+  "settingCalendarTodoListsDescription": "The to-do lists the calendar shows.",
+  "@settingCalendarTodoListsDescription": {
+    "context": "Settings > Calendar > To-do",
+    "description": "Setting description.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar > Lists"
+      ],
+      "remoteAdmin": [
+        "Calendar > Lists"
+      ]
+    }
+  },
+  "settingCalendarAllowEditTitle": "Allow adding and editing events",
+  "@settingCalendarAllowEditTitle": {
+    "context": "Settings > Calendar > Editing",
+    "description": "Setting label.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar > Allow adding and editing events"
+      ],
+      "remoteAdmin": [
+        "Calendar > Allow adding and editing events"
+      ]
+    }
+  },
+  "settingCalendarAllowEditDescription": "Adds New event and Edit to the calendar.",
+  "@settingCalendarAllowEditDescription": {
+    "context": "Settings > Calendar > Editing",
+    "description": "Setting description. New event and Edit are the names of the buttons it adds.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar > Allow adding and editing events"
+      ],
+      "remoteAdmin": [
+        "Calendar > Allow adding and editing events"
+      ]
+    }
+  },
+  "settingCalendarAllowDeleteTitle": "Allow deleting events",
+  "@settingCalendarAllowDeleteTitle": {
+    "context": "Settings > Calendar > Editing",
+    "description": "Setting label.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar > Allow deleting events"
+      ],
+      "remoteAdmin": [
+        "Calendar > Allow deleting events"
+      ]
+    }
+  },
+  "settingCalendarAllowDeleteDescription": "Adds Delete to each event.",
+  "@settingCalendarAllowDeleteDescription": {
+    "context": "Settings > Calendar > Editing",
+    "description": "Setting description. Delete is the name of the button it adds.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar > Allow deleting events"
+      ],
+      "remoteAdmin": [
+        "Calendar > Allow deleting events"
+      ]
+    }
+  },
+  "settingCalendarIdleCloseMinutesTitle": "Close when idle",
+  "@settingCalendarIdleCloseMinutesTitle": {
+    "context": "Settings > Calendar > Kiosk",
+    "description": "Setting label.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar > Close when idle"
+      ],
+      "remoteAdmin": [
+        "Calendar > Close when idle"
+      ]
+    }
+  },
+  "settingIdleCloseCompassDescription": "Returns to the dashboard after no touch for this long. In the Compass layout, Return to center applies instead.",
+  "@settingIdleCloseCompassDescription": {
+    "context": "Settings > Calendar > Kiosk",
+    "description": "Setting description.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar > Close when idle"
+      ],
+      "remoteAdmin": [
+        "Calendar > Close when idle"
+      ]
+    }
+  },
+  "settingKioskAllowCalendarTitle": "Calendar",
+  "@settingKioskAllowCalendarTitle": {
+    "context": "Settings > Kiosk Mode > Allowed Actions",
+    "description": "Setting label.",
+    "x-locations": {
+      "device": [
+        "Settings > Kiosk Mode > Allowed Actions > Calendar"
+      ],
+      "remoteAdmin": [
+        "Kiosk Mode > Allowed Actions > Calendar"
+      ]
+    }
+  },
+  "settingKioskAllowCalendarDescription": "Open the family calendar from the kiosk menu.",
+  "@settingKioskAllowCalendarDescription": {
+    "context": "Settings > Kiosk Mode > Allowed Actions",
+    "description": "Setting description.",
+    "x-locations": {
+      "device": [
+        "Settings > Kiosk Mode > Allowed Actions > Calendar"
+      ],
+      "remoteAdmin": [
+        "Kiosk Mode > Allowed Actions > Calendar"
+      ]
+    }
+  },
+  "calendarWeekStartLocale": "Language default",
+  "@calendarWeekStartLocale": {
+    "context": "Settings > Calendar",
+    "description": "Week starts on: the device language's first day.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar"
+      ],
+      "remoteAdmin": [
+        "Calendar"
+      ]
+    }
+  },
+  "calendarWeekStartSunday": "Sunday",
+  "@calendarWeekStartSunday": {
+    "context": "Settings > Calendar",
+    "description": "Week starts on Sunday.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar"
+      ],
+      "remoteAdmin": [
+        "Calendar"
+      ]
+    }
+  },
+  "calendarWeekStartMonday": "Monday",
+  "@calendarWeekStartMonday": {
+    "context": "Settings > Calendar",
+    "description": "Week starts on Monday.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar"
+      ],
+      "remoteAdmin": [
+        "Calendar"
+      ]
+    }
+  },
+  "calendarWeekStartSaturday": "Saturday",
+  "@calendarWeekStartSaturday": {
+    "context": "Settings > Calendar",
+    "description": "Week starts on Saturday.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar"
+      ],
+      "remoteAdmin": [
+        "Calendar"
+      ]
+    }
+  },
+  "calendarIdleNever": "Never",
+  "@calendarIdleNever": {
+    "context": "Settings > Calendar",
+    "description": "Close when idle: the calendar stays open.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar"
+      ],
+      "remoteAdmin": [
+        "Calendar"
+      ]
+    }
+  },
+  "calendarIdle1Minute": "1 minute",
+  "@calendarIdle1Minute": {
+    "context": "Settings > Calendar",
+    "description": "Close when idle after one minute.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar"
+      ],
+      "remoteAdmin": [
+        "Calendar"
+      ]
+    }
+  },
+  "calendarIdle2Minutes": "2 minutes",
+  "@calendarIdle2Minutes": {
+    "context": "Settings > Calendar",
+    "description": "Close when idle after two minutes.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar"
+      ],
+      "remoteAdmin": [
+        "Calendar"
+      ]
+    }
+  },
+  "settingsMenuCalendar": "Calendar",
+  "@settingsMenuCalendar": {
+    "context": "Settings menu",
+    "description": "Settings page name.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar"
+      ],
+      "remoteAdmin": [
+        "Calendar"
+      ]
+    }
+  },
+  "settingsMenuCalendarSummary": "Family calendars from Home Assistant",
+  "@settingsMenuCalendarSummary": {
+    "context": "Settings menu",
+    "description": "Under Calendar in the settings menu.",
+    "x-locations": {
+      "device": [
+        "Settings"
+      ],
+      "remoteAdmin": [
+        "Sidebar"
+      ]
+    }
+  },
+  "fleetTheCalendarsHiddenWithTheirChips": "the calendars hidden with their chips",
+  "@fleetTheCalendarsHiddenWithTheirChips": {
+    "context": "Fleet Management > Sync",
+    "description": "What stays per kiosk when the Calendar category syncs.",
+    "x-locations": {
+      "device": [
+        "Settings > Fleet Management"
+      ],
+      "remoteAdmin": [
+        "Fleet Management"
+      ]
+    }
+  },
+  "settingCalendarFaceFocusTitle": "Focus on who is at the kiosk",
+  "@settingCalendarFaceFocusTitle": {
+    "context": "Settings > Calendar > Ground Control Vision Match",
+    "description": "Setting label: the calendar puts the person Face Recognition names at the kiosk first.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar > Focus on who is at the kiosk"
+      ],
+      "remoteAdmin": [
+        "Calendar > Focus on who is at the kiosk"
+      ]
+    }
+  },
+  "settingCalendarFaceFocusDescription": "Rings the chip of the person at the kiosk, puts their lane first in Day and picks their calendar for new events.",
+  "@settingCalendarFaceFocusDescription": {
+    "context": "Settings > Calendar > Ground Control Vision Match",
+    "description": "Setting description. The chip is the person's round button at the top of the calendar. Day is the name of the calendar's Day view.",
+    "x-locations": {
+      "device": [
+        "Settings > Calendar > Focus on who is at the kiosk"
+      ],
+      "remoteAdmin": [
+        "Calendar > Focus on who is at the kiosk"
+      ]
+    }
+  }
+}

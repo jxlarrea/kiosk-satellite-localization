@@ -9,6 +9,8 @@
   "overviewThisRelease": "actual",
   "overviewUpdateAvailable": "Actualización disponible",
   "overviewInstallHelp": "Kiosk Satellite {version} está listo para instalar. La instalación se confirma en la pantalla de la tablet.",
+  "overviewInstallSilentHelp": "Kiosk Satellite {version} está listo para instalarse. Se instala sin confirmación en el dispositivo.",
+  "overviewInstallHeadlessHelp": "Kiosk Satellite {version} está listo para instalarse. Este dispositivo no tiene pantalla para confirmarlo, así que haz que Kiosk Satellite sea el propietario del dispositivo, usa Shizuku o instálalo por adb.",
   "overviewHaSetup": "Home Assistant sin configurar",
   "overviewHaSetupHelp": "Conecta el kiosko a Home Assistant para cargar un panel de control.",
   "overviewSetUp": "Configurar",
@@ -19,5 +21,9 @@
   "overviewWakeReleased": "El motor se detuvo.",
   "overviewOpenVoice": "Abrir Voice Satellite",
   "overviewOpenService": "Abrir servicio",
-  "overviewPermissionMissing": "Falta el permiso: {permission}"
+  "overviewPermissionMissing": "Falta el permiso: {permission}",
+  "overviewSystemUpdate": "Actualización del sistema disponible",
+  "overviewSystemImageUpdateHelp": "La versión {version} de la imagen del sistema está lista para instalarse. El dispositivo se reinicia dos veces para instalarla.",
+  "overviewPluginUpdate": "Actualización de {name} disponible",
+  "overviewPluginUpdateHelp": "La versión {version} está lista para revisarla e instalarla."
 }

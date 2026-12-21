@@ -16,6 +16,7 @@
   "intercomPeerKey": "对讲密钥不同",
   "intercomNoAnswer": "无人接听",
   "intercomDidNotAnswer": "未接听",
+  "intercomConnectionLost": "连接已断开",
   "intercomVoiceFailed": "语音连接失败",
   "intercomCancelled": "已取消",
   "intercomPageMic": "当前网页占用了麦克风",
@@ -57,5 +58,16 @@
   "intercomInCallName": "正在与 {name} 通话",
   "intercomNameAnnouncing": "{name} 正在广播",
   "intercomHaMessage": "Home Assistant：{message}",
-  "intercomEndCall": "结束通话"
+  "intercomEndCall": "结束通话",
+  "intercomVoiceCall": "语音通话",
+  "intercomVideoCall": "视频通话",
+  "intercomVoiceOnly": "仅语音",
+  "intercomVideoAnswer": "视频",
+  "intercomCameraButton": "摄像头",
+  "intercomCameraOff": "摄像头已关闭",
+  "intercomYourCameraOff": "你的摄像头已关闭",
+  "intercomVideoReconnecting": "正在重新连接视频…",
+  "intercomCameraOffNotice": "摄像头已关闭。此 Kiosk 设备可以显示视频，但无法发送。",
+  "intercomAnswersWithCameraIn": "{seconds} 秒后打开摄像头",
+  "intercomSwitchCamera": "切换摄像头"
 }

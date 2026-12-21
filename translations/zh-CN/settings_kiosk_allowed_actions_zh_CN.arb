@@ -1,7 +1,7 @@
 {
   "@@locale": "zh_CN",
   "settingKioskAllowDrawerTitle": "允许带快捷操作的菜单",
-  "settingKioskAllowDrawerDescription": "从边缘滑动即可打开菜单，无需退出手势或 PIN 码，仅提供下方选定的操作。",
+  "settingKioskAllowQuickControlsDescription": "无需退出手势或 PIN 码即可显示菜单，仅提供下方选定的操作。在经典导航中，从边缘滑动即可打开菜单；在 Compass 中，它就是“快捷控制”视图。",
   "settingKioskAllowDashboardTitle": "仪表盘",
   "settingKioskAllowDashboardDescription": "重新加载起始页面。",
   "settingKioskAllowHaKioskTitle": "HA Kiosk 模式",
@@ -20,10 +20,15 @@
   "settingKioskAllowHoldDescription": "开启或关闭页面保持模式。",
   "settingKioskAllowLockdownTitle": "锁定模式",
   "settingKioskAllowLockdownDescription": "锁定屏幕，直到使用退出手势或远程解锁。",
+  "settingKioskAllowBatterySaverTitle": "省电模式",
+  "settingKioskAllowBatterySaverDescription": "开启或关闭省电模式。",
   "settingKioskAllowThemeTitle": "主题选择器",
   "settingKioskAllowThemeDescription": "在浅色和深色主题之间切换。",
   "settingKioskAllowAppsTitle": "应用",
   "settingKioskAllowAppsDescription": "打开应用启动器。开启“禁用主页键”时，启动其他应用会解除 Kiosk 的屏幕固定，直到返回。",
   "kioskAllowedActions": "允许的操作",
-  "kioskAllowedHelp": "Kiosk 菜单提供哪些快捷操作"
+  "kioskAllowedHelp": "Kiosk 菜单提供哪些快捷操作",
+  "settingKioskAllowedAppsTitle": "允许的应用",
+  "settingKioskAllowedAppsDescription": "Kiosk 模式开启时提供的启动器应用。",
+  "kioskAllowedAppsEmpty": "请先在“设置 > 应用启动器”中添加应用。"
 }

@@ -1,9 +1,10 @@
 {
   "@@locale": "es",
   "settingClapStrictnessTitle": "Detección de palmadas",
-  "settingClapStrictnessDescription": "El modo estricto necesita palmadas más fuertes y espaciadas de forma regular. Pruébalo si los ruidos de casa activan los gestos por error.",
+  "settingClapDetectionDescription": "El modo estricto necesita palmadas más fuertes y espaciadas de forma regular. Sala grande da tiempo a que las palmadas se apaguen en una sala con eco.",
   "gestureStrictnessStandard": "Estándar",
   "gestureStrictnessStrict": "Estricto",
+  "gestureStrictnessLargeRoom": "Sala grande",
   "gestureOff": "Los gestos están desactivados",
   "gestureOffHelp": "Desactivar gestos está activado en la configuración del modo kiosko.",
   "gestureEmpty": "No hay gestos configurados",
@@ -20,5 +21,12 @@
   "settingHandGestureHoldSecondsTitle": "Tiempo de espera",
   "settingHandGestureHoldSecondsDescription": "Mantén el mismo gesto de los dedos durante este tiempo antes de ejecutar la acción. Auméntalo para reducir las activaciones accidentales.",
   "gestureHoldInstant": "Al instante",
-  "gestureHoldSeconds": "{seconds} s"
+  "gestureHoldSeconds": "{seconds} s",
+  "gestureGroundControlVisionMatch": "Ground Control Vision Match",
+  "settingGesturesFaceWhoTitle": "Gestos con los dedos para",
+  "settingGesturesFaceWhoDescription": "Con Personas elegidas, los gestos de Mostrar dedos solo se ejecutan mientras se reconoce en el kiosko a una de las personas elegidas abajo.",
+  "gesturesFaceWhoOptionAnyone": "Cualquiera",
+  "gesturesFaceWhoOptionPeople": "Personas elegidas",
+  "settingGesturesFacePeopleTitle": "Personas",
+  "settingGesturesFacePeopleDescription": "Elige quién puede usar los gestos con los dedos. Si no eliges a nadie, puede cualquier persona reconocida."
 }

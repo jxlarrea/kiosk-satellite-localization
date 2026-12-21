@@ -8,5 +8,6 @@
   "settingFacePreviewScaleDescription": "Ajusta el tamaño de la vista previa a la pantalla.",
   "settingFacePreviewPositionTitle": "Posición de la vista previa",
   "settingFacePreviewPositionDescription": "Esquina en la que se muestra la vista previa.",
-  "screensaverDetectionPreviewSection": "Vista previa de la cámara"
+  "screensaverDetectionPreviewSection": "Vista previa de la cámara",
+  "facePreviewRecognized": "Reconocido"
 }

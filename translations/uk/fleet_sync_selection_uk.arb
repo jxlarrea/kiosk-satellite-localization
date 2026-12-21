@@ -9,7 +9,6 @@
   "fleetSearchSettings": "Пошук налаштувань",
   "fleetCountMoreTypeToNarrowTheList": "Ще {count}. Введіть текст, щоб звузити список.",
   "fleetNotSyncedNote": "Не синхронізується: {note}",
-  "fleetTheAssignedSatellite": "призначений голосовий сателіт",
   "fleetMicrophoneAndSpeakerDevicesMicGain": "пристрої мікрофона та динаміка, підсилення мікрофона",
   "fleetTheDeviceCamera": "камера пристрою",
   "fleetTheFollowedPlayerTheSendspinPlayerId": "відстежуваний плеєр, ідентифікатор плеєра Sendspin",
@@ -24,5 +23,10 @@
   "fleetOpenAiApiKey": "Ключ API OpenAI",
   "fleetXaiApiKey": "Ключ API xAI",
   "fleetGeminiApiKey": "Ключ API Gemini",
-  "fleetMcpServerToken": "Токен сервера MCP"
+  "fleetVercelApiKey": "Ключ API Vercel AI Gateway",
+  "fleetMcpServerToken": "Токен сервера MCP",
+  "fleetPlugins": "Плагіни",
+  "fleetPluginSecrets": "Секрети плагінів",
+  "fleetNoPluginsInstalledOnThisKiosk": "На цьому кіоску не встановлено плагінів",
+  "fleetKiosksOnThisProfileInstallTheseAndTakeTheir": "Кіоски з цим профілем встановлюють їх і беруть їхні налаштування з цього кіоску."
 }

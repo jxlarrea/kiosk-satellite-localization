@@ -3,8 +3,16 @@
   "settingLauncherEnabledTitle": "Activer le lanceur d'applications",
   "settingLauncherEnabledDescription": "Ouvrir un ensemble choisi d'applications installées depuis le kiosque.",
   "settingLauncherAppsDescription": "Les applications que le lanceur propose.",
+  "settingLauncherDisplayTitle": "Ouvrir les applications sur cet écran",
+  "settingLauncherDisplayDescription": "L'écran sur lequel les applications s'ouvrent.",
+  "launcherDisplayMissing": "Cet écran n'est pas connecté. Les applications s'ouvrent sur l'écran du kiosque.",
+  "launcherDisplayPerApp": "Écran par application",
+  "launcherDisplayPerAppHint": "Par défaut suit l'écran choisi ci-dessus.",
+  "launcherDisplayDefault": "Par défaut",
   "settingLauncherAutoReturnTitle": "Retour automatique",
   "settingLauncherAutoReturnDescription": "Revenir au kiosque une fois que l'autre application est restée inutilisée un moment.",
   "settingLauncherAutoReturnSecondsTitle": "Retour après (secondes)",
-  "settingLauncherAutoReturnSecondsDescription": "Durée sans interaction dans l'autre application avant que le kiosque revienne."
+  "settingLauncherAutoReturnSecondsDescription": "Durée sans interaction dans l'autre application avant que le kiosque revienne.",
+  "settingLauncherAutoReturnHoldTitle": "Attendre pendant la lecture et les appels",
+  "settingLauncherAutoReturnHoldDescription": "Ne pas revenir pendant une vidéo, de la musique ou un appel."
 }

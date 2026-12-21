@@ -1,7 +1,6 @@
 {
   "@@locale": "fr",
   "voiceChimesPage": "Carillons",
-  "voiceChimesHint": "Sons de réveil, de fin, d'erreur, de minuteur et d'annonce",
   "voiceChimesPreview": "Écouter sur le kiosque",
   "voiceChimesPreviewFailed": "Impossible de lire le son.",
   "voiceChimesHelp": "Choisissez les sons de ce kiosque. Envoyez ici vos fichiers personnalisés. Les sons enregistrés dans Home Assistant ne sont pas utilisés pour les carillons locaux.",
@@ -16,5 +15,12 @@
   "voiceChimeAnnounceTitle": "Son d'annonce",
   "voiceChimeAnnounceDescription": "Joué avant une annonce de Voice Satellite, sauf si l'annonce fournit son propre son.",
   "settingVoiceWakeSoundTitle": "Jouer les sons",
-  "settingVoiceWakeSoundDescription": "Les sons de réveil, de fin et d'erreur."
+  "settingVoiceWakeSoundDescription": "Les sons de réveil, de fin et d'erreur.",
+  "voiceChimeWakeVolumeTitle": "Volume du son de réveil",
+  "voiceChimeDoneVolumeTitle": "Volume du son de fin",
+  "voiceChimeErrorVolumeTitle": "Volume du son d'erreur",
+  "voiceChimeTimerVolumeTitle": "Volume du son du minuteur",
+  "voiceChimeAnnounceVolumeTitle": "Volume du son d'annonce",
+  "voiceChimeVolumeDescription": "Une proportion du volume de l'assistant.",
+  "voiceChimesSoundsHint": "Sons de réveil, de fin, d'erreur et d'annonce"
 }

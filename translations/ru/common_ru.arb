@@ -36,6 +36,8 @@
   "commonColorBlue": "Синий",
   "commonColorCyan": "Бирюзовый",
   "commonColorDim": "Тусклый",
+  "commonColorRecent": "Недавние",
+  "commonColorOpacity": "Непрозрачность",
   "commonEdit": "Изменить",
   "commonMoveUp": "Переместить вверх",
   "commonMoveDown": "Переместить вниз",
@@ -44,5 +46,7 @@
   "commonLoading": "Загрузка…",
   "commonChoose": "Выбрать",
   "dlnaPortInvalid": "Введите порт от 1024 до 65535 или оставьте поле пустым",
-  "commonSelectAll": "Выбрать всё"
+  "commonSelectAll": "Выбрать всё",
+  "commonClearAll": "Очистить всё",
+  "commonSkip": "Пропустить"
 }

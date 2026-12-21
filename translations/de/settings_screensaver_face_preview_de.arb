@@ -8,5 +8,6 @@
   "settingFacePreviewScaleDescription": "Passt die Größe der Vorschau an den Bildschirm an.",
   "settingFacePreviewPositionTitle": "Position der Vorschau",
   "settingFacePreviewPositionDescription": "Die Ecke, in der die Vorschau angezeigt wird.",
-  "screensaverDetectionPreviewSection": "Kameravorschau"
+  "screensaverDetectionPreviewSection": "Kameravorschau",
+  "facePreviewRecognized": "Erkannt"
 }

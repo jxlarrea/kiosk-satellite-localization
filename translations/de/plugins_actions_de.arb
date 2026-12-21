@@ -7,5 +7,10 @@
   "pluginAlsoAvailableWhileLockedIfTheKioskDrawerIs": "Auch im Sperrmodus verfügbar, wenn das Kiosk-Menü erlaubt ist.",
   "pluginExposeToHomeAssistant": "In Home Assistant veröffentlichen",
   "pluginAddsAButtonToTheKioskEsphomeDeviceRequires": "Fügt dem ESPHome-Gerät des Kiosks eine Schaltfläche hinzu. Erfordert ESPHome und native Entitäten.",
-  "pluginConfigureName": "{name} konfigurieren"
+  "pluginConfigureName": "{name} konfigurieren",
+  "pluginThePluginDidNotAnswerInTime": "Das Plugin hat nicht rechtzeitig geantwortet.",
+  "pluginNoChoicesYetRefreshToLookForThem": "Noch keine Auswahl vorhanden. Aktualisiere, um danach zu suchen.",
+  "pluginThisChoiceIsNoLongerListed": "Diese Auswahl ist nicht mehr aufgeführt.",
+  "pluginDashboardLink": "Dashboard-Link",
+  "pluginDashboardLinkHint": "Verwende diesen Link als Tippaktion einer Dashboard-Schaltfläche."
 }

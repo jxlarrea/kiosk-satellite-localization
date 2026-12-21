@@ -22,8 +22,19 @@
   "cameraStreamsStreamName": "Streamnaam",
   "cameraStreamsGo2RtcStreamName": "Go2RTC-streamnaam",
   "cameraStreamsFullscreen": "Stream voor volledig scherm (optioneel)",
+  "cameraStreamsSnapshot": "Momentopname tijdens verbinden",
+  "cameraStreamsSnapshotOwn": "Van deze camera",
+  "cameraStreamsSnapshotGo2Rtc": "Van Go2RTC",
+  "cameraStreamsSnapshotHaCamera": "Van een Home Assistant-camera",
+  "cameraStreamsSnapshotUrlSource": "Van een URL",
+  "cameraStreamsSnapshotCamera": "Camera voor momentopname",
+  "cameraStreamsSnapshotUrl": "URL van momentopname",
   "cameraStreamsWhep": "WHEP-URL",
   "cameraStreamsSaveCameraFailed": "Kon de camera niet opslaan",
   "cameraStreamsDeleteCameraHelp": "De camera wordt uit elke weergave verwijderd.",
-  "cameraStreamsLoadFailed": "Kon geen camera's laden."
+  "cameraStreamsLoadFailed": "Kon geen camera's laden.",
+  "cameraStreamsDeleteUnused": "Ongebruikte camera's verwijderen",
+  "cameraStreamsDeleteUnusedConfirm": "Ongebruikte camera's verwijderen?",
+  "cameraStreamsOneUnusedCamera": "{count} camera staat in geen enkele weergave.",
+  "cameraStreamsManyUnusedCameras": "{count} camera's staan in geen enkele weergave."
 }

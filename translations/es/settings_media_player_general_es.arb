@@ -4,12 +4,15 @@
   "settingSendspinPlayerSourceDescription": "Lo que muestran y controlan el reproductor flotante y Reproduciendo Ahora: este dispositivo o un reproductor en otro lugar.",
   "settingSendspinPlayerTitle": "Reproductor",
   "settingSendspinPlayerDescription": "El reproductor de ese origen que se mostrará y controlará.",
+  "settingSendspinShowBluetoothTitle": "Mostrar Bluetooth",
+  "settingSendspinShowBluetoothDescription": "Muestra actividad en el reproductor multimedia cuando la entrada Bluetooth está activa.",
+  "settingSendspinMaGroupVolumeDescription": "Cuando el reproductor controlado reproduce en un grupo, el control de volumen ajusta todo el grupo. Si está desactivado, solo ajusta ese reproductor.",
   "settingSendspinDuckPercentTitle": "Reducir volumen durante interacciones de voz",
   "settingSendspinDuckPercentDescription": "La música baja a este porcentaje de su volumen durante las interacciones de voz y las llamadas del intercomunicador. Después vuelve al volumen anterior.",
   "settingSendspinEsphomeEntitiesTitle": "Exponer entidades ESPHome",
   "settingSendspinEsphomeEntitiesDescription": "Botones de reproducir, pausar, siguiente y anterior para el reproductor controlado en Home Assistant, con su estado, título, artista y origen como sensores.",
   "settingSendspinVolumeKeysTitle": "Controlar el reproductor con los botones de volumen",
-  "settingSendspinVolumeKeysDescription": "Los botones de volumen de este dispositivo cambian el volumen del reproductor controlado. Se aplican solo mientras se muestra Reproduciendo Ahora o siempre que el reproductor esté reproduciendo.",
+  "settingSendspinVolumeKeysGroupDescription": "Los botones de volumen de este dispositivo cambian el volumen del reproductor controlado. Cuando este dispositivo reproduce en un grupo, cambian el volumen del grupo. Se aplican solo mientras se muestra Reproduciendo Ahora o siempre que el reproductor esté reproduciendo.",
   "settingSendspinVolumeKeyStepTitle": "Incremento de los botones de volumen",
   "settingSendspinVolumeKeyStepDescription": "Cuánto cambia el volumen del reproductor con cada pulsación.",
   "mediaIntro": "El reproductor flotante y Reproduciendo Ahora solo aparecen cuando el reproductor elegido tiene una pista en reproducción o una cola cargada. Si no hay nada en reproducción ni en cola, no aparecen.",
@@ -18,5 +21,7 @@
   "mediaKeysNowPlaying": "Mientras se muestra Reproduciendo Ahora",
   "mediaKeysPlaying": "Mientras el reproductor está reproduciendo",
   "mediaAnotherPlayer": "otro reproductor",
-  "mediaLocalOffline": "El reproductor Sendspin de este dispositivo permanece desconectado mientras se controla {player}."
+  "mediaOfflineSendspin": "El reproductor Sendspin permanece desconectado mientras {player} está seleccionado.",
+  "mediaOfflineAirplay": "El receptor AirPlay permanece desactivado mientras {player} está seleccionado.",
+  "mediaOfflineBoth": "El reproductor Sendspin y el receptor AirPlay permanecen desconectados mientras {player} está seleccionado."
 }

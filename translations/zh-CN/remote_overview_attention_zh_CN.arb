@@ -9,6 +9,8 @@
   "overviewThisRelease": "此版本",
   "overviewUpdateAvailable": "有可用更新",
   "overviewInstallHelp": "Kiosk Satellite {version} 已可安装。安装需在平板屏幕上确认。",
+  "overviewInstallSilentHelp": "Kiosk Satellite {version} 已可安装。它会在设备上无需确认直接安装。",
+  "overviewInstallHeadlessHelp": "Kiosk Satellite {version} 已可安装。此设备没有可用于确认的屏幕，请将 Kiosk Satellite 设为设备所有者、使用 Shizuku，或通过 adb 安装。",
   "overviewHaSetup": "尚未设置 Home Assistant",
   "overviewHaSetupHelp": "将 Kiosk 设备连接到 Home Assistant 以加载仪表盘。",
   "overviewSetUp": "设置",
@@ -19,5 +21,9 @@
   "overviewWakeReleased": "检测引擎已释放。",
   "overviewOpenVoice": "打开 Voice Satellite",
   "overviewOpenService": "打开服务",
-  "overviewPermissionMissing": "缺少权限：{permission}"
+  "overviewPermissionMissing": "缺少权限：{permission}",
+  "overviewSystemUpdate": "有可用的系统更新",
+  "overviewSystemImageUpdateHelp": "系统镜像 {version} 版已可安装。安装时设备会重启两次。",
+  "overviewPluginUpdate": "{name} 有可用更新",
+  "overviewPluginUpdateHelp": "{version} 版已可查看并安装。"
 }

@@ -1,7 +1,7 @@
 {
   "@@locale": "zh_CN",
-  "settingSendspinFullscreenTitle": "用“正在播放”替代屏保",
-  "settingSendspinFullscreenDescription": "播放音乐时，显示带专辑封面的全屏“正在播放”页面，替代普通屏保。没有音乐播放时，仍显示普通屏保。",
+  "settingSendspinFullscreenTitle": "在屏保上显示“正在播放”",
+  "settingSendspinFullscreenDescription": "播放媒体时在屏保上显示“正在播放”。默认全屏显示，开启“与屏保并排显示”时则并排显示。",
   "settingSendspinFullscreenSplitTitle": "与屏保并排显示",
   "settingSendspinFullscreenSplitDescription": "同时显示屏保和“正在播放”。横屏时左右排列，竖屏时屏保在播放器上方；小屏幕仍使用全屏播放器。",
   "settingSendspinFullscreenPhotoFillTitle": "填满屏幕",
@@ -12,5 +12,9 @@
   "mediaDefaultFill": "默认",
   "mediaFillOff": "关闭",
   "mediaFillSmart": "智能",
-  "mediaFillAlways": "始终"
+  "mediaFillAlways": "始终",
+  "settingSendspinFullscreenSplitHideArtTitle": "隐藏专辑封面",
+  "settingSendspinFullscreenSplitHideArtDescription": "与屏保并排显示“正在播放”时，仅显示曲目信息和控制按钮。",
+  "settingSendspinFullscreenSplitHideLyricsTitle": "隐藏歌词",
+  "settingSendspinFullscreenSplitHideLyricsDescription": "与屏保并排显示“正在播放”时，移除歌词按钮和歌词。"
 }

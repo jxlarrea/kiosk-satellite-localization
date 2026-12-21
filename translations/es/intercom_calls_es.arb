@@ -16,6 +16,7 @@
   "intercomPeerKey": "Clave de intercomunicador diferente",
   "intercomNoAnswer": "Sin respuesta",
   "intercomDidNotAnswer": "No respondió",
+  "intercomConnectionLost": "Se perdió la conexión",
   "intercomVoiceFailed": "Falló la conexión de voz",
   "intercomCancelled": "Cancelada",
   "intercomPageMic": "La página tomó el micrófono",
@@ -57,5 +58,16 @@
   "intercomNameAnnouncing": "{name} está anunciando",
   "intercomHaMessage": "Home Assistant: {message}",
   "intercomEndCall": "Finalizar llamada",
-  "intercomMaxDurationReached": "Se alcanzó la duración máxima de la llamada"
+  "intercomMaxDurationReached": "Se alcanzó la duración máxima de la llamada",
+  "intercomVoiceCall": "Llamada de voz",
+  "intercomVideoCall": "Videollamada",
+  "intercomVoiceOnly": "Solo voz",
+  "intercomVideoAnswer": "Video",
+  "intercomCameraButton": "Cámara",
+  "intercomCameraOff": "Cámara apagada",
+  "intercomYourCameraOff": "Tu cámara está apagada",
+  "intercomVideoReconnecting": "Reconectando el video…",
+  "intercomCameraOffNotice": "La cámara está apagada. Este kiosko puede mostrar video, pero no enviarlo.",
+  "intercomAnswersWithCameraIn": "Cámara encendida en {seconds} s",
+  "intercomSwitchCamera": "Cambiar cámara"
 }

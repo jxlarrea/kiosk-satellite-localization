@@ -10,7 +10,7 @@
   "voiceThisKiosk": "Цей кіоск",
   "voiceSelectFailed": "Не вдалося змінити це в Home Assistant.",
   "settingVoiceSeamlessWakeTitle": "Говорити одразу після слова активації",
-  "settingVoiceSeamlessWakeDescription": "Пропускає звук активації та зберігає те, що ви кажете одразу після слова активації.",
+  "settingVoiceSeamlessWakeAssistDescription": "Пропускає звук активації та зберігає те, що ви кажете одразу після слова активації. Лише для конвеєрів Assist, не для розмов у реальному часі.",
   "settingVoiceFollowupDelayTitle": "Затримка перед уточненням",
   "settingVoiceFollowupDelayDescription": "Пауза перед тим, як слухати відповідь на запитання.",
   "settingVoiceFollowupChimeTitle": "Звук перед уточненням",
@@ -19,6 +19,8 @@
   "settingVoiceTtsOutputDescription": "Звуки, відповіді, оголошення та сповіщення таймерів відтворюються на цьому динаміку.",
   "settingVoiceTtsOutputModeTitle": "Відтворювати як",
   "settingVoiceTtsOutputModeDescription": "Оголошення дає динаміку змогу призупинити музику й відновити її. Звичайне відтворення потім запускає музику знову, для динаміків, які ігнорують оголошення.",
+  "settingVoiceTtsOutputVolumeTitle": "Гучність оголошень",
+  "settingVoiceTtsOutputVolumeDescription": "Динаміки Sonos і Music Assistant відтворюють звуки з цією гучністю, а потім повертаються до своєї. Установіть 0, щоб залишити гучність динаміка.",
   "voiceOptionAnnouncement": "Оголошення",
   "voiceOptionNormalPlayback": "Звичайне відтворення"
 }

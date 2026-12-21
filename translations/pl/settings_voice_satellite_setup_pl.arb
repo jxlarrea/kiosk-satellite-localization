@@ -1,0 +1,5 @@
+{
+  "@@locale": "pl",
+  "voiceDisconnected": "Brak połączenia z Home Assistant",
+  "voiceValidate": "Najpierw sprawdź połączenie w sekcji „Konfiguracja Home Assistant”."
+}

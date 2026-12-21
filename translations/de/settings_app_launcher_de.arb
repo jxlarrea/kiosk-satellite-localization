@@ -3,8 +3,16 @@
   "settingLauncherEnabledTitle": "App-Launcher aktivieren",
   "settingLauncherEnabledDescription": "Ermöglicht das Öffnen ausgewählter installierter Apps aus dem Kiosk heraus.",
   "settingLauncherAppsDescription": "Die Apps, die im Launcher angeboten werden.",
+  "settingLauncherDisplayTitle": "Apps auf diesem Display öffnen",
+  "settingLauncherDisplayDescription": "Das Display, auf dem Apps geöffnet werden.",
+  "launcherDisplayMissing": "Dieses Display ist nicht verbunden. Apps werden auf dem Display des Kiosks geöffnet.",
+  "launcherDisplayPerApp": "Display pro App",
+  "launcherDisplayPerAppHint": "Standard folgt dem oben gewählten Display.",
+  "launcherDisplayDefault": "Standard",
   "settingLauncherAutoReturnTitle": "Automatisch zurückkehren",
   "settingLauncherAutoReturnDescription": "Kehrt zum Kiosk zurück, wenn die andere App für eine gewisse Zeit nicht berührt wurde.",
   "settingLauncherAutoReturnSecondsTitle": "Zurückkehren nach (Sekunden)",
-  "settingLauncherAutoReturnSecondsDescription": "Zeit ohne Interaktion mit der anderen App, bevor zum Kiosk zurückgekehrt wird."
+  "settingLauncherAutoReturnSecondsDescription": "Zeit ohne Interaktion mit der anderen App, bevor zum Kiosk zurückgekehrt wird.",
+  "settingLauncherAutoReturnHoldTitle": "Bei Medien und Anrufen warten",
+  "settingLauncherAutoReturnHoldDescription": "Nicht zurückkehren, solange Video, Musik oder ein Anruf läuft."
 }

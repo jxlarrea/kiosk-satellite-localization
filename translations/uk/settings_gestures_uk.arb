@@ -1,9 +1,10 @@
 {
   "@@locale": "uk",
   "settingClapStrictnessTitle": "Розпізнавання оплесків",
-  "settingClapStrictnessDescription": "Суворий режим вимагає гучніших і рівномірніших оплесків; спробуйте його, якщо побутовий шум викликає хибні спрацьовування.",
+  "settingClapDetectionDescription": "Суворий режим вимагає гучніших і рівномірніших оплесків. «Велике приміщення» дає оплескам час затихнути в приміщенні з луною.",
   "gestureStrictnessStandard": "Стандартне",
   "gestureStrictnessStrict": "Суворе",
+  "gestureStrictnessLargeRoom": "Велике приміщення",
   "gestureOff": "Жести вимкнено",
   "gestureOffHelp": "Параметр «Вимкнути жести» увімкнено в налаштуваннях режиму кіоска.",
   "gestureEmpty": "Жодних жестів не налаштовано",
@@ -20,5 +21,12 @@
   "settingHandGestureHoldSecondsTitle": "Тривалість утримання",
   "settingHandGestureHoldSecondsDescription": "Утримуйте той самий жест пальцями протягом цього часу перед виконанням дії. Збільште для зменшення випадкових спрацьовувань.",
   "gestureHoldInstant": "Миттєво",
-  "gestureHoldSeconds": "{seconds} с"
+  "gestureHoldSeconds": "{seconds} с",
+  "gestureGroundControlVisionMatch": "Ground Control Vision Match",
+  "settingGesturesFaceWhoTitle": "Жести пальцями для",
+  "settingGesturesFaceWhoDescription": "Якщо вибрано «Вибрані люди», жести «Показати пальці» спрацьовують лише тоді, коли в кіоску впізнано одну з людей, вибраних нижче.",
+  "gesturesFaceWhoOptionAnyone": "Будь-хто",
+  "gesturesFaceWhoOptionPeople": "Вибрані люди",
+  "settingGesturesFacePeopleTitle": "Люди",
+  "settingGesturesFacePeopleDescription": "Виберіть, хто може використовувати жести пальцями. Якщо нікого не вибрано, це може будь-хто впізнаний."
 }

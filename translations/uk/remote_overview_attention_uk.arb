@@ -9,6 +9,8 @@
   "overviewThisRelease": "цей випуск",
   "overviewUpdateAvailable": "Доступне оновлення",
   "overviewInstallHelp": "Kiosk Satellite {version} готовий до встановлення. Встановлення підтверджується на екрані планшета.",
+  "overviewInstallSilentHelp": "Kiosk Satellite {version} готовий до встановлення. Він встановлюється без підтвердження на пристрої.",
+  "overviewInstallHeadlessHelp": "Kiosk Satellite {version} готовий до встановлення. Цей пристрій не має екрана для підтвердження, тож зробіть Kiosk Satellite власником пристрою, скористайтеся Shizuku або встановіть через adb.",
   "overviewHaSetup": "Home Assistant не налаштовано",
   "overviewHaSetupHelp": "Підключіть кіоск до Home Assistant, щоб завантажити панель керування.",
   "overviewSetUp": "Налаштувати",
@@ -19,5 +21,9 @@
   "overviewWakeReleased": "Рушій розпізнавання вивільнено.",
   "overviewOpenVoice": "Відкрити Voice Satellite",
   "overviewOpenService": "Відкрити службу",
-  "overviewPermissionMissing": "Відсутній дозвіл: {permission}"
+  "overviewPermissionMissing": "Відсутній дозвіл: {permission}",
+  "overviewSystemUpdate": "Доступне оновлення системи",
+  "overviewSystemImageUpdateHelp": "Версія {version} образу системи готова до встановлення. Для цього пристрій двічі перезапуститься.",
+  "overviewPluginUpdate": "Доступне оновлення {name}",
+  "overviewPluginUpdateHelp": "Версія {version} готова до перегляду та встановлення."
 }

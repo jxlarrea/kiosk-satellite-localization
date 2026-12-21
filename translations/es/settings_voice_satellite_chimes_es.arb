@@ -1,7 +1,6 @@
 {
   "@@locale": "es",
   "voiceChimesPage": "Sonidos",
-  "voiceChimesHint": "Sonidos de activación, finalización, error, temporizadores y anuncios",
   "voiceChimesPreview": "Reproducir en el kiosco",
   "voiceChimesPreviewFailed": "No se pudo reproducir el sonido.",
   "voiceChimesHelp": "Elige los sonidos de este kiosco. Sube aquí tus archivos personalizados. Los sonidos guardados en Home Assistant no se usan para los avisos locales.",
@@ -16,5 +15,12 @@
   "voiceChimeAnnounceTitle": "Sonido de anuncio",
   "voiceChimeAnnounceDescription": "Se reproduce antes de un anuncio de Voice Satellite, salvo que el anuncio incluya su propio sonido.",
   "settingVoiceWakeSoundTitle": "Reproducir sonidos",
-  "settingVoiceWakeSoundDescription": "Los sonidos de activación, fin y error."
+  "settingVoiceWakeSoundDescription": "Los sonidos de activación, fin y error.",
+  "voiceChimeWakeVolumeTitle": "Volumen del sonido de activación",
+  "voiceChimeDoneVolumeTitle": "Volumen del sonido de finalización",
+  "voiceChimeErrorVolumeTitle": "Volumen del sonido de error",
+  "voiceChimeTimerVolumeTitle": "Volumen del sonido del temporizador",
+  "voiceChimeAnnounceVolumeTitle": "Volumen del sonido de anuncio",
+  "voiceChimeVolumeDescription": "Una proporción del volumen del asistente.",
+  "voiceChimesSoundsHint": "Sonidos de activación, finalización, error y anuncios"
 }

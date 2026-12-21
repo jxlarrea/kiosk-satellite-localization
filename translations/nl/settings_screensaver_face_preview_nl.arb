@@ -8,5 +8,6 @@
   "settingFacePreviewScaleDescription": "Pas de grootte van de voorbeeldweergave aan zodat deze beter op het scherm past.",
   "settingFacePreviewPositionTitle": "Positie van voorbeeldweergave",
   "settingFacePreviewPositionDescription": "In welke hoek de voorbeeldweergave verschijnt.",
-  "screensaverDetectionPreviewSection": "Cameravoorbeeld"
+  "screensaverDetectionPreviewSection": "Cameravoorbeeld",
+  "facePreviewRecognized": "Herkend"
 }

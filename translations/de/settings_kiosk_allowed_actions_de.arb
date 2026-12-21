@@ -1,7 +1,7 @@
 {
   "@@locale": "de",
   "settingKioskAllowDrawerTitle": "Menü mit Schnellaktionen erlauben",
-  "settingKioskAllowDrawerDescription": "Ein Wischen vom Bildschirmrand öffnet das Menü ohne Exit-Geste oder PIN, beschränkt auf die unten ausgewählten Aktionen.",
+  "settingKioskAllowQuickControlsDescription": "Zeigt das Menü ohne Exit-Geste oder PIN, beschränkt auf die unten ausgewählten Aktionen. In der klassischen Navigation öffnet es ein Wischen vom Bildschirmrand. In Compass ist es die Ansicht Schnellsteuerung.",
   "settingKioskAllowDashboardTitle": "Dashboard",
   "settingKioskAllowDashboardDescription": "Lädt die Startseite neu.",
   "settingKioskAllowHaKioskTitle": "HA-Kioskmodus",
@@ -20,10 +20,15 @@
   "settingKioskAllowHoldDescription": "Aktiviert oder deaktiviert den Pausenmodus.",
   "settingKioskAllowLockdownTitle": "Sperrmodus",
   "settingKioskAllowLockdownDescription": "Sperrt den Bildschirm, bis die Exit-Geste verwendet oder er remote entsperrt wird.",
+  "settingKioskAllowBatterySaverTitle": "Energiesparmodus",
+  "settingKioskAllowBatterySaverDescription": "Aktiviert oder deaktiviert den Energiesparmodus.",
   "settingKioskAllowThemeTitle": "Designauswahl",
   "settingKioskAllowThemeDescription": "Wechselt zwischen hellem und dunklem Design.",
   "settingKioskAllowAppsTitle": "Apps",
   "settingKioskAllowAppsDescription": "Öffnet den App-Launcher. Wenn „Home-Taste deaktivieren“ aktiviert ist, wird beim Öffnen einer App die Kiosk-Fixierung aufgehoben, bis du zum Kiosk zurückkehrst.",
   "kioskAllowedActions": "Erlaubte Aktionen",
-  "kioskAllowedHelp": "Welche Schnellaktionen das Kiosk-Menü anbietet"
+  "kioskAllowedHelp": "Welche Schnellaktionen das Kiosk-Menü anbietet",
+  "settingKioskAllowedAppsTitle": "Erlaubte Apps",
+  "settingKioskAllowedAppsDescription": "Die Launcher-Apps, die bei aktiviertem Kioskmodus angeboten werden.",
+  "kioskAllowedAppsEmpty": "Füge zuerst unter Einstellungen > App-Launcher Apps hinzu."
 }

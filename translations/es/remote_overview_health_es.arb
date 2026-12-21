@@ -45,5 +45,7 @@
   "overviewMemoryFree": "{amount} GB libres",
   "overviewMetricPercent": "{value}%",
   "overviewMetricDegrees": "{value}°C",
-  "overviewShowingCustomPages": "Mostrando páginas personalizadas"
+  "overviewShowingCustomPages": "Mostrando páginas personalizadas",
+  "overviewHeadlessMode": "Modo sin pantalla",
+  "overviewConnecting": "Conectando"
 }

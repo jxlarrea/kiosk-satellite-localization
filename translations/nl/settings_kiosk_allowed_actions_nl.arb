@@ -1,7 +1,7 @@
 {
   "@@locale": "nl",
   "settingKioskAllowDrawerTitle": "Menu toestaan met snelle acties",
-  "settingKioskAllowDrawerDescription": "Een veegbeweging vanaf de rand opent het menu zonder afsluitgebaar of pincode. Alleen de hieronder geselecteerde acties zijn beschikbaar.",
+  "settingKioskAllowQuickControlsDescription": "Toont het menu zonder afsluitgebaar of pincode. Alleen de hieronder geselecteerde acties zijn beschikbaar. In klassieke navigatie opent een veegbeweging vanaf de rand het menu. In Compass is het de weergave Snelle bediening.",
   "settingKioskAllowDashboardTitle": "Dashboard",
   "settingKioskAllowDashboardDescription": "Herlaad de startpagina.",
   "settingKioskAllowHaKioskTitle": "HA Kioskmodus",
@@ -20,10 +20,15 @@
   "settingKioskAllowHoldDescription": "Zet de wachtstand aan of uit.",
   "settingKioskAllowLockdownTitle": "Vergrendelingsmodus",
   "settingKioskAllowLockdownDescription": "Vergrendel het scherm totdat het afsluitgebaar wordt gebruikt of het scherm op afstand wordt ontgrendeld.",
+  "settingKioskAllowBatterySaverTitle": "Batterijbesparing",
+  "settingKioskAllowBatterySaverDescription": "Zet batterijbesparing aan of uit.",
   "settingKioskAllowThemeTitle": "Themakiezer",
   "settingKioskAllowThemeDescription": "Schakelen tussen de lichte en donkere thema's.",
   "settingKioskAllowAppsTitle": "Apps",
   "settingKioskAllowAppsDescription": "Open de appstarter. Als Thuisknop uitschakelen actief is, wordt de kiosk bij het openen van een app losgemaakt totdat de app terugkeert.",
   "kioskAllowedActions": "Toegestane acties",
-  "kioskAllowedHelp": "De snelle acties die in het kioskmenu beschikbaar zijn"
+  "kioskAllowedHelp": "De snelle acties die in het kioskmenu beschikbaar zijn",
+  "settingKioskAllowedAppsTitle": "Toegestane apps",
+  "settingKioskAllowedAppsDescription": "De apps van de appstarter die beschikbaar zijn terwijl de kioskmodus aan staat.",
+  "kioskAllowedAppsEmpty": "Voeg eerst apps toe in Instellingen > Appstarter."
 }

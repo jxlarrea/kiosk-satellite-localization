@@ -1,9 +1,10 @@
 {
   "@@locale": "ru",
   "settingClapStrictnessTitle": "Определение хлопков",
-  "settingClapStrictnessDescription": "«Строго» требует более громких и равномерно распределённых хлопков; попробуйте, если бытовой шум вызывает ложные срабатывания.",
+  "settingClapDetectionDescription": "«Строго» требует более громких и равномерно распределённых хлопков. «Большая комната» даёт хлопкам время затихнуть в помещении с эхом.",
   "gestureStrictnessStandard": "Стандартно",
   "gestureStrictnessStrict": "Строго",
+  "gestureStrictnessLargeRoom": "Большая комната",
   "gestureOff": "Жесты выключены",
   "gestureOffHelp": "В настройках режима киоска включено «Отключить жесты».",
   "gestureEmpty": "Жесты не настроены",
@@ -20,5 +21,12 @@
   "settingHandGestureHoldSecondsTitle": "Длительность удержания",
   "settingHandGestureHoldSecondsDescription": "Удерживайте один и тот же жест пальцами столько времени до запуска действия. Увеличьте, чтобы сократить случайные срабатывания.",
   "gestureHoldInstant": "Мгновенно",
-  "gestureHoldSeconds": "{seconds} с"
+  "gestureHoldSeconds": "{seconds} с",
+  "gestureGroundControlVisionMatch": "Ground Control Vision Match",
+  "settingGesturesFaceWhoTitle": "Жесты пальцами для",
+  "settingGesturesFaceWhoDescription": "При варианте «Выбранные люди» жесты «Показ пальцев» срабатывают, только пока у киоска распознан один из людей, выбранных ниже.",
+  "gesturesFaceWhoOptionAnyone": "Все",
+  "gesturesFaceWhoOptionPeople": "Выбранные люди",
+  "settingGesturesFacePeopleTitle": "Люди",
+  "settingGesturesFacePeopleDescription": "Выберите, кто может использовать жесты пальцами. Если никто не выбран, это может любой распознанный человек."
 }

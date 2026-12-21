@@ -1,7 +1,7 @@
 {
   "@@locale": "ru",
   "settingKioskAllowDrawerTitle": "Разрешить меню быстрых действий",
-  "settingKioskAllowDrawerDescription": "Свайп от края открывает меню без жеста выхода или PIN, ограниченное действиями, выбранными ниже.",
+  "settingKioskAllowQuickControlsDescription": "Показывает меню без жеста выхода или PIN, ограниченное действиями, выбранными ниже. В классической навигации его открывает свайп от края. В Compass это вид «Быстрые действия».",
   "settingKioskAllowDashboardTitle": "Панель",
   "settingKioskAllowDashboardDescription": "Перезагрузить стартовую страницу.",
   "settingKioskAllowHaKioskTitle": "Режим киоска HA",
@@ -20,10 +20,15 @@
   "settingKioskAllowHoldDescription": "Включить или выключить режим удержания.",
   "settingKioskAllowLockdownTitle": "Режим блокировки",
   "settingKioskAllowLockdownDescription": "Заблокировать экран до жеста выхода или удалённой разблокировки.",
+  "settingKioskAllowBatterySaverTitle": "Режим энергосбережения",
+  "settingKioskAllowBatterySaverDescription": "Включить или выключить режим энергосбережения.",
   "settingKioskAllowThemeTitle": "Выбор темы",
   "settingKioskAllowThemeDescription": "Переключать светлую и тёмную темы.",
   "settingKioskAllowAppsTitle": "Приложения",
   "settingKioskAllowAppsDescription": "Открыть лаунчер приложений. При включённом «Отключить кнопку Домой» запуск приложения снимает закрепление киоска до его возврата.",
   "kioskAllowedActions": "Разрешённые действия",
-  "kioskAllowedHelp": "Какие быстрые действия предлагает меню киоска"
+  "kioskAllowedHelp": "Какие быстрые действия предлагает меню киоска",
+  "settingKioskAllowedAppsTitle": "Разрешённые приложения",
+  "settingKioskAllowedAppsDescription": "Приложения лаунчера, доступные при включённом режиме киоска.",
+  "kioskAllowedAppsEmpty": "Сначала добавьте приложения в «Настройки > Лаунчер приложений»."
 }

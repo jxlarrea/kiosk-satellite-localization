@@ -1,7 +1,6 @@
 {
   "@@locale": "ru",
   "voiceChimesPage": "Сигналы",
-  "voiceChimesHint": "Звуки пробуждения, готовности, ошибки, таймера и объявлений",
   "voiceChimesPreview": "Предпросмотр на киоске",
   "voiceChimesPreviewFailed": "Не удалось проиграть звук.",
   "voiceChimesHelp": "Выберите звуки для этого киоска. Загрузите свои файлы здесь. Звуки из Home Assistant не используются для локальных сигналов.",
@@ -16,5 +15,12 @@
   "voiceChimeAnnounceTitle": "Звук объявления",
   "voiceChimeAnnounceDescription": "Играет перед объявлением Voice Satellite, если у него нет своего звука.",
   "settingVoiceWakeSoundTitle": "Проигрывать сигналы",
-  "settingVoiceWakeSoundDescription": "Звуки пробуждения, готовности и ошибки."
+  "settingVoiceWakeSoundDescription": "Звуки пробуждения, готовности и ошибки.",
+  "voiceChimeWakeVolumeTitle": "Громкость звука пробуждения",
+  "voiceChimeDoneVolumeTitle": "Громкость звука готовности",
+  "voiceChimeErrorVolumeTitle": "Громкость звука ошибки",
+  "voiceChimeTimerVolumeTitle": "Громкость звука таймера",
+  "voiceChimeAnnounceVolumeTitle": "Громкость звука объявления",
+  "voiceChimeVolumeDescription": "Доля громкости ассистента.",
+  "voiceChimesSoundsHint": "Звуки пробуждения, готовности, ошибки и объявлений"
 }

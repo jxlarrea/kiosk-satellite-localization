@@ -8,5 +8,12 @@
   "aboutDownloadProgress": "Downloaden… {percent}%",
   "aboutDownloadFailed": "Update mislukt: {error}",
   "aboutAlreadyCurrent": "De app is al bijgewerkt",
-  "aboutInstallHelp": "De download draait op de tablet; de installatie moet op het tabletscherm worden bevestigd."
+  "aboutInstallHelp": "De download draait op de tablet; de installatie moet op het tabletscherm worden bevestigd.",
+  "aboutSystem": "Systeem",
+  "aboutSystemVersion": "ROM-versie",
+  "aboutSystemVerifying": "Verifiëren…",
+  "aboutSystemInstalling": "Installeren…",
+  "aboutSystemRestartHelp": "Het apparaat start twee keer opnieuw op om de update te installeren en is een paar minuten offline.",
+  "aboutSystemManual": "Nieuwe image beschikbaar",
+  "aboutSystemManualHelp": "Versie {version} van de nieuwe Echo Dot-image installeer je met de hand, niet als update."
 }

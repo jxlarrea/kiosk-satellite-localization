@@ -1,9 +1,10 @@
 {
   "@@locale": "fr",
   "settingClapStrictnessTitle": "Détection des claquements",
-  "settingClapStrictnessDescription": "Le mode Strict exige des claquements plus forts et régulièrement espacés ; essayez-le si le bruit ambiant provoque de faux déclenchements.",
+  "settingClapDetectionDescription": "Le mode Strict exige des claquements plus forts et régulièrement espacés. Grande pièce laisse aux claquements le temps de s'estomper dans une pièce qui résonne.",
   "gestureStrictnessStandard": "Standard",
   "gestureStrictnessStrict": "Strict",
+  "gestureStrictnessLargeRoom": "Grande pièce",
   "gestureOff": "Les gestes sont désactivés",
   "gestureOffHelp": "L'option « Désactiver les gestes » est activée dans les paramètres du Mode kiosque.",
   "gestureEmpty": "Aucun geste configuré",
@@ -20,5 +21,12 @@
   "settingHandGestureHoldSecondsTitle": "Durée de maintien",
   "settingHandGestureHoldSecondsDescription": "Maintenez le même geste des doigts pendant cette durée avant de lancer son action. Augmentez-la pour réduire les déclenchements accidentels.",
   "gestureHoldInstant": "Immédiat",
-  "gestureHoldSeconds": "{seconds} s"
+  "gestureHoldSeconds": "{seconds} s",
+  "gestureGroundControlVisionMatch": "Ground Control Vision Match",
+  "settingGesturesFaceWhoTitle": "Gestes des doigts pour",
+  "settingGesturesFaceWhoDescription": "Avec Personnes choisies, les gestes Montrer des doigts ne s'exécutent que lorsqu'une des personnes choisies ci-dessous est reconnue au kiosque.",
+  "gesturesFaceWhoOptionAnyone": "Tout le monde",
+  "gesturesFaceWhoOptionPeople": "Personnes choisies",
+  "settingGesturesFacePeopleTitle": "Personnes",
+  "settingGesturesFacePeopleDescription": "Choisissez qui peut utiliser les gestes des doigts. Si personne n'est choisi, toute personne reconnue le peut."
 }

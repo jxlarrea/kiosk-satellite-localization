@@ -1,0 +1,15 @@
+{
+  "@@locale": "it",
+  "setupWelcome": "Benvenuto",
+  "setupConnect": "Connessione",
+  "setupConnectSummary": "URL e token di Home Assistant",
+  "setupDashboard": "Plancia",
+  "setupDashboardSummary": "Vista centrale predefinita",
+  "setupRecommendedSummary": "Parola di attivazione e impostazioni chiosco",
+  "setupPermissions": "Autorizzazioni",
+  "setupPermissionsSummary": "Cosa serve alla configurazione",
+  "setupUsers": "Utenti",
+  "setupUsersSummary": "Profili della famiglia",
+  "setupVoiceHeadlessSummary": "Assistente e parola di attivazione",
+  "setupStepProgress": "Passaggio {current} di {total}"
+}

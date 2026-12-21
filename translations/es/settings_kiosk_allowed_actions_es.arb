@@ -1,7 +1,7 @@
 {
   "@@locale": "es",
   "settingKioskAllowDrawerTitle": "Permitir menú con acciones rápidas",
-  "settingKioskAllowDrawerDescription": "Un deslizamiento desde el borde abre el menú sin gesto de salida ni PIN, limitado a las acciones seleccionadas abajo.",
+  "settingKioskAllowQuickControlsDescription": "Muestra el menú sin el gesto de salida ni PIN, limitado a las acciones seleccionadas abajo. En la navegación Clásica, un deslizamiento desde el borde lo abre. En Compass es la vista Controles rápidos.",
   "settingKioskAllowDashboardTitle": "Panel de control",
   "settingKioskAllowDashboardDescription": "Vuelve a cargar la página de inicio.",
   "settingKioskAllowHaKioskTitle": "Modo kiosko de HA",
@@ -20,10 +20,15 @@
   "settingKioskAllowHoldDescription": "Activa o desactiva el modo de pausa.",
   "settingKioskAllowLockdownTitle": "Modo de bloqueo",
   "settingKioskAllowLockdownDescription": "Bloquea la pantalla hasta usar el gesto de salida o desbloquearla de forma remota.",
+  "settingKioskAllowBatterySaverTitle": "Modo de ahorro de batería",
+  "settingKioskAllowBatterySaverDescription": "Activa o desactiva el modo de ahorro de batería.",
   "settingKioskAllowThemeTitle": "Selector de tema",
   "settingKioskAllowThemeDescription": "Cambia entre los temas claro y oscuro.",
   "settingKioskAllowAppsTitle": "Aplicaciones",
   "settingKioskAllowAppsDescription": "Abre el lanzador de aplicaciones. Si Desactivar botón Inicio está activado, abrir una aplicación libera la fijación del kiosko hasta que vuelvas a él.",
   "kioskAllowedActions": "Acciones permitidas",
-  "kioskAllowedHelp": "Qué acciones rápidas ofrece el menú del kiosko"
+  "kioskAllowedHelp": "Qué acciones rápidas ofrece el menú del kiosko",
+  "settingKioskAllowedAppsTitle": "Aplicaciones permitidas",
+  "settingKioskAllowedAppsDescription": "Las aplicaciones del lanzador que se ofrecen mientras el modo kiosko está activado.",
+  "kioskAllowedAppsEmpty": "Primero añade aplicaciones en Ajustes > Lanzador de aplicaciones."
 }

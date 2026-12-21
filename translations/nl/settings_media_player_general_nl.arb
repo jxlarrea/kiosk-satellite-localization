@@ -4,12 +4,15 @@
   "settingSendspinPlayerSourceDescription": "De bron die de zwevende speler en Speelt nu tonen en bedienen: dit apparaat of een andere speler.",
   "settingSendspinPlayerTitle": "Speler",
   "settingSendspinPlayerDescription": "De speler van die bron die moet worden getoond en bediend.",
+  "settingSendspinShowBluetoothTitle": "Bluetooth tonen",
+  "settingSendspinShowBluetoothDescription": "Toon activiteit in de mediaspeler wanneer de Bluetooth-ingang actief is.",
+  "settingSendspinMaGroupVolumeDescription": "Wanneer de gevolgde speler in een groep afspeelt, regelt de volumeschuif het volume van de hele groep. Als dit uitstaat, wordt alleen het volume van die speler aangepast.",
   "settingSendspinDuckPercentTitle": "Volume verlagen tijdens spraakinteracties",
   "settingSendspinDuckPercentDescription": "Verlaagt muziek tijdens spraakinteracties en intercomgesprekken tot dit percentage en herstelt het volume daarna.",
   "settingSendspinEsphomeEntitiesTitle": "ESPHome-entiteiten beschikbaar maken",
   "settingSendspinEsphomeEntitiesDescription": "Knoppen voor afspelen, pauzeren, volgende en vorige voor de gevolgde speler in Home Assistant, met de status, titel, artiest en bron als sensoren.",
   "settingSendspinVolumeKeysTitle": "Volumeknoppen bedienen de speler",
-  "settingSendspinVolumeKeysDescription": "De volumeknoppen van dit apparaat wijzigen het volume van de gevolgde speler in plaats van het eigen apparaatvolume. Dit gebeurt alleen wanneer Speelt nu zichtbaar is of wanneer de speler muziek afspeelt.",
+  "settingSendspinVolumeKeysGroupDescription": "De volumeknoppen van dit apparaat wijzigen het volume van de gevolgde speler in plaats van het eigen apparaatvolume. Wanneer dit apparaat in een groep afspeelt, wijzigen ze het volume van de groep. Dit gebeurt alleen wanneer Speelt nu zichtbaar is of wanneer de speler muziek afspeelt.",
   "settingSendspinVolumeKeyStepTitle": "Stapgrootte van volumeknop",
   "settingSendspinVolumeKeyStepDescription": "De volumewijziging bij één druk op een volumeknop.",
   "mediaIntro": "De zwevende speler en Speelt nu verschijnen alleen wanneer de geselecteerde speler een nummer afspeelt of een gevulde wachtrij heeft. Als er niets wordt afgespeeld en de wachtrij leeg is, worden beide verborgen.",
@@ -18,5 +21,7 @@
   "mediaKeysNowPlaying": "Terwijl Speelt nu wordt getoond",
   "mediaKeysPlaying": "Terwijl de speler speelt",
   "mediaAnotherPlayer": "een andere speler",
-  "mediaLocalOffline": "De eigen Sendspin-speler van dit apparaat blijft offline terwijl {player} wordt bediend."
+  "mediaOfflineSendspin": "De Sendspin-speler blijft offline zolang {player} is gekozen.",
+  "mediaOfflineAirplay": "De AirPlay-ontvanger blijft uit zolang {player} is gekozen.",
+  "mediaOfflineBoth": "De Sendspin-speler en de AirPlay-ontvanger blijven offline zolang {player} is gekozen."
 }
