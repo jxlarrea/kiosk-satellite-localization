@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the settings of a native dashboard popup's size, margins, look and header in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: Open where tapped, Show header, Maximum height, Corner radius, Backdrop dim, Backdrop blur and Close on tap outside, with the notes on sizes and on blur (kiosk-satellite issue #2056).
+
 - Add Read only, a switch in the settings of a calendar under Settings > Calendar that keeps the kiosk from adding, changing or deleting its events, with its description, in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite issue #2065).
 
 - Add Plugin views in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: the Plugin view choice and hint in Compass layout settings, the Plugin views role permission and per-view allowlist controls under Users & Roles and the Open, Close and Toggle plugin view gesture actions.
