@@ -31,6 +31,14 @@
   "pluginChooseCameraView": "Izberite pogled kamer",
   "pluginCameraViewGone": "Tega pogleda kamer ni več. Izberite drugega.",
   "pluginDragToReorder": "Povlecite za spremembo vrstnega reda",
+  "pluginDuplicate": "Podvoji",
   "pluginDone": "Končano",
-  "pluginRequired": "Obvezno"
+  "pluginRequired": "Obvezno",
+  "pluginStorage": "Shramba",
+  "pluginStorageFiles": "Datoteke vtičnika",
+  "pluginStorageClearTitle": "Ali želite počistiti datoteke vtičnika?",
+  "pluginStorageClearMessage": "S tem izbrišete datoteke vtičnika. Vtičnik, ki deluje, se znova zažene brez njih.",
+  "pluginStorageReadError": "Shrambe ni bilo mogoče prebrati.",
+  "pluginStorageClearError": "Datotek ni bilo mogoče počistiti.",
+  "pluginStorageNote": "Datoteke, ki jih je vtičnik prenesel ali shranil na ta kiosk. Ob odmestitvi vtičnika se izbrišejo."
 }

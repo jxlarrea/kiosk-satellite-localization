@@ -10,5 +10,7 @@
   "screensaverNoMediaSource": "V izbranem viru ni vsebine.",
   "screensaverImmichUnreachable": "Strežnik Immich ni dosegljiv.",
   "screensaverRetryNotice": "{error} Poskus se samodejno ponovi.",
-  "screensaverVideosTooLarge": "Vsi videoposnetki na tem seznamu predvajanja so preveliki, da bi jih ta naprava lahko predvajala."
+  "screensaverVideosTooLarge": "Vsi videoposnetki na tem seznamu predvajanja so preveliki, da bi jih ta naprava lahko predvajala.",
+  "screensaverUrlNotSet": "URL slike ni nastavljen. Dodajte ga v nastavitvah.",
+  "screensaverUrlLoadFailed": "Slike ni bilo mogoče naložiti."
 }

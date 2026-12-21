@@ -28,6 +28,7 @@
   "pluginErrorSettingType": "Nepodprta vrsta nastavitve",
   "pluginErrorInvalidManifest": "Neveljaven manifest vtičnika",
   "pluginErrorAndroidApi": "Vtičnik potrebuje Android API {version}",
+  "pluginErrorAppVersion": "Vtičnik zahteva različico {required} aplikacije Kiosk Satellite ali novejšo. Ta kiosk uporablja različico {current}.",
   "pluginErrorInvalidField": "Neveljavno polje {field}",
   "pluginErrorTooManyTriggers": "Preveč sprožilcev",
   "pluginErrorTriggerId": "Neveljaven ali podvojen ID sprožilca",

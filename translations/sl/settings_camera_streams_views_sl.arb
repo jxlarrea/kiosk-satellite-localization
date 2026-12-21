@@ -12,6 +12,7 @@
   "cameraStreamsShowFailed": "Pogleda ni bilo mogoče prikazati",
   "cameraStreamsShowFailedRemote": "Pogleda ni bilo mogoče prikazati",
   "cameraStreamsEditView": "Uredi pogled",
+  "cameraStreamsViewId": "ID pogleda",
   "cameraStreamsShowNames": "Pokaži imena kamer",
   "cameraStreamsShowNamesHelp": "Nad vsako kamero prikaže oznako.",
   "cameraStreamsGrid": "Mreža",

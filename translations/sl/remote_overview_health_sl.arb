@@ -45,5 +45,7 @@
   "overviewMemoryFree": "Prosto: {amount} GB",
   "overviewMetricPercent": "{value} %",
   "overviewMetricDegrees": "{value} °C",
-  "overviewShowingCustomPages": "Prikazane so strani po meri"
+  "overviewShowingCustomPages": "Prikazane so strani po meri",
+  "overviewHeadlessMode": "Način brez zaslona",
+  "overviewConnecting": "Povezovanje"
 }

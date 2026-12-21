@@ -9,6 +9,8 @@
   "overviewThisRelease": "ta izdaja",
   "overviewUpdateAvailable": "Na voljo je posodobitev",
   "overviewInstallHelp": "Različica {version} aplikacije Kiosk Satellite je pripravljena za namestitev. Namestitev se potrdi na zaslonu tablice.",
+  "overviewInstallSilentHelp": "Različica {version} aplikacije Kiosk Satellite je pripravljena za namestitev. Namesti se brez potrditve v napravi.",
+  "overviewInstallHeadlessHelp": "Različica {version} aplikacije Kiosk Satellite je pripravljena za namestitev. Ta naprava nima zaslona za potrditev, zato aplikacijo Kiosk Satellite nastavite kot lastnika naprave, uporabite aplikacijo Shizuku ali jo namestite prek adb.",
   "overviewHaSetup": "Home Assistant ni nastavljen",
   "overviewHaSetupHelp": "Povežite kiosk s sistemom Home Assistant, da naloži nadzorno ploščo.",
   "overviewSetUp": "Nastavi",
@@ -19,5 +21,9 @@
   "overviewWakeReleased": "Mehanizem je bil sproščen.",
   "overviewOpenVoice": "Odpri Voice Satellite",
   "overviewOpenService": "Odpri storitev",
-  "overviewPermissionMissing": "Manjka dovoljenje: {permission}"
+  "overviewPermissionMissing": "Manjka dovoljenje: {permission}",
+  "overviewSystemUpdate": "Na voljo je posodobitev sistema",
+  "overviewPluginUpdate": "Na voljo je posodobitev vtičnika {name}",
+  "overviewPluginUpdateHelp": "Različica {version} je pripravljena za pregled in namestitev.",
+  "overviewSystemImageUpdateHelp": "Različica {version} sistemske slike je pripravljena za namestitev. Naprava se med namestitvijo dvakrat znova zažene."
 }

@@ -1,6 +1,8 @@
 {
   "@@locale": "sl",
   "deviceExportConfig": "Izvozi konfiguracijo",
+  "deviceExportConfigDashboardsHelp": "V datoteko shrani vse nastavitve, lokalno shrambo strani in izvorne nadzorne plošče.",
+  "deviceExportConfigDashboardsRemoteHelp": "Prenese vse nastavitve, lokalno shrambo strani in izvorne nadzorne plošče.",
   "deviceImportConfig": "Uvozi konfiguracijo",
   "deviceImportConfigHelp": "Nastavitve te naprave zamenja z nastavitvami iz izvožene datoteke.",
   "deviceExportFailed": "Izvoz ni uspel",
@@ -17,6 +19,8 @@
   "deviceNewIdentity": "Dodeli lastno ime in identiteto ESPHome, da sta obe napravi edinstveni.",
   "deviceRestoreStorage": "Obnovi lokalno shrambo WebView",
   "deviceRestoreStorageHelp": "Vključuje prijavljeno sejo Home Assistant in izbiro assist_satellite integracije Voice Satellite; dve napravi ne smeta uporabljati istega satelita.",
+  "deviceImportDashboards": "Uvozi izvorne nadzorne plošče",
+  "deviceImportDashboardsWarning": "Zamenja nadzorne plošče z istim ID-jem na tem kiosku. Če je ta kiosk v floti, ki deli izvorne nadzorne plošče, se shranijo na vodji flote in zamenjajo njegove nadzorne plošče na vseh kioskih v floti.",
   "deviceDownload": "Prenesi",
   "deviceChooseFile": "Izberi datoteko …",
   "deviceImportFailedSentence": "Uvoz ni uspel.",

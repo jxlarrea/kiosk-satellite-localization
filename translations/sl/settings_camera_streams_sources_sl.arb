@@ -22,8 +22,19 @@
   "cameraStreamsStreamName": "Ime pretoka",
   "cameraStreamsGo2RtcStreamName": "Ime pretoka Go2RTC",
   "cameraStreamsFullscreen": "Celozaslonski pretok (neobvezno)",
+  "cameraStreamsSnapshot": "Posnetek med povezovanjem",
+  "cameraStreamsSnapshotOwn": "Iz te kamere",
+  "cameraStreamsSnapshotGo2Rtc": "Iz strežnika Go2RTC",
+  "cameraStreamsSnapshotHaCamera": "Iz kamere Home Assistant",
+  "cameraStreamsSnapshotUrlSource": "Z naslova URL",
+  "cameraStreamsSnapshotCamera": "Kamera za posnetek",
+  "cameraStreamsSnapshotUrl": "URL posnetka",
   "cameraStreamsWhep": "URL WHEP",
   "cameraStreamsSaveCameraFailed": "Kamere ni bilo mogoče shraniti",
   "cameraStreamsDeleteCameraHelp": "Odstranjena bo iz vseh pogledov.",
-  "cameraStreamsLoadFailed": "Kamer ni bilo mogoče naložiti."
+  "cameraStreamsLoadFailed": "Kamer ni bilo mogoče naložiti.",
+  "cameraStreamsDeleteUnused": "Izbriši neuporabljene kamere",
+  "cameraStreamsDeleteUnusedConfirm": "Ali želite izbrisati neuporabljene kamere?",
+  "cameraStreamsOneUnusedCamera": "{count} kamera ni v nobenem pogledu.",
+  "cameraStreamsManyUnusedCameras": "Kamere, ki niso v nobenem pogledu: {count}."
 }

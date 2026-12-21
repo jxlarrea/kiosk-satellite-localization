@@ -7,5 +7,6 @@
   "cameraGrantOnDevice": "Odobri v napravi",
   "cameraCameraBlocked": "Blokirano. Android ne bo več vprašal, zato ga dovolite v nastavitvah aplikacije.",
   "cameraCameraNeeded": "Brez tega kamere ni mogoče uporabljati.",
-  "cameraAppSettings": "Nastavitve aplikacije"
+  "cameraAppSettings": "Nastavitve aplikacije",
+  "cameraAnalysisPaused": "Iz izbrane kamere ni prejetih sličic. Zaznavanje gibanja, obraza in kretenj z roko je začasno ustavljeno."
 }

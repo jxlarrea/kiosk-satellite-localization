@@ -20,6 +20,7 @@
   "pluginErrorRestartEnable": "Ta vtičnik se ni pravilno ustavil. Pred omogočanjem znova zaženite aplikacijo Kiosk Satellite.",
   "pluginErrorInstalledIntegrity": "Nameščeni vtičnik ni prestal preverjanja celovitosti. Znova ga namestite.",
   "pluginErrorAndroidOld": "Različica Androida je prestara",
+  "pluginErrorNeedsScreen": "Ta vtičnik potrebuje zaslon",
   "pluginErrorNativeIntegrity": "Nameščene izvorne knjižnice niso prestale preverjanja celovitosti",
   "pluginErrorNativeFileIntegrity": "Nameščena izvorna knjižnica ni prestala preverjanja celovitosti",
   "pluginErrorReadInstalled": "Nameščenega vtičnika ni mogoče prebrati: {error}",

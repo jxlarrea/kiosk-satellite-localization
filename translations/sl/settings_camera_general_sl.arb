@@ -4,6 +4,12 @@
   "settingCameraEnabledDescription": "Uporaba kamere poveča obremenitev procesorja in segrevanje, kar lahko skrajša življenjsko dobo baterije in naprave.",
   "settingCameraDeviceTitle": "Kamera",
   "settingCameraDeviceDescription": "Katero kamero uporabiti.",
+  "settingCameraRotationTitle": "Zasuk kamere",
+  "settingCameraRotationDescription": "Zasukajte sliko kamere, če je prikazana postrani ali na glavo.",
+  "cameraRotationAutomatic": "Samodejno",
+  "cameraRotationClockwise": "90° v smeri urinega kazalca",
+  "cameraRotationUpsideDown": "180°",
+  "cameraRotationCounterclockwise": "90° v nasprotni smeri urinega kazalca",
   "settingCameraSnapshotResolutionTitle": "Ločljivost posnetka",
   "settingCameraSnapshotResolutionDescription": "Višja je ostrejša, a porabi več procesorja in pasovne širine.",
   "settingCameraDisableDetectionSnapshotsTitle": "Onemogoči posnetke ob zaznavanju",
@@ -15,5 +21,8 @@
   "cameraFront": "Sprednja",
   "cameraBack": "Zadnja",
   "cameraExternal": "Zunanja",
-  "cameraOnlyCamera": "Edina kamera v tej napravi."
+  "cameraOnlyCamera": "Edina kamera v tej napravi.",
+  "cameraFlashlightHeading": "Svetilka",
+  "settingCameraFlashlightTitle": "Vklopi svetilko",
+  "settingCameraFlashlightDescription": "Bliskavico kamere uporabi kot stalno luč."
 }
