@@ -143,7 +143,7 @@
       ]
     }
   },
-  "settingNavCompassTriggerDescription": "Swipe inward from the screen edges or with one finger anywhere on screen. Two-finger swipes work anywhere in both modes.",
+  "settingNavCompassTriggerDescription": "Start one-finger swipes at the screen edges, allow one-finger swipes anywhere on screen or require a two-finger swipe.",
   "@settingNavCompassTriggerDescription": {
     "context": "Settings:Navigation",
     "description": "Help below the setting.",
@@ -182,6 +182,32 @@
       ]
     }
   },
+  "settingNavCompassTwoFingerTitle": "Enable two-finger swipe",
+  "@settingNavCompassTwoFingerTitle": {
+    "context": "Settings:Navigation",
+    "description": "Setting label.",
+    "x-locations": {
+      "device": [
+        "Settings > Navigation"
+      ],
+      "remoteAdmin": [
+        "Navigation"
+      ]
+    }
+  },
+  "settingNavCompassTwoFingerDescription": "Swipe with two fingers anywhere on screen to move between views.",
+  "@settingNavCompassTwoFingerDescription": {
+    "context": "Settings:Navigation",
+    "description": "Help below the setting.",
+    "x-locations": {
+      "device": [
+        "Settings > Navigation"
+      ],
+      "remoteAdmin": [
+        "Navigation"
+      ]
+    }
+  },
   "navigationTriggerEdges": "Screen edges",
   "@navigationTriggerEdges": {
     "context": "Settings:Navigation",
@@ -199,6 +225,19 @@
   "@navigationTriggerAnywhere": {
     "context": "Settings:Navigation",
     "description": "Swipe trigger option: start one-finger swipes anywhere on screen.",
+    "x-locations": {
+      "device": [
+        "Settings > Navigation"
+      ],
+      "remoteAdmin": [
+        "Navigation"
+      ]
+    }
+  },
+  "navigationTriggerTwoFinger": "Two-finger swipe only",
+  "@navigationTriggerTwoFinger": {
+    "context": "Settings:Navigation",
+    "description": "Swipe trigger option: only two-finger swipes trigger Compass navigation.",
     "x-locations": {
       "device": [
         "Settings > Navigation"

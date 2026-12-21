@@ -37463,8 +37463,8 @@
     "ownerAuthored": true
   },
   "settingNavCompassTriggerDescription": {
-    "source": "414043eb808293e2d9b6b6130109b57d0cefa0177e6542bdec3fa6c2595b70bc",
-    "translation": "e4f975ad33079cd6a36aaafa0da9d8fca073f88ddc7b15638f62e3616ee1d6b2",
+    "source": "ff4996f8ee4d05fb249ea5a00ad21232f1cd0c382f2867269f163bc38d339b53",
+    "translation": "8dcf70b7617337bde33ff1d8ea02963e4295789916a30708c9777dba0d8a0920",
     "author": "Xavier Larrea",
     "ownerAuthored": true
   },
@@ -37489,6 +37489,24 @@
   "navigationTriggerAnywhere": {
     "source": "c49d3fd4df2e740ee6139f5e961b900888ee6fc73a2b227a30aca339bf580880",
     "translation": "1c2c3a7f800da844cf41bd5503dcec6be441ea36d4c7334083ada53e2be02f9a",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "settingNavCompassTwoFingerTitle": {
+    "source": "71f0cbe1599eb58fd2458e6e0b7c385b75f714a382057903647fdf573714716b",
+    "translation": "25e66306f6a38f5b2ca03df0f634edfa9c925048716ac0cbe51216407e04ca9a",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "settingNavCompassTwoFingerDescription": {
+    "source": "51a4d2bfa0744540360adfddb4d5289ba633b0c3416eb0abc4360378fba2f5c2",
+    "translation": "334ba1a69016606b73eeb64f3cbde3e659d7ca636131a6cc15403edbfef86039",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "navigationTriggerTwoFinger": {
+    "source": "054b74ddc37b769e3ae6919456eea60ffc464f4651fee2e27e1b32654c3bc148",
+    "translation": "7cf36c7ac3df0fb4513e2becb5a0ec6a52d7590eedeb49349ae72da04d94f8a8",
     "author": "Xavier Larrea",
     "ownerAuthored": true
   }
