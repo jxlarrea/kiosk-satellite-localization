@@ -36,6 +36,8 @@
   "calendarOpenHint": "Prikaže koledar na tem kiosku.",
   "calendarEditName": "Ime",
   "calendarEditColor": "Barva",
+  "calendarEditReadOnlyTitle": "Samo za branje",
+  "calendarEditReadOnlyDescription": "Dogodkov s tega kioska ni mogoče dodajati, spreminjati ali brisati.",
   "calendarEditPerson": "Oseba",
   "calendarEditPersonHint": "Na značkah koledarja prikaže sliko osebe.",
   "calendarEditPersonNone": "Brez",
