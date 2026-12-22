@@ -9,6 +9,8 @@
   "launcherDisplayPerApp": "Zaslon za posamezno aplikacijo",
   "launcherDisplayPerAppHint": "Pri možnosti »Privzeto« se uporabi zgoraj izbrani zaslon.",
   "launcherDisplayDefault": "Privzeto",
+  "settingLauncherReturnButtonTitle": "Pokaži gumb za vrnitev",
+  "settingLauncherReturnButtonDescription": "Nad drugo aplikacijo prikaže gumb za vrnitev v kiosk. Premaknete ga tako, da ga povlečete.",
   "settingLauncherAutoReturnTitle": "Samodejna vrnitev",
   "settingLauncherAutoReturnDescription": "Kiosk se znova prikaže, ko v drugi aplikaciji nekaj časa ni dotikov.",
   "settingLauncherAutoReturnSecondsTitle": "Vrnitev po (v sekundah)",
