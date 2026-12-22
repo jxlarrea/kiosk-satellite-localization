@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add gradient backgrounds of native dashboards in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: the Gradient choice, the names of the ready-made gradients, the controls of a custom one and the code editor's problem for a gradient that cannot be read (kiosk-satellite issue #2093). Replace the description of the Background setting with one that names gradients.
+
 - Add the Linen skin of native dashboards and the settings that came with it in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: the Square layout and corner of a Tile card, the color dot, what a Heading card shows at its right end, the new Mini graph options, the Weather scene of the Clock and weather card and the badge of a Navigation button.
 
 - Add the reasons the Overview page gives when Start screensaver is refused in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: Hold mode, Lockdown Mode, another app in front and a voice request, call, camera view or media playback (kiosk-satellite issue #2092).
