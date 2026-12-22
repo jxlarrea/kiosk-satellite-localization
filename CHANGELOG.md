@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Show return button in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: the switch under Settings > App Launcher that shows a button over the other app, its description and the permission lines that name the button (kiosk-satellite issue #2076). Replace the search description of the App Launcher's permissions with one that names both features.
+
 - Add the Fan card of native dashboards in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: its name and hint and the Oscillation and Direction controls, which are Tile features too (kiosk-satellite issue #2069).
 
 - Add the Time Alarm card of native dashboards in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: its name and hint, the Tiles layout, Alarms to show, Show alarms that are off, Alarm input with its Wheel option and the line that names a skipped alarm beside Undo (kiosk-satellite issue #2061).
