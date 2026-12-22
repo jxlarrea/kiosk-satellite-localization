@@ -705,7 +705,7 @@
   "nativeDashboardsGraphRangeFrom": "范围下限",
   "nativeDashboardsGraphRangeTo": "范围上限",
   "nativeDashboardsGraphRangeName": "范围名称",
-  "nativeDashboardsLandscape": "风景",
+  "nativeDashboardsWeatherScene": "天气场景",
   "nativeDashboardsButtonBadge": "徽章实体",
   "nativeDashboardsButtonBadgeHint": "显示其中有多少个处于开启状态"
 }

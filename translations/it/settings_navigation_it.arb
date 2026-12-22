@@ -705,7 +705,7 @@
   "nativeDashboardsGraphRangeFrom": "Intervallo da",
   "nativeDashboardsGraphRangeTo": "Intervallo a",
   "nativeDashboardsGraphRangeName": "Nome dell'intervallo",
-  "nativeDashboardsLandscape": "Paesaggio",
+  "nativeDashboardsWeatherScene": "Scena meteo",
   "nativeDashboardsButtonBadge": "Entità del badge",
   "nativeDashboardsButtonBadgeHint": "Mostra quante sono accese"
 }

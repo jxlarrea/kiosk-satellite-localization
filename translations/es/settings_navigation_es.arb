@@ -705,7 +705,7 @@
   "nativeDashboardsGraphRangeFrom": "Rango desde",
   "nativeDashboardsGraphRangeTo": "Rango hasta",
   "nativeDashboardsGraphRangeName": "Nombre del rango",
-  "nativeDashboardsLandscape": "Paisaje",
+  "nativeDashboardsWeatherScene": "Escena meteorológica",
   "nativeDashboardsButtonBadge": "Entidades de la insignia",
   "nativeDashboardsButtonBadgeHint": "Muestra cuántas están encendidas"
 }

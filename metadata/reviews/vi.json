@@ -37851,5 +37851,11 @@
     "translation": "93449e1895c5c9b6bcc1c2c67e2a666a4b5cde9e0ceeb2d415a8fa2ee689b54b",
     "author": "Xavier Larrea",
     "ownerAuthored": true
+  },
+  "nativeDashboardsWeatherScene": {
+    "source": "3d6cc7d79884877d95a634f67c0bcb920b7bf473b1381e7f511d34162e403d30",
+    "translation": "72f6a378838b43041303cfbfd0345df2acdb3a76b6e61ba2f2e0a2e21186e4d4",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
   }
 }

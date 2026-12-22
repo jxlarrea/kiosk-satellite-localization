@@ -8960,10 +8960,10 @@
       ]
     }
   },
-  "nativeDashboardsLandscape": "Landscape",
-  "@nativeDashboardsLandscape": {
+  "nativeDashboardsWeatherScene": "Weather scene",
+  "@nativeDashboardsWeatherScene": {
     "context": "Native Dashboards:Editor",
-    "description": "Clock and weather card: a drawn landscape with hills and a sky that follows the weather, behind the time.",
+    "description": "Clock and weather card: a drawn sky behind the time that follows the weather and the time of day, such as rain at dusk.",
     "x-locations": {
       "device": [
         "Native dashboard in edit mode"

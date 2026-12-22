@@ -705,7 +705,7 @@
   "nativeDashboardsGraphRangeFrom": "Диапазон от",
   "nativeDashboardsGraphRangeTo": "Диапазон до",
   "nativeDashboardsGraphRangeName": "Название диапазона",
-  "nativeDashboardsLandscape": "Пейзаж",
+  "nativeDashboardsWeatherScene": "Погодная сцена",
   "nativeDashboardsButtonBadge": "Сущности счётчика",
   "nativeDashboardsButtonBadgeHint": "Показывает, сколько из них включено"
 }

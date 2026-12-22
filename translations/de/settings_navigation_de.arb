@@ -705,7 +705,7 @@
   "nativeDashboardsGraphRangeFrom": "Bereich von",
   "nativeDashboardsGraphRangeTo": "Bereich bis",
   "nativeDashboardsGraphRangeName": "Name des Bereichs",
-  "nativeDashboardsLandscape": "Landschaft",
+  "nativeDashboardsWeatherScene": "Wetterszene",
   "nativeDashboardsButtonBadge": "Entitäten des Badges",
   "nativeDashboardsButtonBadgeHint": "Zeigt, wie viele an sind"
 }

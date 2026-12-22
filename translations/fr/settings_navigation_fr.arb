@@ -705,7 +705,7 @@
   "nativeDashboardsGraphRangeFrom": "Plage de",
   "nativeDashboardsGraphRangeTo": "Plage à",
   "nativeDashboardsGraphRangeName": "Nom de la plage",
-  "nativeDashboardsLandscape": "Paysage",
+  "nativeDashboardsWeatherScene": "Scène météo",
   "nativeDashboardsButtonBadge": "Entités du badge",
   "nativeDashboardsButtonBadgeHint": "Affiche combien sont allumées"
 }

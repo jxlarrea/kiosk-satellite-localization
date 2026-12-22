@@ -705,7 +705,7 @@
   "nativeDashboardsGraphRangeFrom": "Діапазон від",
   "nativeDashboardsGraphRangeTo": "Діапазон до",
   "nativeDashboardsGraphRangeName": "Назва діапазону",
-  "nativeDashboardsLandscape": "Краєвид",
+  "nativeDashboardsWeatherScene": "Погодна сцена",
   "nativeDashboardsButtonBadge": "Сутності лічильника",
   "nativeDashboardsButtonBadgeHint": "Показує, скільки з них увімкнено"
 }

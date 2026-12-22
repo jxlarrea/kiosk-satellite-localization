@@ -705,7 +705,7 @@
   "nativeDashboardsGraphRangeFrom": "Khoảng từ",
   "nativeDashboardsGraphRangeTo": "Khoảng đến",
   "nativeDashboardsGraphRangeName": "Tên khoảng",
-  "nativeDashboardsLandscape": "Phong cảnh",
+  "nativeDashboardsWeatherScene": "Cảnh thời tiết",
   "nativeDashboardsButtonBadge": "Thực thể của huy hiệu",
   "nativeDashboardsButtonBadgeHint": "Hiển thị số lượng đang bật"
 }

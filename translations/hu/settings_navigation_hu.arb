@@ -705,7 +705,7 @@
   "nativeDashboardsGraphRangeFrom": "Tartomány kezdete",
   "nativeDashboardsGraphRangeTo": "Tartomány vége",
   "nativeDashboardsGraphRangeName": "Tartomány neve",
-  "nativeDashboardsLandscape": "Tájkép",
+  "nativeDashboardsWeatherScene": "Időjárási jelenet",
   "nativeDashboardsButtonBadge": "Jelvény entitásai",
   "nativeDashboardsButtonBadgeHint": "Megmutatja, hány van bekapcsolva"
 }

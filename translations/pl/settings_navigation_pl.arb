@@ -705,7 +705,7 @@
   "nativeDashboardsGraphRangeFrom": "Zakres od",
   "nativeDashboardsGraphRangeTo": "Zakres do",
   "nativeDashboardsGraphRangeName": "Nazwa zakresu",
-  "nativeDashboardsLandscape": "Krajobraz",
+  "nativeDashboardsWeatherScene": "Scena pogodowa",
   "nativeDashboardsButtonBadge": "Encje plakietki",
   "nativeDashboardsButtonBadgeHint": "Pokazuje, ile jest włączonych"
 }
