@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the Time Alarm card of native dashboards in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: its name and hint, the Tiles layout, Alarms to show, Show alarms that are off, Alarm input with its Wheel option and the line that names a skipped alarm beside Undo (kiosk-satellite issue #2061).
+
 - Add the settings of a native dashboard popup's size, margins, look and header in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: Open where tapped, Show header, Maximum height, Corner radius, Backdrop dim, Backdrop blur and Close on tap outside, with the notes on sizes and on blur (kiosk-satellite issue #2056).
 
 - Add Read only, a switch in the settings of a calendar under Settings > Calendar that keeps the kiosk from adding, changing or deleting its events, with its description, in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite issue #2065).
