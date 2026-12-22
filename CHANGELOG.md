@@ -4,6 +4,14 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the Fan card of native dashboards in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: its name and hint and the Oscillation and Direction controls, which are Tile features too (kiosk-satellite issue #2069).
+
+- Add the Time Alarm card of native dashboards in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: its name and hint, the Tiles layout, Alarms to show, Show alarms that are off, Alarm input with its Wheel option and the line that names a skipped alarm beside Undo (kiosk-satellite issue #2061).
+
+- Add the settings of a native dashboard popup's size, margins, look and header in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: Open where tapped, Show header, Maximum height, Corner radius, Backdrop dim, Backdrop blur and Close on tap outside, with the notes on sizes and on blur (kiosk-satellite issue #2056).
+
+- Add Read only, a switch in the settings of a calendar under Settings > Calendar that keeps the kiosk from adding, changing or deleting its events, with its description, in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite issue #2065).
+
 - Add Plugin views in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: the Plugin view choice and hint in Compass layout settings, the Plugin views role permission and per-view allowlist controls under Users & Roles and the Open, Close and Toggle plugin view gesture actions.
 
 - Record the Vietnamese wording updates by Tan Tran from PR #23, with 49 reviewed messages. Apply 18 maintainer corrections: restore the key: value syntax in three code editor errors, keep Silence after as the setting name in the Keep music hints, name Lockdown Mode Chế độ khóa chặt everywhere, keep Enable AI logging as Meta's English label and fix the More menu, Show background, Clear all and the Timers card hint. Use Chế độ khóa chặt in the three Lockdown Mode permissions of Users & Roles as well.
