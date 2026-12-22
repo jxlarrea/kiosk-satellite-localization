@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the reasons the Overview page gives when Start screensaver is refused in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: Hold mode, Lockdown Mode, another app in front and a voice request, call, camera view or media playback (kiosk-satellite issue #2092).
+
 - Add Stop word action in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: the setting under Settings > Alarms that picks what the stop word does to a ringing alarm and its description (kiosk-satellite issue #2084).
 
 - Add Show return button in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: the switch under Settings > App Launcher that shows a button over the other app, its description and the permission lines that name the button (kiosk-satellite issue #2076). Replace the search description of the App Launcher's permissions with one that names both features.
