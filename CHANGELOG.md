@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the Linen skin of native dashboards and the settings that came with it in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: the Square layout and corner of a Tile card, the color dot, what a Heading card shows at its right end, the new Mini graph options, the Landscape of the Clock and weather card and the badge of a Navigation button.
+
 - Add the reasons the Overview page gives when Start screensaver is refused in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: Hold mode, Lockdown Mode, another app in front and a voice request, call, camera view or media playback (kiosk-satellite issue #2092).
 
 - Add Stop word action in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: the setting under Settings > Alarms that picks what the stop word does to a ringing alarm and its description (kiosk-satellite issue #2084).
