@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the explanation under the Ground Control status Waiting for Home Assistant in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian, Vietnamese and Slovenian (Ground Control issue #49).
+
 - Add the choices of the Swipe card setting Page dots, Below the cards and In the heading, and the note for a card with no free heading above it, in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian, Vietnamese and Slovenian (kiosk-satellite issue #2110).
 
 - Add the Ground Control Voice Match group of Voice Satellite > Appearance, with Show speaker name and Show speaker profile picture, in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian, Vietnamese and Slovenian. Replace the description of Show who is talking with one that covers the picture too and remove the old one from every language.
