@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Record the complete Slovenian translation by vednolacni from PR #25, with 6,257 reviewed messages. Remove 2 messages the app no longer uses. Add the 73 messages added since the PR was synced as owner additions, including gradient backgrounds, the Linen skin, bar charts on the Mini graph card, editing text and number helpers, the Timer paused and Timer ringing kiosk states, the Stop word action of alarms and the reasons a screensaver start is refused.
+
 - Add editing text and number helpers on native dashboards in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: the Text input feature, Show edit icon, Edit value and what the dialog says about the value it takes (kiosk-satellite issue #2097).
 
 - Add Timer paused and Timer ringing, two choices of the Kiosk state condition of native dashboards, in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite issue #2096).
