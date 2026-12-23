@@ -31603,5 +31603,10 @@
     "source": "cac063cc8f2173f7f8b24284e6efa1f9246c802753a563154e5e0c50116de27f",
     "translation": "1ee99e74c5acd02c67ca6cff77ebea546268d316dcbedd3560d4e785ad891fc8",
     "author": "Xavier Larrea"
+  },
+  "nativeDashboardsGraphStacked": {
+    "source": "d13f27f9689db9571154f0a8f00e44dccb04f2b0dbee64a289ea9ebbab61f90d",
+    "translation": "1cd0c139a455163693c1ea0fdfaf909c581a7a1b5b9655ba682d6fc821f12b9c",
+    "author": "Xavier Larrea"
   }
 }

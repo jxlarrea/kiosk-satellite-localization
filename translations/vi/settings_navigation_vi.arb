@@ -728,6 +728,7 @@
   "nativeDashboardsGraphKind": "Loại biểu đồ",
   "nativeDashboardsGraphLine": "Đường",
   "nativeDashboardsGraphBars": "Cột",
+  "nativeDashboardsGraphStacked": "Xếp chồng cột",
   "nativeDashboardsGraphBarTime": "Thời gian mỗi cột",
   "nativeDashboardsGraphOneDay": "1 ngày",
   "nativeDashboardsGraphBarValue": "Mỗi cột hiển thị",

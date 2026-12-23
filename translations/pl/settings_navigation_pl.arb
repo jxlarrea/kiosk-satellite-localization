@@ -728,6 +728,7 @@
   "nativeDashboardsGraphKind": "Typ diagramu",
   "nativeDashboardsGraphLine": "Linia",
   "nativeDashboardsGraphBars": "Słupki",
+  "nativeDashboardsGraphStacked": "Układaj słupki w stos",
   "nativeDashboardsGraphBarTime": "Czas na słupek",
   "nativeDashboardsGraphOneDay": "1 dzień",
   "nativeDashboardsGraphBarValue": "Każdy słupek pokazuje",

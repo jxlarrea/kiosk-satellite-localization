@@ -728,6 +728,7 @@
   "nativeDashboardsGraphKind": "Type grafiek",
   "nativeDashboardsGraphLine": "Lijn",
   "nativeDashboardsGraphBars": "Staven",
+  "nativeDashboardsGraphStacked": "Staven stapelen",
   "nativeDashboardsGraphBarTime": "Tijd per staaf",
   "nativeDashboardsGraphOneDay": "1 dag",
   "nativeDashboardsGraphBarValue": "Elke staaf toont",

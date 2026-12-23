@@ -728,6 +728,7 @@
   "nativeDashboardsGraphKind": "Diagrammtyp",
   "nativeDashboardsGraphLine": "Linie",
   "nativeDashboardsGraphBars": "Balken",
+  "nativeDashboardsGraphStacked": "Balken stapeln",
   "nativeDashboardsGraphBarTime": "Zeit pro Balken",
   "nativeDashboardsGraphOneDay": "1 Tag",
   "nativeDashboardsGraphBarValue": "Jeder Balken zeigt",

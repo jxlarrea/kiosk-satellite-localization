@@ -728,6 +728,7 @@
   "nativeDashboardsGraphKind": "Тип діаграми",
   "nativeDashboardsGraphLine": "Лінія",
   "nativeDashboardsGraphBars": "Стовпці",
+  "nativeDashboardsGraphStacked": "Складати стовпці",
   "nativeDashboardsGraphBarTime": "Час на стовпець",
   "nativeDashboardsGraphOneDay": "1 день",
   "nativeDashboardsGraphBarValue": "Кожен стовпець показує",

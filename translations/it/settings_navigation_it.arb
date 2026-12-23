@@ -728,6 +728,7 @@
   "nativeDashboardsGraphKind": "Tipo di grafico",
   "nativeDashboardsGraphLine": "Linea",
   "nativeDashboardsGraphBars": "Barre",
+  "nativeDashboardsGraphStacked": "Impila le barre",
   "nativeDashboardsGraphBarTime": "Tempo per barra",
   "nativeDashboardsGraphOneDay": "1 giorno",
   "nativeDashboardsGraphBarValue": "Ogni barra mostra",

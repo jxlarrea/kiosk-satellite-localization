@@ -728,6 +728,7 @@
   "nativeDashboardsGraphKind": "Тип графика",
   "nativeDashboardsGraphLine": "Линия",
   "nativeDashboardsGraphBars": "Столбцы",
+  "nativeDashboardsGraphStacked": "Складывать столбцы",
   "nativeDashboardsGraphBarTime": "Время на столбец",
   "nativeDashboardsGraphOneDay": "1 день",
   "nativeDashboardsGraphBarValue": "Каждый столбец показывает",

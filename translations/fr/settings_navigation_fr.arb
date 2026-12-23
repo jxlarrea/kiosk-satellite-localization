@@ -728,6 +728,7 @@
   "nativeDashboardsGraphKind": "Type de graphique",
   "nativeDashboardsGraphLine": "Courbe",
   "nativeDashboardsGraphBars": "Barres",
+  "nativeDashboardsGraphStacked": "Empiler les barres",
   "nativeDashboardsGraphBarTime": "Durée par barre",
   "nativeDashboardsGraphOneDay": "1 jour",
   "nativeDashboardsGraphBarValue": "Chaque barre montre",

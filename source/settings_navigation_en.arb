@@ -9309,6 +9309,19 @@
       ]
     }
   },
+  "nativeDashboardsGraphStacked": "Stack bars",
+  "@nativeDashboardsGraphStacked": {
+    "context": "Native Dashboards:Editor",
+    "description": "Switch on a Mini graph card drawn as bars with several entities: their bars stand on top of each other instead of side by side.",
+    "x-locations": {
+      "device": [
+        "Native dashboard in edit mode"
+      ],
+      "remoteAdmin": [
+        "Native Dashboards editor"
+      ]
+    }
+  },
   "nativeDashboardsGraphBarTime": "Time per bar",
   "@nativeDashboardsGraphBarTime": {
     "context": "Native Dashboards:Editor",

@@ -728,6 +728,7 @@
   "nativeDashboardsGraphKind": "Grafikon típusa",
   "nativeDashboardsGraphLine": "Vonal",
   "nativeDashboardsGraphBars": "Oszlopok",
+  "nativeDashboardsGraphStacked": "Oszlopok egymásra helyezése",
   "nativeDashboardsGraphBarTime": "Oszloponkénti idő",
   "nativeDashboardsGraphOneDay": "1 nap",
   "nativeDashboardsGraphBarValue": "Minden oszlop ezt mutatja",
