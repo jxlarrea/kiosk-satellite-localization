@@ -37,5 +37,5 @@
   "settingVoiceMatchWakeWordAlignerTitle": "Wake Word Aligner aktivieren",
   "settingVoiceMatchWakeWordAlignerDescription": "Das Ende des Aktivierungsworts, etwa das „xa“ von „Alexa“, wird aus dem Befehl weggelassen. Dafür muss Wake Word Aligner in Ground Control eingeschaltet sein.",
   "settingVoiceMatchIsolationTitle": "Isolation aktivieren",
-  "settingVoiceMatchIsolationDescription": "Andere Stimmen, die über die Wörter der Person sprechen, die das Aktivierungswort gesagt hat, werden ebenfalls entfernt. Der Befehl wartet darauf, sobald sie aufhört zu sprechen. Dafür muss Isolation in Ground Control eingeschaltet sein."
+  "settingVoiceMatchIsolationDescription": "Andere Stimmen, die über die Wörter der Person sprechen, die das Aktivierungswort gesagt hat, werden ebenfalls entfernt. Nach dem Sprechen wartet der Befehl, bis das erledigt ist. Dafür muss Isolation in Ground Control eingeschaltet sein."
 }
