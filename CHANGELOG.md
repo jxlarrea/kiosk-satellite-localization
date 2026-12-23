@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the choices of the Swipe card setting Page dots, Below the cards and In the heading, and the note for a card with no free heading above it, in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian, Vietnamese and Slovenian (kiosk-satellite issue #2110).
+
 - Add the Ground Control Voice Match group of Voice Satellite > Appearance, with Show speaker name and Show speaker profile picture, in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian, Vietnamese and Slovenian. Replace the description of Show who is talking with one that covers the picture too and remove the old one from every language.
 
 - Record the complete Slovenian translation by vednolacni from PR #25, with 6,257 reviewed messages. Remove 2 messages the app no longer uses. Add the 73 messages added since the PR was synced as owner additions, including gradient backgrounds, the Linen skin, bar charts on the Mini graph card, editing text and number helpers, the Timer paused and Timer ringing kiosk states, the Stop word action of alarms and the reasons a screensaver start is refused.
