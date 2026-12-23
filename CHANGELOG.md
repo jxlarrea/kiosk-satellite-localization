@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add Timer paused and Timer ringing, two choices of the Kiosk state condition of native dashboards, in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite issue #2096).
+
 - Add Stack bars on the Mini graph card of native dashboards in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
 
 - Add bar charts on the Mini graph card of native dashboards in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: Graph type with its Line and Bars choices, Time per bar, 1 day, Each bar shows and Bar color. The card's hint names both kinds of graph now and the old hint is removed from every language.
