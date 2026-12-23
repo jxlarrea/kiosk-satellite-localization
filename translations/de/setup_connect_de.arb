@@ -1,7 +1,7 @@
 {
   "@@locale": "de",
   "setupConnectHeading": "Mit Home Assistant verbinden",
-  "setupConnectLead": "Gib die URL deiner Home Assistant-Instanz und ein langlebiges Zugriffstoken ein.",
+  "setupConnectLead": "Gib die URL deiner Home-Assistant-Instanz und ein langlebiges Zugriffstoken ein.",
   "setupBaseUrl": "Home-Assistant-Basis-URL",
   "setupToken": "Langzeit-Zugriffstoken",
   "setupScanQr": "QR-Code scannen",

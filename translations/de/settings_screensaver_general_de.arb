@@ -31,7 +31,7 @@
   "screensaverWakeSourceFace": "Gesicht",
   "screensaverWakeSourceProximity": "Annäherung",
   "screensaverWakeSourcePerson": "Person",
-  "screensaverWakeSourcePower": "Ein/Aus-Taste",
+  "screensaverWakeSourcePower": "Ein-/Aus-Taste",
   "screensaverWakeSourceTouch": "Berührung",
   "screensaverWakeSourceTouchRequires": "Erfordert sowohl „Bildschirm ausschalten nach“ als auch „Stattdessen einen schwarzen Bildschirm verwenden“.",
   "screensaverModeDim": "Dimmen",

@@ -1,10 +1,10 @@
 {
   "@@locale": "de",
   "screensaverWeatherMood": "Wetterstimmung",
-  "screensaverWeatherMoodPage": "Bildschirmschoner Wetterstimmung",
+  "screensaverWeatherMoodPage": "Bildschirmschoner: Wetterstimmung",
   "screensaverWeatherMoodSummary": "Wetterentität, Blitze, Vorschau",
   "settingScreensaverWeatherEntityTitle": "Wetterentität",
-  "settingScreensaverWeatherEntityDescription": "Die Home Assistant-Wetterentität, die die animierte Szene steuert. Tag, Morgen-/Abenddämmerung und Nacht richten sich nach sun.sun. Als Ersatz dient die lokale Uhrzeit.",
+  "settingScreensaverWeatherEntityDescription": "Die Home-Assistant-Wetterentität, die die animierte Szene steuert. Tag, Morgen-/Abenddämmerung und Nacht richten sich nach sun.sun. Als Ersatz dient die lokale Uhrzeit.",
   "settingScreensaverWeatherLightningTitle": "Blitze",
   "settingScreensaverWeatherLightningDescription": "Blitze und aufleuchtende Wolken bei Gewittern anzeigen.",
   "screensaverWeatherMoodSelectEntity": "Wähle eine Wetterentität unter Einstellungen > Bildschirmschoner > Wetterstimmung aus.",

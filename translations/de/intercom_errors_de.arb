@@ -20,5 +20,5 @@
   "intercomListening": "Hört zu",
   "intercomAnnouncementsoff": "Durchsagen deaktiviert",
   "intercomEncryptionMismatch": "Verschlüsselung stimmt nicht überein",
-  "intercomEncryptionMismatchHelp": "Die Verschlüsselungseinstellungen stimmen nicht überein. Aktiviere Kommunikation verschlüsseln auf allen Kiosken im Anruf."
+  "intercomEncryptionMismatchHelp": "Die Verschlüsselungseinstellungen stimmen nicht überein. Aktiviere „Kommunikation verschlüsseln“ auf allen Kiosken im Anruf."
 }

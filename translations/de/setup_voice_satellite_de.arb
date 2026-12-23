@@ -5,7 +5,7 @@
   "setupAutoplay": "Audio und Video automatisch wiedergeben",
   "setupVoiceLead": "Mach diesen Kiosk zu einem Sprachassistenten für Home Assistant. Alles lässt sich später ändern.",
   "setupVoiceAddAgainHint": "Füge diesen Kiosk nach der Einrichtung in Home Assistant unter Einstellungen, Geräte & Dienste hinzu, wo er als erkannt erscheint. Kannte Home Assistant ihn schon, fragt es dort nach dem neuen Verschlüsselungsschlüssel von der ESPHome-Seite.",
-  "setupRecommendedWall": "Beim Booten starten, Bildschirm eingeschaltet lassen sowie Home Assistant-Wiedergabe und Hintergrundbetrieb optimieren.",
+  "setupRecommendedWall": "Beim Booten starten, Bildschirm eingeschaltet lassen sowie Home-Assistant-Wiedergabe und Hintergrundbetrieb optimieren.",
   "setupVoicePipelineHelp": "Die Assist-Pipeline, die auf das Aktivierungswort antwortet.",
   "setupVoiceEngineHelp": "Die Engine, die auf das Aktivierungswort hört.",
   "setupKioskDefaultsHeading": "Kiosk-Standardwerte",

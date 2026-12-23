@@ -44,7 +44,7 @@
   "deviceSaveFailed": "Diese Einstellung konnte nicht gespeichert werden. Bitte versuche es erneut.",
   "deviceOpenSettingsDevice": "Einstellungen auf dem Gerät öffnen",
   "deviceHardwareButtons": "Hardwaretasten",
-  "deviceHardwareButtonsHeld": "Die Tasten des Geräts erreichen Gesten und Voice Satellite.",
+  "deviceHardwareButtonsHeld": "Die Tasten des Geräts funktionieren mit Gesten und Voice Satellite.",
   "deviceHardwareButtonsMissing": "Die Tasten des Geräts tun nichts, bis der Tastendienst eingeschaltet ist.",
   "deviceHeadlessAdbMicrophone": "Dieses Gerät hat keinen Bildschirm. Über adb erteilen: adb shell pm grant me.jxl.kiosk_satellite android.permission.RECORD_AUDIO",
   "deviceHeadlessAdbNotifications": "Dieses Gerät hat keinen Bildschirm. Über adb erteilen: adb shell pm grant me.jxl.kiosk_satellite android.permission.POST_NOTIFICATIONS",

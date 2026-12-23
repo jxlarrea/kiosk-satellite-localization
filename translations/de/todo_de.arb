@@ -67,7 +67,7 @@
   "recognitionCardTodoFocused": "To-do-Liste hervorgehoben",
   "todoVoiceSection": "To-do-Listen per Sprache",
   "todoVoiceManage": "To-do-Listen mit Voice Satellite verwalten",
-  "todoVoiceHint": "Benötigt den Kiosk Satellite To-do-Blueprint und einen LLM-Konversationsagenten in Home Assistant.",
+  "todoVoiceHint": "Benötigt den To-do-Blueprint von Kiosk Satellite und einen LLM-Konversationsagenten in Home Assistant.",
   "todoOverdue": "Überfällig",
   "todoOpenLabel": "offen",
   "todoAddTo": "Zu {name} hinzufügen",

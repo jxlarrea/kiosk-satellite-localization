@@ -17,7 +17,7 @@
   "haEntityListUnavailable": "Die Entitätenliste ist derzeit nicht verfügbar.",
   "haWatching": "In dieser Ansicht werden {count} Entitäten überwacht.",
   "haNoUpdates": "In der letzten Minute gab es keine Aktualisierungen.",
-  "haFiltered": "{percent}% der Aktualisierungen der letzten Minute wurden gefiltert ({dropped} von {total}).",
+  "haFiltered": "{percent} % der Aktualisierungen der letzten Minute wurden gefiltert ({dropped} von {total}).",
   "haRawUpdates": "Ein Element auf dieser Seite empfängt weiterhin alle Entitätsaktualisierungen, daher bringt die Filterung hier weniger Vorteile.",
   "haAllStates": "Diese Ansicht liest die Zustände aller Entitäten, daher werden deren Aktualisierungen nicht gefiltert.",
   "haUnknownEntities": "Die Entitäten dieser Ansicht können nicht ermittelt werden, daher werden ihre Aktualisierungen nicht gefiltert.",

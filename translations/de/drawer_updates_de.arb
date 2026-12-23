@@ -3,7 +3,7 @@
   "drawerVersion": "Version {version}",
   "drawerUpdateAvailable": "Update verfügbar",
   "drawerUpdateInstall": "Version {version} · Tippen zum Installieren",
-  "drawerUpdateChecking": "Suche nach Updates…",
+  "drawerUpdateChecking": "Suche nach Updates...",
   "drawerUpdateCurrent": "Aktuell",
   "drawerUpdateCurrentHelp": "Du verwendest die neueste Version.",
   "drawerUpdateCheckFailed": "Es konnte nicht nach Updates gesucht werden",

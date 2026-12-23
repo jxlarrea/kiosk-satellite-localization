@@ -1,6 +1,6 @@
 {
   "@@locale": "de",
-  "remoteReconnecting": "Verbindung wird wiederhergestellt…",
+  "remoteReconnecting": "Verbindung wird wiederhergestellt...",
   "remoteConnectionLost": "Die Verbindung zu {name} wurde unterbrochen. Diese Seite wird automatisch fortgesetzt, sobald die Verbindung wiederhergestellt ist.",
   "remoteConnectionLostUnnamed": "Die Verbindung zum Kiosk wurde unterbrochen. Diese Seite wird automatisch fortgesetzt, sobald die Verbindung wiederhergestellt ist.",
   "remoteReloadPage": "Seite neu laden",

@@ -9,7 +9,7 @@
   "dashboardPickerWhole": "Ganzes Dashboard",
   "dashboardPickerBuildsOwn": "Erstellt seine Ansichten selbst",
   "dashboardPickerIngressPage": "Ingress-Seite",
-  "dashboardPickerBuiltInPage": "Home Assistant-Seite",
+  "dashboardPickerBuiltInPage": "Home-Assistant-Seite",
   "dashboardPickerNativeGroup": "Native Dashboards",
   "dashboardPickerHaGroup": "HA-Dashboards",
   "dashboardPickerIngressGroup": "Ingress-Seiten",

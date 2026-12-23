@@ -10,12 +10,12 @@
   "settingCalendarShowTodoDescription": "Fügt dem Kalender die To-do-Listen hinzu.",
   "settingCalendarTodoListsTitle": "Listen",
   "settingCalendarTodoListsDescription": "Die To-do-Listen, die der Kalender anzeigt.",
-  "settingCalendarAllowEditTitle": "Termine hinzufügen und bearbeiten erlauben",
-  "settingCalendarAllowEditDescription": "Fügt dem Kalender Neuer Termin und Editieren hinzu.",
-  "settingCalendarAllowDeleteTitle": "Termine löschen erlauben",
-  "settingCalendarAllowDeleteDescription": "Fügt jedem Termin Löschen hinzu.",
+  "settingCalendarAllowEditTitle": "Hinzufügen und Bearbeiten von Terminen erlauben",
+  "settingCalendarAllowEditDescription": "Fügt dem Kalender „Neuer Termin“ und „Bearbeiten“ hinzu.",
+  "settingCalendarAllowDeleteTitle": "Löschen von Terminen erlauben",
+  "settingCalendarAllowDeleteDescription": "Fügt jedem Termin „Löschen“ hinzu.",
   "settingCalendarIdleCloseMinutesTitle": "Bei Inaktivität schließen",
-  "settingIdleCloseCompassDescription": "Kehrt nach dieser Zeit ohne Berührung zum Dashboard zurück. Im Compass-Layout gilt stattdessen Zur Mitte zurückkehren.",
+  "settingIdleCloseCompassDescription": "Kehrt nach dieser Zeit ohne Berührung zum Dashboard zurück. Im Compass-Layout gilt stattdessen „Zur Mitte zurückkehren“.",
   "settingKioskAllowCalendarTitle": "Kalender",
   "settingKioskAllowCalendarDescription": "Den Familienkalender über das Kiosk-Menü öffnen.",
   "calendarWeekStartLocale": "Wie die Sprache",
@@ -29,5 +29,5 @@
   "settingsMenuCalendarSummary": "Familienkalender aus Home Assistant",
   "fleetTheCalendarsHiddenWithTheirChips": "die mit ihren Chips ausgeblendeten Kalender",
   "settingCalendarFaceFocusTitle": "Person am Kiosk hervorheben",
-  "settingCalendarFaceFocusDescription": "Umrandet den Chip der Person am Kiosk, stellt ihre Spalte in Tag an den Anfang und wählt ihren Kalender für neue Termine."
+  "settingCalendarFaceFocusDescription": "Umrandet den Chip der Person am Kiosk, stellt ihre Spalte in der Tagesansicht an den Anfang und wählt ihren Kalender für neue Termine."
 }

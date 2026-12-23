@@ -16,5 +16,5 @@
   "intercomNotSet": "Nicht eingerichtet",
   "intercomOpen": "Öffnen",
   "settingIntercomTlsTitle": "Kommunikation verschlüsseln",
-  "settingIntercomTlsDescription": "Verschlüsselt Gegensprechanrufe zwischen Kiosken mit TLS. Diese Option muss auf allen Kiosken im Anruf aktiviert sein."
+  "settingIntercomTlsDescription": "Verschlüsselt Intercom-Anrufe zwischen Kiosken mit TLS. Diese Option muss auf allen Kiosken im Anruf aktiviert sein."
 }

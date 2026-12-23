@@ -1,8 +1,8 @@
 {
   "@@locale": "de",
-  "voiceNoticeError": "Voice Satellite-Fehler",
-  "voiceNoticeWarning": "Voice Satellite-Warnung",
-  "voiceNoticeNotice": "Voice Satellite-Hinweis",
+  "voiceNoticeError": "Voice-Satellite-Fehler",
+  "voiceNoticeWarning": "Voice-Satellite-Warnung",
+  "voiceNoticeNotice": "Voice-Satellite-Hinweis",
   "voiceNoticeTts": "Sprachausgabe",
   "voiceNoticeAssistPipeline": "Assist-Pipeline",
   "voiceNoticePipeline": "Pipeline „{name}“",

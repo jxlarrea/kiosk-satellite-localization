@@ -70,7 +70,7 @@
   "settingLedAlarmsBrightnessDescription": "Wie hell die Leuchten dafür leuchten.",
   "settingLedAlarmsLightColorTitle": "Farbe",
   "settingLedAlarmsLightColorDescription": "Die Farbe der Leuchten dafür.",
-  "settingLedIntercomEnabledTitle": "Gegensprechanlage anzeigen",
+  "settingLedIntercomEnabledTitle": "Intercom-Anrufe anzeigen",
   "settingLedIntercomEnabledDescription": "Pulsiert, während ein Anruf klingelt, und kreist, solange er läuft.",
   "settingLedIntercomBrightnessTitle": "Helligkeit",
   "settingLedIntercomBrightnessDescription": "Wie hell die Leuchten dafür leuchten.",

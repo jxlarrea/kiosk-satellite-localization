@@ -32,7 +32,7 @@
   "voiceWake2HelpNative": "Ein zweites Aktivierungswort, beantwortet von Assistent 2.",
   "voiceCustomModels": "Eigene Modelle",
   "voiceCustomNone": "Noch keine eigenen Modelle.",
-  "voiceCustomManaged": "Der Flottenleiter verwaltet die eigenen Modelle auf diesem Kiosk.",
+  "voiceCustomManaged": "Der Leiter der Flotte verwaltet die eigenen Modelle auf diesem Kiosk.",
   "voiceCustomAdd": "Modelle hinzufügen",
   "voiceCustomAddHelp": "Wähle die Dateien eines oder mehrerer Modelle. Sie erscheinen oben unter Aktivierungswort 1 und 2.",
   "voiceCustomDocs": "So fügst du eigene Modelle hinzu",

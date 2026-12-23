@@ -10,6 +10,6 @@
   "launcherBatteryRemote": "Android kann die Anwendung pausieren, während die andere App geöffnet ist. Wenn der Timer pausiert wird, kehrt der Kiosk nicht zurück. Der Dialog zum Erteilen der Berechtigung wird auf dem Tablet angezeigt.",
   "launcherNotificationAccessHeld": "Der Kiosk kehrt nicht zurück, solange eine andere App Video oder Musik abspielt.",
   "launcherNotificationAccessMissing": "Ohne diese Berechtigung erkennt der Kiosk nicht, ob Video oder Musik läuft, und kehrt trotzdem zurück.",
-  "launcherNotificationAccessRemote": "Ohne diese Berechtigung erkennt der Kiosk nicht, ob Video oder Musik läuft, und kehrt trotzdem zurück. Der Bildschirm zum Erteilen der Berechtigung wird auf dem Tablet angezeigt.",
+  "launcherNotificationAccessRemote": "Ohne diese Berechtigung erkennt der Kiosk nicht, ob Video oder Musik läuft, und kehrt trotzdem zurück. Die Seite zum Erteilen der Berechtigung wird auf dem Tablet angezeigt.",
   "launcherReturnPermissionsSearch": "Was „Automatisch zurückkehren“ und „Zurück-Schaltfläche anzeigen“ benötigen."
 }

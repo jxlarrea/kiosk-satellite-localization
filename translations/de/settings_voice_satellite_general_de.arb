@@ -29,7 +29,7 @@
   "voiceStatusEsphomeOff": "Der ESPHome-Server ist aus.",
   "voiceStatusNotAdded": "Dieser Kiosk ist noch nicht zu Home Assistant hinzugefügt.",
   "voiceStatusMuted": "Das Mikrofon ist stummgeschaltet.",
-  "voiceStatusNotListening": "Das Aktivierungswort hört nicht zu.",
+  "voiceStatusNotListening": "Es wird nicht auf das Aktivierungswort gehört.",
   "voiceStatusListening": "Wartet auf das Aktivierungswort.",
   "voiceWordNotAdded": "Nicht hinzugefügt",
   "voiceWordMuted": "Stumm",

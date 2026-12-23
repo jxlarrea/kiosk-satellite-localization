@@ -11,7 +11,7 @@
   "settingAlarmsToneTitle": "Weckton",
   "settingAlarmsToneDescription": "Wird mit der Weckerlautstärke abgespielt.",
   "settingAlarmsSnoozeMinutesTitle": "Schlummerdauer",
-  "settingAlarmsSnoozeMinutesDescription": "Wie lange Schlummern einen Wecker aufschiebt.",
+  "settingAlarmsSnoozeMinutesDescription": "Wie lange „Schlummern“ einen Wecker aufschiebt.",
   "settingAlarmsStopWordTitle": "Aktion beim Stoppwort",
   "settingAlarmsStopWordDescription": "Was bei einem klingelnden Wecker passiert, wenn du „stop“ sagst. „Unterbrechung per Stoppwort“ muss eingeschaltet sein.",
   "settingAlarmsSilenceAfterMinutesTitle": "Stumm nach",
@@ -45,5 +45,5 @@
   "settingAlarmsMusicTitle": "Weckmusik",
   "settingAlarmsMusicDescription": "Spielt statt des Wecktons. Kann die Musik nicht abgespielt werden, ertönt der Weckton.",
   "settingAlarmsKeepMusicTitle": "Weckmusik nach Stopp weiter abspielen",
-  "settingAlarmsKeepMusicDescription": "Lässt die Weckmusik beim Stoppen weiterlaufen. Schlummern und Stumm nach beenden sie weiterhin."
+  "settingAlarmsKeepMusicDescription": "Lässt die Weckmusik beim Stoppen weiterlaufen. „Schlummern“ und „Stumm nach“ beenden sie weiterhin."
 }

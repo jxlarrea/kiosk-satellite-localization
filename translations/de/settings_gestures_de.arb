@@ -1,7 +1,7 @@
 {
   "@@locale": "de",
   "settingClapStrictnessTitle": "Klatscherkennung",
-  "settingClapDetectionDescription": "Der strikte Modus erfordert lautere und gleichmäßiger verteilte Klatscher. Großer Raum gibt Klatschern in einem halligen Raum Zeit zum Ausklingen.",
+  "settingClapDetectionDescription": "Der strikte Modus erfordert lautere und gleichmäßiger verteilte Klatscher. „Großer Raum“ gibt Klatschern in einem halligen Raum Zeit zum Ausklingen.",
   "gestureStrictnessStandard": "Standard",
   "gestureStrictnessStrict": "Strikt",
   "gestureStrictnessLargeRoom": "Großer Raum",
@@ -24,7 +24,7 @@
   "gestureHoldSeconds": "{seconds} s",
   "gestureGroundControlVisionMatch": "Ground Control Vision Match",
   "settingGesturesFaceWhoTitle": "Fingergesten für",
-  "settingGesturesFaceWhoDescription": "Mit Ausgewählte Personen laufen „Finger zeigen“-Gesten nur, solange eine der unten ausgewählten Personen am Kiosk erkannt wird.",
+  "settingGesturesFaceWhoDescription": "Mit „Ausgewählte Personen“ laufen „Finger zeigen“-Gesten nur, solange eine der unten ausgewählten Personen am Kiosk erkannt wird.",
   "gesturesFaceWhoOptionAnyone": "Alle",
   "gesturesFaceWhoOptionPeople": "Ausgewählte Personen",
   "settingGesturesFacePeopleTitle": "Personen",

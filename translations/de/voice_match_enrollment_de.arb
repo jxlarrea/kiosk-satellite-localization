@@ -1,11 +1,11 @@
 {
   "@@locale": "de",
   "voiceMatchEnrollTitle": "{name} wird eingelernt",
-  "voiceMatchEnrollStarting": "Wird vorbereitet…",
+  "voiceMatchEnrollStarting": "Wird vorbereitet...",
   "voiceMatchEnrollReading": "Lies das laut vor",
   "voiceMatchEnrollSeconds": "{seconds} von {target} s",
   "voiceMatchEnrollOtherVoice": "Eine andere Stimme spricht. Dieser Teil wird weggelassen.",
-  "voiceMatchEnrollSaving": "Wird gespeichert…",
+  "voiceMatchEnrollSaving": "Wird gespeichert...",
   "voiceMatchEnrollStop": "Stopp",
   "voiceMatchEnrollTipWalk": "Geh langsam durch den Raum",
   "voiceMatchEnrollTipTurn": "Dreh dich ab und zu vom Kiosk weg",

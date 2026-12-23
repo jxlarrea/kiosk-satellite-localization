@@ -29,7 +29,7 @@
   "kioskGestureNone": "Deaktiviert (nur Fernverwaltung)",
   "kioskGroundControlVisionMatch": "Ground Control Vision Match",
   "settingKioskFaceSkipPinTitle": "PIN überspringen für",
-  "settingKioskFaceSkipPinDescription": "Mit Ausgewählte Personen öffnet sich das Menü nach der Exit-Geste ohne PIN, solange eine der unten ausgewählten Personen am Kiosk erkannt wird.",
+  "settingKioskFaceSkipPinDescription": "Mit „Ausgewählte Personen“ öffnet sich das Menü nach der Exit-Geste ohne PIN, solange eine der unten ausgewählten Personen am Kiosk erkannt wird.",
   "kioskFaceSkipPinNobody": "Niemand",
   "kioskFaceSkipPinPeople": "Ausgewählte Personen",
   "settingKioskFacePeopleTitle": "Personen",

@@ -1,6 +1,6 @@
 {
   "@@locale": "de",
-  "androidServiceChannelHelp": "Wird angezeigt, während der Kiosk Satellite-Dienst die Anwendung aktiv hält, wenn der Bildschirm ausgeschaltet ist oder sich die Anwendung hinter einer anderen Anwendung befindet.",
+  "androidServiceChannelHelp": "Wird angezeigt, während der Kiosk-Satellite-Dienst die Anwendung aktiv hält, wenn der Bildschirm ausgeschaltet ist oder sich die Anwendung hinter einer anderen Anwendung befindet.",
   "androidServiceListening": "wartet auf ein Aktivierungswort",
   "androidServiceRtspAudio": "RTSP-Mikrofon-Audio aktiviert",
   "androidServiceEsphome": "wartet auf Verbindungen von ESPHome",

@@ -1,7 +1,7 @@
 {
   "@@locale": "de",
-  "screensaverOverlayWeatherEntity": "Wetter-Entität",
-  "screensaverOverlayWeatherRequired": "Bitte eine Wetter-Entität auswählen.",
+  "screensaverOverlayWeatherEntity": "Wetterentität",
+  "screensaverOverlayWeatherRequired": "Bitte eine Wetterentität auswählen.",
   "screensaverOverlayLocationName": "Standortname",
   "screensaverOverlayLocationHelp": "Leer lassen, um die Standortzeile auszublenden.",
   "screensaverOverlayLocation": "Standort",

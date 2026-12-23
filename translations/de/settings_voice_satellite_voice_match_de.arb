@@ -8,7 +8,7 @@
   "voiceMatchOptionAnyone": "Alle",
   "voiceMatchOptionQuiet": "Still bleiben",
   "voiceMatchOptionChime": "Fehlerton abspielen",
-  "voiceMatchConnecting": "Verbinde",
+  "voiceMatchConnecting": "Verbindet",
   "voiceMatchSearching": "Suche läuft",
   "voiceMatchNotReachable": "Nicht erreichbar",
   "voiceMatchSignInRefused": "Anmeldung abgelehnt",
@@ -19,8 +19,8 @@
   "settingVoiceMatchAllowEnrollTitle": "Einlernen hier erlauben",
   "voiceMatchAppHint": "Personen, Einlernen, Sitzungen und Einstellungen.",
   "voiceMatchOpen": "Öffnen",
-  "settingVoiceMatchAllowEnrollDescriptionGroundControl": "Erlaubt der Ground Control App, die Stimme einer Person mit dem Mikrofon dieses Kiosks aufzunehmen. Der Kiosk zeigt den Text zum Vorlesen oder der Lichtring zeigt den Fortschritt.",
-  "settingVoiceMatchPolicyDescriptionChosen": "Mit Ausgewählte Personen werden der Fernseher, Gäste und alle anderen ignoriert.",
+  "settingVoiceMatchAllowEnrollDescriptionGroundControl": "Erlaubt der Ground-Control-App, die Stimme einer Person mit dem Mikrofon dieses Kiosks aufzunehmen. Der Kiosk zeigt den Text zum Vorlesen oder der Lichtring zeigt den Fortschritt.",
+  "settingVoiceMatchPolicyDescriptionChosen": "Mit „Ausgewählte Personen“ werden der Fernseher, Gäste und alle anderen ignoriert.",
   "voiceMatchOptionPeople": "Ausgewählte Personen",
   "settingVoiceMatchPeopleTitle": "Personen",
   "settingVoiceMatchPeopleDescription": "Wem dieser Kiosk antwortet. Ist niemand ausgewählt, antwortet er allen eingelernten Personen.",
@@ -35,7 +35,7 @@
   "settingVoiceMatchTrimmingTitle": "Trimming aktivieren",
   "settingVoiceMatchTrimmingDescription": "Andere Stimmen, etwa ein Fernseher oder andere Personen, werden zwischen den Wörtern der Person, die das Aktivierungswort gesagt hat, herausgeschnitten, und der Befehl endet, wenn sie aufhört zu sprechen.",
   "settingVoiceMatchWakeWordAlignerTitle": "Wake Word Aligner aktivieren",
-  "settingVoiceMatchWakeWordAlignerDescription": "Das Ende des Aktivierungsworts, etwa das \"xa\" von \"Alexa\", wird aus dem Befehl weggelassen. Benötigt Wake Word Aligner in Ground Control.",
+  "settingVoiceMatchWakeWordAlignerDescription": "Das Ende des Aktivierungsworts, etwa das „xa“ von „Alexa“, wird aus dem Befehl weggelassen. Dafür muss Wake Word Aligner in Ground Control eingeschaltet sein.",
   "settingVoiceMatchIsolationTitle": "Isolation aktivieren",
-  "settingVoiceMatchIsolationDescription": "Andere Stimmen, die über die Wörter der Person sprechen, die das Aktivierungswort gesagt hat, werden ebenfalls entfernt. Der Befehl wartet darauf, sobald sie aufhört zu sprechen. Benötigt Isolation in Ground Control."
+  "settingVoiceMatchIsolationDescription": "Andere Stimmen, die über die Wörter der Person sprechen, die das Aktivierungswort gesagt hat, werden ebenfalls entfernt. Der Befehl wartet darauf, sobald sie aufhört zu sprechen. Dafür muss Isolation in Ground Control eingeschaltet sein."
 }
