@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add editing text and number helpers on native dashboards in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: the Text input feature, Show edit icon, Edit value and what the dialog says about the value it takes (kiosk-satellite issue #2097).
+
 - Add Timer paused and Timer ringing, two choices of the Kiosk state condition of native dashboards, in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese (kiosk-satellite issue #2096).
 
 - Add Stack bars on the Mini graph card of native dashboards in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese.
