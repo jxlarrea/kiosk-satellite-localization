@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add bar charts on the Mini graph card of native dashboards in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: Graph type with its Line and Bars choices, Time per bar, 1 day, Each bar shows and Bar color. The card's hint names both kinds of graph now and the old hint is removed from every language.
+
 - Record the review of 21 Spanish strings of the Linen skin and its settings, which the app showed in English until now.
 
 - Add gradient backgrounds of native dashboards in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian and Vietnamese: the Gradient choice, the names of the ready-made gradients, the controls of a custom one and the code editor's problem for a gradient that cannot be read (kiosk-satellite issue #2093). Replace the description of the Background setting with one that names gradients.
