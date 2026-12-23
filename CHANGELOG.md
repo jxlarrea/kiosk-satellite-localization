@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Record 11 Slovenian wording refinements by vednolacni from PR #27: the screensaver refusal when another app is in front, the Stop word action hint of alarms, Timer paused, the gradient error, Stack bars and the shaded range of the Mini graph card, Show edit icon and the two speaker descriptions of the voice overlay. They are recorded as owner reviews because main had changed one of the PR's files before the merge, so the merged file no longer matched the accepted snapshot. vednolacni's acceptance record for PR #27 stays on contributor-records.
+
 - Add the explanation under the Ground Control status Waiting for Home Assistant in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian, Vietnamese and Slovenian (Ground Control issue #49).
 
 - Add the choices of the Swipe card setting Page dots, Below the cards and In the heading, and the note for a card with no free heading above it, in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian, Vietnamese and Slovenian (kiosk-satellite issue #2110).
