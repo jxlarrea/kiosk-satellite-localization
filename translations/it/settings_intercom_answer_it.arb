@@ -8,7 +8,7 @@
   "settingIntercomAlwaysRingForDescription": "Le chiamate di questi chiamanti squillano invece di ricevere una risposta automatica.",
   "intercomCallersNone": "Nessun chiamante scelto",
   "intercomCallersNotKiosks": "Chiamanti che non sono kiosk",
-  "intercomCallersNotKiosksHint": "Videocitofoni e altri dispositivi non presenti nell'elenco Kiosk",
+  "intercomCallersNotKiosksHint": "Ad esempio un videocitofono",
   "settingIntercomRingSecondsTitle": "Durata dello squillo",
   "settingIntercomRingSecondsDescription": "Per quanto tempo squilla una chiamata prima di essere considerata persa.",
   "settingIntercomRingSoundTitle": "Suoneria",

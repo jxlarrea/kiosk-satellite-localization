@@ -104,10 +104,10 @@
       ]
     }
   },
-  "intercomCallersNotKiosksHint": "Door phones and other devices missing from the Kiosks list",
+  "intercomCallersNotKiosksHint": "Such as a door phone",
   "@intercomCallersNotKiosksHint": {
     "context": "Settings > Intercom > Answer > Always ring for",
-    "description": "Second line of the choice Callers that are not kiosks. Kiosks is the name of a list on the Intercom page.",
+    "description": "Second line of the choice Callers that are not kiosks. Keep it short: the row cuts a long line off.",
     "x-locations": {
       "device": [
         "Settings > Intercom > Answer > Always ring for"

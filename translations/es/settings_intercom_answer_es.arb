@@ -8,7 +8,7 @@
   "settingIntercomAlwaysRingForDescription": "Las llamadas de estos contactos suenan en lugar de contestarse automáticamente.",
   "intercomCallersNone": "Ningún contacto elegido",
   "intercomCallersNotKiosks": "Llamadas que no vienen de un kiosko",
-  "intercomCallersNotKiosksHint": "Porteros automáticos y otros dispositivos que no están en la lista Kioskos",
+  "intercomCallersNotKiosksHint": "Por ejemplo, un portero automático",
   "settingIntercomRingSecondsTitle": "Duración del timbre",
   "settingIntercomRingSecondsDescription": "Cuánto tiempo suena una llamada antes de marcarla como perdida.",
   "settingIntercomRingSoundTitle": "Sonido del timbre",

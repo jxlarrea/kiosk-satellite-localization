@@ -8,7 +8,7 @@
   "settingIntercomAlwaysRingForDescription": "Az ezektől a hívóktól érkező hívások csengenek, és nem fogadja őket automatikusan a kioszk.",
   "intercomCallersNone": "Nincs kiválasztott hívó",
   "intercomCallersNotKiosks": "Nem kioszk hívók",
-  "intercomCallersNotKiosksHint": "Kaputelefonok és más eszközök, amelyek nincsenek a Kioszkok listán",
+  "intercomCallersNotKiosksHint": "Például egy kaputelefon",
   "settingIntercomRingSecondsTitle": "Csengés időtartama",
   "settingIntercomRingSecondsDescription": "Mennyi ideig cseng egy hívás, mielőtt nem fogadottnak számít.",
   "settingIntercomRingSoundTitle": "Csengőhang",

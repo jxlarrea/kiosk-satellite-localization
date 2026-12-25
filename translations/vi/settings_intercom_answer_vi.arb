@@ -8,7 +8,7 @@
   "settingIntercomAlwaysRingForDescription": "Cuộc gọi từ những người gọi này sẽ đổ chuông thay vì được trả lời tự động.",
   "intercomCallersNone": "Chưa chọn người gọi nào",
   "intercomCallersNotKiosks": "Người gọi không phải là kiosk",
-  "intercomCallersNotKiosksHint": "Chuông cửa có đàm thoại và các thiết bị khác không có trong danh sách Kiosk",
+  "intercomCallersNotKiosksHint": "Chẳng hạn chuông cửa có đàm thoại",
   "settingIntercomRingSecondsTitle": "Đổ chuông trong",
   "settingIntercomRingSecondsDescription": "Thời gian cuộc gọi đổ chuông trước khi tính là cuộc gọi nhỡ.",
   "settingIntercomRingSoundTitle": "Âm thanh chuông",

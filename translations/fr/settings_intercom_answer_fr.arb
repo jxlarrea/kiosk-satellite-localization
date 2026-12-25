@@ -8,7 +8,7 @@
   "settingIntercomAlwaysRingForDescription": "Les appels de ces appelants sonnent au lieu d'être pris automatiquement.",
   "intercomCallersNone": "Aucun appelant choisi",
   "intercomCallersNotKiosks": "Appelants qui ne sont pas des kiosques",
-  "intercomCallersNotKiosksHint": "Interphones et autres appareils absents de la liste Kiosques",
+  "intercomCallersNotKiosksHint": "Par exemple un interphone",
   "settingIntercomRingSecondsTitle": "Sonner pendant",
   "settingIntercomRingSecondsDescription": "Durée de sonnerie d'un appel avant qu'il ne soit considéré comme manqué.",
   "settingIntercomRingSoundTitle": "Sonnerie",

@@ -8,7 +8,7 @@
   "settingIntercomAlwaysRingForDescription": "Połączenia od tych rozmówców dzwonią, zamiast być odbierane automatycznie.",
   "intercomCallersNone": "Nie wybrano rozmówców",
   "intercomCallersNotKiosks": "Rozmówcy, którzy nie są kioskami",
-  "intercomCallersNotKiosksHint": "Domofony i inne urządzenia spoza listy Kioski",
+  "intercomCallersNotKiosksHint": "Na przykład domofon",
   "settingIntercomRingSecondsTitle": "Czas dzwonienia",
   "settingIntercomRingSecondsDescription": "Jak długo połączenie dzwoni, zanim zostanie uznane za nieodebrane.",
   "settingIntercomRingSoundTitle": "Dźwięk dzwonka",

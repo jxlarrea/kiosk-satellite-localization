@@ -8,7 +8,7 @@
   "settingIntercomAlwaysRingForDescription": "Klici teh klicateljev zvonijo in se ne sprejmejo samodejno.",
   "intercomCallersNone": "Ni izbranih klicateljev",
   "intercomCallersNotKiosks": "Klicatelji, ki niso kioski",
-  "intercomCallersNotKiosksHint": "Domofoni in druge naprave, ki jih ni na seznamu Kioski",
+  "intercomCallersNotKiosksHint": "Npr. domofon",
   "settingIntercomRingSecondsTitle": "Zvoni",
   "settingIntercomRingSecondsDescription": "Kako dolgo klic zvoni, preden velja za zgrešenega.",
   "settingIntercomRingSoundTitle": "Zvok zvonjenja",

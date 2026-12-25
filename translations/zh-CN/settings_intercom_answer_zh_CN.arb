@@ -8,7 +8,7 @@
   "settingIntercomAlwaysRingForDescription": "来自这些呼叫方的呼叫会响铃，而不会自动接听。",
   "intercomCallersNone": "未选择呼叫方",
   "intercomCallersNotKiosks": "非 Kiosk 设备的呼叫方",
-  "intercomCallersNotKiosksHint": "门禁对讲机和其他不在“Kiosk 设备”列表中的设备",
+  "intercomCallersNotKiosksHint": "例如门禁对讲机",
   "settingIntercomRingSecondsTitle": "响铃时长",
   "settingIntercomRingSecondsDescription": "来电响铃多久后记为未接。",
   "settingIntercomRingSoundTitle": "来电铃声",
