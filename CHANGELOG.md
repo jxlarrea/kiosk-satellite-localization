@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the Loop views setting of Navigation in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian, Vietnamese and Slovenian (kiosk-satellite issue #2253).
+
 - Add the week number and the side panel of the Calendar Week view in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian, Vietnamese and Slovenian (kiosk-satellite issue #2252).
 
 - Update the Microphone settings description for Noise suppression to recommend leaving it off for speech recognition accuracy in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian, Vietnamese and Slovenian.
