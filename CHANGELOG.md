@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the Per kiosk switch of native dashboard entities in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian, Vietnamese and Slovenian (kiosk-satellite discussion #2262).
+
 - Add the notice and permission texts of plugins that show overlays over other apps in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian, Vietnamese and Slovenian (kiosk-satellite-plugins issue #129).
 
 - Add the Loop views setting of Navigation in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian, Vietnamese and Slovenian (kiosk-satellite issue #2253).
