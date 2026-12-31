@@ -4,6 +4,8 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Update the Stop word action and Fine-tune stop word sensitivity descriptions to say the stop word instead of "stop" in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian, Vietnamese and Slovenian (kiosk-satellite issue #2264).
+
 - Update the Stop word interruption description to name the stop phrase of each wake word engine in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian, Vietnamese and Slovenian (kiosk-satellite issue #2264).
 
 - Add the Per kiosk switch of native dashboard entities in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian, Vietnamese and Slovenian (kiosk-satellite discussion #2262).
