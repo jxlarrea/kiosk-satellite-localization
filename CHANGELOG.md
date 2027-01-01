@@ -4,6 +4,7 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Add the submission of KS-Wake recordings of Wake word diagnostics and its terms in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian, Vietnamese and Slovenian.
 - Add the KS-Wake custom model validation message and include .kswake in the wake word model extensions in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian, Vietnamese and Slovenian.
 - Add the Hide lyrics on radio stations setting of Media Player > Lyrics in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian, Vietnamese and Slovenian (kiosk-satellite discussion #2277).
 - Add the Show volume control settings of Now Playing and the Music Library in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian, Vietnamese and Slovenian (kiosk-satellite issue #2275).
