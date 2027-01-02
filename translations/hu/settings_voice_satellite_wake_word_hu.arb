@@ -26,7 +26,7 @@
   "voiceDiagnosticsActivations": "Aktiválások",
   "voiceDiagnosticsNoNearMisses": "Még nincsenek rögzített közeli tévesztések.",
   "voiceProgramTitle": "KS-Wake fejlesztési program",
-  "voiceProgramPitch": "A téves aktiválások és a közeli találatok segítenek pontosabbá tenni a KS-Wake-et. Csatlakozz, hogy beküldhesd az ezen a kioszkon rögzítetteket. Csak KS-Wake ébresztőszavak küldhetők be. A beküldés névtelen, és csak azokat az ébresztőszó-felvételeket küldi el, amelyeket te magad választasz ki.",
+  "voiceProgramPitch": "Segíts a KS-Wake fejlesztésében téves aktiválások és közeli találatok felvételeinek beküldésével. A beküldés névtelen, és csak azokat az ébresztőszó-felvételeket küldi el, amelyeket te magad választasz ki. Csak KS-Wake ébresztőszavakhoz érhető el.",
   "voiceProgramJoin": "Csatlakozás",
   "voiceProgramJoined": "Részt veszel",
   "voiceProgramHowTo": "Köszönjük a részvételt. Egy KS-Wake felvétel beküldéséhez koppints mellette erre: {icon}.",

@@ -26,7 +26,7 @@
   "voiceDiagnosticsActivations": "Activaciones",
   "voiceDiagnosticsNoNearMisses": "Aún no se han grabado casi detecciones.",
   "voiceProgramTitle": "Programa de mejora de KS-Wake",
-  "voiceProgramPitch": "Los falsos positivos y las casi detecciones ayudan a que KS-Wake sea más preciso. Únete para enviar los de este kiosco. Solo se pueden enviar palabras de activación de KS-Wake. Los envíos son anónimos y solo se envían las grabaciones de la palabra de activación que elijas manualmente.",
+  "voiceProgramPitch": "Ayuda a mejorar KS-Wake enviando grabaciones de falsos positivos y casi detecciones. Los envíos son anónimos y solo se envían las grabaciones de la palabra de activación que elijas manualmente. Disponible solo para palabras de activación de KS-Wake.",
   "voiceProgramJoin": "Unirse",
   "voiceProgramJoined": "Participando",
   "voiceProgramHowTo": "Gracias por participar. Pulsa {icon} junto a una grabación de KS-Wake para enviarla.",

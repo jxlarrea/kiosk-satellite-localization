@@ -26,7 +26,7 @@
   "voiceDiagnosticsActivations": "Aktivierungen",
   "voiceDiagnosticsNoNearMisses": "Noch keine Beinahe-Erkennungen aufgezeichnet.",
   "voiceProgramTitle": "KS-Wake-Verbesserungsprogramm",
-  "voiceProgramPitch": "Fehlaktivierungen und Beinahe-Erkennungen helfen, KS-Wake genauer zu machen. Mach mit und sende die von diesem Kiosk ein. Nur KS-Wake-Aktivierungswörter können eingesendet werden. Einsendungen sind anonym und es werden nur die Aktivierungswort-Aufnahmen gesendet, die du selbst auswählst.",
+  "voiceProgramPitch": "Hilf mit, KS-Wake zu verbessern, und sende Aufnahmen von Fehlaktivierungen und Beinahe-Erkennungen ein. Einsendungen sind anonym und es werden nur die Aktivierungswort-Aufnahmen gesendet, die du selbst auswählst. Nur für KS-Wake-Aktivierungswörter verfügbar.",
   "voiceProgramJoin": "Mitmachen",
   "voiceProgramJoined": "Dabei",
   "voiceProgramHowTo": "Danke fürs Mitmachen. Tippe neben einer KS-Wake-Aufnahme auf {icon}, um sie einzusenden.",

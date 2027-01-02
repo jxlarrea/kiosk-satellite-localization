@@ -26,7 +26,7 @@
   "voiceDiagnosticsActivations": "Aktywacje",
   "voiceDiagnosticsNoNearMisses": "Nie zarejestrowano jeszcze bliskich trafień.",
   "voiceProgramTitle": "Program ulepszania KS-Wake",
-  "voiceProgramPitch": "Fałszywe aktywacje i bliskie trafienia pomagają zwiększać dokładność KS-Wake. Dołącz, aby przesyłać te z tego kiosku. Można przesyłać tylko słowa wybudzające KS-Wake. Przesyłanie jest anonimowe i wysyłane są tylko nagrania słowa wybudzającego, które wybierzesz ręcznie.",
+  "voiceProgramPitch": "Pomóż ulepszać KS-Wake, przesyłając nagrania fałszywych aktywacji i bliskich trafień. Przesyłanie jest anonimowe i wysyłane są tylko nagrania słowa wybudzającego, które wybierzesz ręcznie. Dostępne tylko dla słów wybudzających KS-Wake.",
   "voiceProgramJoin": "Dołącz",
   "voiceProgramJoined": "Bierzesz udział",
   "voiceProgramHowTo": "Dziękujemy za udział. Naciśnij {icon} obok nagrania KS-Wake, aby je przesłać.",

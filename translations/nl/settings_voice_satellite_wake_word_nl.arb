@@ -26,7 +26,7 @@
   "voiceDiagnosticsActivations": "Activeringen",
   "voiceDiagnosticsNoNearMisses": "Er zijn nog geen bijna-herkenningen opgenomen.",
   "voiceProgramTitle": "KS-Wake-verbeterprogramma",
-  "voiceProgramPitch": "Valse activeringen en bijna-herkenningen helpen om KS-Wake nauwkeuriger te maken. Doe mee om die van deze kiosk in te sturen. Alleen KS-Wake-wekwoorden kunnen worden ingestuurd. Inzendingen zijn anoniem en alleen de wekwoordopnamen die je handmatig kiest worden verstuurd.",
+  "voiceProgramPitch": "Help KS-Wake te verbeteren door opnamen van valse activeringen en bijna-herkenningen in te sturen. Inzendingen zijn anoniem en alleen de wekwoordopnamen die je handmatig kiest worden verstuurd. Alleen beschikbaar voor KS-Wake-wekwoorden.",
   "voiceProgramJoin": "Meedoen",
   "voiceProgramJoined": "Je doet mee",
   "voiceProgramHowTo": "Bedankt voor het meedoen. Druk op {icon} naast een KS-Wake-opname om deze in te sturen.",

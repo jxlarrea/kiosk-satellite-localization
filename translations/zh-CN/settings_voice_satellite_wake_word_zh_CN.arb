@@ -26,7 +26,7 @@
   "voiceDiagnosticsActivations": "触发记录",
   "voiceDiagnosticsNoNearMisses": "尚无疑似唤醒记录。",
   "voiceProgramTitle": "KS-Wake 改进计划",
-  "voiceProgramPitch": "误唤醒和疑似唤醒录音有助于提高 KS-Wake 的准确度。加入后即可提交此信息亭的录音。只能提交 KS-Wake 唤醒词。提交是匿名的，只会发送您手动选择的唤醒词录音。",
+  "voiceProgramPitch": "提交误唤醒和疑似唤醒的录音，帮助改进 KS-Wake。提交是匿名的，只会发送您手动选择的唤醒词录音。仅适用于 KS-Wake 唤醒词。",
   "voiceProgramJoin": "加入",
   "voiceProgramJoined": "已加入",
   "voiceProgramHowTo": "感谢您的参与。点按 KS-Wake 录音旁的 {icon} 即可提交。",

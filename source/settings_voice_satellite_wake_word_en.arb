@@ -343,7 +343,7 @@
       ]
     }
   },
-  "voiceProgramPitch": "False positives and near misses help make KS-Wake more accurate. Join to submit the ones from this kiosk. Only KS-Wake wake words can be submitted. Submissions are anonymous and only the wake word recordings you manually choose are sent.",
+  "voiceProgramPitch": "Help improve KS-Wake by submitting recordings of false positives and near misses. Submissions are anonymous and only the wake word recordings you manually choose are sent. Available for KS-Wake wake words only.",
   "@voiceProgramPitch": {
     "context": "Settings > Voice Satellite > Wake word diagnostics",
     "description": "Translate the visible label or help. Keep model names and technical identifiers unchanged.",
