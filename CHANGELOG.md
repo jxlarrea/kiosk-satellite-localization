@@ -4,6 +4,7 @@ Notable changes to Kiosk Satellite Localization are listed below, newest first. 
 
 ## History
 
+- Update the description and the submit hint of the KS-Wake Improvement Program in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian, Vietnamese and Slovenian.
 - Add the KS-Wake Improvement Program of Wake word diagnostics in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian, Vietnamese and Slovenian. Remove the submission hint and the first terms from every language. The app no longer shows them.
 - Add the submission of KS-Wake recordings of Wake word diagnostics and its terms in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian, Vietnamese and Slovenian.
 - Add the KS-Wake custom model validation message and include .kswake in the wake word model extensions in Spanish, German, French, Hungarian, Ukrainian, Dutch, Simplified Chinese, Russian, Polish, Italian, Vietnamese and Slovenian.
