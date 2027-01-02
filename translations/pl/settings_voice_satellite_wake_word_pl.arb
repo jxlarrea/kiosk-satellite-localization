@@ -37,7 +37,7 @@
   "voiceProgramAgreeTitle": "Dołącz do programu ulepszania KS-Wake",
   "voiceProgramAgreeIntro": "Przesłane nagrania trafiają do autora Kiosk Satellite. Zanim dołączysz, przeczytaj, jak są wykorzystywane.",
   "voiceProgramSentText": "Tylko nagrania, które prześlesz. Każde trwa 3 sekundy i zawiera wszystko, co usłyszał mikrofon, w tym głosy. Razem z nim wysyłane są słowo wybudzające, jego wyniki, ustawienia mikrofonu, model urządzenia, wersja aplikacji i Twój język.",
-  "voiceProgramLeaveNote": "Możesz zrezygnować w każdej chwili. Przesłane już nagrania pozostają zachowane.",
+  "voiceProgramLeaveNote": "Dołączenie włącza diagnostykę słowa wybudzającego. Możesz zrezygnować w każdej chwili. Przesłane już nagrania pozostają zachowane.",
   "voiceProgramAccept": "Zaakceptuj i dołącz",
   "voiceProgramSubmitTitle": "Przesłać to nagranie?",
   "voiceProgramSubmitFalse": "Przesyłaj fałszywe aktywacje",

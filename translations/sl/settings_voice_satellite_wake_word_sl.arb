@@ -37,7 +37,7 @@
   "voiceProgramAgreeTitle": "Pridružite se programu za izboljšanje KS-Wake",
   "voiceProgramAgreeIntro": "Posnetke, ki jih pošljete, prejme avtor aplikacije Kiosk Satellite. Preden se pridružite, preberite, kako se uporabljajo.",
   "voiceProgramSentText": "Samo posnetki, ki jih pošljete. Vsak traja 3 sekunde in vsebuje vse, kar je slišal mikrofon, tudi glasove. Z njim se pošljejo aktivacijska beseda, njene ocene, nastavitve mikrofona, model naprave, različica aplikacije in vaš jezik.",
-  "voiceProgramLeaveNote": "Program lahko kadar koli zapustite. Že poslani posnetki se ohranijo.",
+  "voiceProgramLeaveNote": "Ob pridružitvi se omogoči diagnostika aktivacijske besede. Program lahko kadar koli zapustite. Že poslani posnetki se ohranijo.",
   "voiceProgramAccept": "Sprejmi in se pridruži",
   "voiceProgramSubmitTitle": "Želite poslati ta posnetek?",
   "voiceProgramSubmitFalse": "Pošiljajte napačne aktivacije",

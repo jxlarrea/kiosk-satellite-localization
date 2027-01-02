@@ -37,7 +37,7 @@
   "voiceProgramAgreeTitle": "Csatlakozás a KS-Wake fejlesztési programhoz",
   "voiceProgramAgreeIntro": "A beküldött felvételek a Kiosk Satellite szerzőjéhez kerülnek. Csatlakozás előtt olvasd el, mire használja őket.",
   "voiceProgramSentText": "Csak az általad beküldött felvételeket. Mindegyik 3 másodperces, és minden rajta van, amit a mikrofon hallott, a hangokkal együtt. Vele együtt megy az ébresztőszó, a pontszámai, a mikrofon beállításai, az eszköz típusa, az alkalmazás verziója és a nyelved.",
-  "voiceProgramLeaveNote": "Bármikor kiléphetsz. A már beküldött felvételek megmaradnak.",
+  "voiceProgramLeaveNote": "A csatlakozás bekapcsolja az ébresztőszó-diagnosztikát. Bármikor kiléphetsz. A már beküldött felvételek megmaradnak.",
   "voiceProgramAccept": "Elfogadás és csatlakozás",
   "voiceProgramSubmitTitle": "Beküldöd ezt a felvételt?",
   "voiceProgramSubmitFalse": "Küldd be a téves aktiválásokat",

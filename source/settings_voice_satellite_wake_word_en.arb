@@ -491,7 +491,7 @@
       ]
     }
   },
-  "voiceProgramLeaveNote": "You can leave at any time. Recordings you already submitted are kept.",
+  "voiceProgramLeaveNote": "Joining turns on wake word diagnostics. You can leave at any time. Recordings you already submitted are kept.",
   "@voiceProgramLeaveNote": {
     "context": "Settings > Voice Satellite > Wake word diagnostics",
     "description": "Terms people accept to join the program. Keep the exact meaning. Keep KS-Wake and Kiosk Satellite unchanged.",

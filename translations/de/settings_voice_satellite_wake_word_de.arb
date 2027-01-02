@@ -37,7 +37,7 @@
   "voiceProgramAgreeTitle": "Beim KS-Wake-Verbesserungsprogramm mitmachen",
   "voiceProgramAgreeIntro": "Aufnahmen, die du einsendest, gehen an den Autor von Kiosk Satellite. Bitte lies vor dem Mitmachen, wie sie verwendet werden.",
   "voiceProgramSentText": "Nur die Aufnahmen, die du einsendest. Jede ist 3 Sekunden lang und enthält alles, was das Mikrofon gehört hat, auch Stimmen. Dazu werden das Aktivierungswort, seine Bewertungen, die Mikrofoneinstellungen, das Gerätemodell, die App-Version und deine Sprache gesendet.",
-  "voiceProgramLeaveNote": "Du kannst das Programm jederzeit verlassen. Bereits eingesendete Aufnahmen bleiben erhalten.",
+  "voiceProgramLeaveNote": "Beim Mitmachen wird die Aktivierungswort-Diagnose eingeschaltet. Du kannst das Programm jederzeit verlassen. Bereits eingesendete Aufnahmen bleiben erhalten.",
   "voiceProgramAccept": "Zustimmen und mitmachen",
   "voiceProgramSubmitTitle": "Diese Aufnahme einsenden?",
   "voiceProgramSubmitFalse": "Fehlaktivierungen einsenden",

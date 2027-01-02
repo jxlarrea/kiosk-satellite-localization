@@ -37,7 +37,7 @@
   "voiceProgramAgreeTitle": "Únete al programa de mejora de KS-Wake",
   "voiceProgramAgreeIntro": "Las grabaciones que envías llegan al autor de Kiosk Satellite. Lee cómo se usan antes de unirte.",
   "voiceProgramSentText": "Solo las grabaciones que envías. Cada una dura 3 segundos y contiene todo lo que oyó el micrófono, incluidas las voces. Con ella se envían la palabra de activación, sus puntuaciones, los ajustes del micrófono, el modelo del dispositivo, la versión de la aplicación y tu idioma.",
-  "voiceProgramLeaveNote": "Puedes salir en cualquier momento. Las grabaciones que ya enviaste se conservan.",
+  "voiceProgramLeaveNote": "Al unirte se activa el diagnóstico de la palabra de activación. Puedes salir en cualquier momento. Las grabaciones que ya enviaste se conservan.",
   "voiceProgramAccept": "Aceptar y unirse",
   "voiceProgramSubmitTitle": "¿Enviar esta grabación?",
   "voiceProgramSubmitFalse": "Envía falsos positivos",

@@ -37,7 +37,7 @@
   "voiceProgramAgreeTitle": "加入 KS-Wake 改进计划",
   "voiceProgramAgreeIntro": "您提交的录音会发送给 Kiosk Satellite 的作者。加入前，请先了解录音的用途。",
   "voiceProgramSentText": "仅发送您提交的录音。每段录音长 3 秒，包含麦克风听到的所有声音，包括人声。同时发送唤醒词、评分、麦克风设置、设备型号、应用版本和您的语言。",
-  "voiceProgramLeaveNote": "您可以随时退出。已提交的录音会保留。",
+  "voiceProgramLeaveNote": "加入后会启用唤醒词诊断。您可以随时退出。已提交的录音会保留。",
   "voiceProgramAccept": "接受并加入",
   "voiceProgramSubmitTitle": "提交这段录音？",
   "voiceProgramSubmitFalse": "请提交误唤醒",
