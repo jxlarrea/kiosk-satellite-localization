@@ -29,5 +29,5 @@
   "fleetPluginSecrets": "Skrivnosti vtičnikov",
   "fleetNoPluginsInstalledOnThisKiosk": "Na tem kiosku ni nameščenih vtičnikov",
   "fleetKiosksOnThisProfileInstallTheseAndTakeTheir": "Kioski s tem profilom jih namestijo in prevzamejo njihove nastavitve s tega kioska.",
-  "fleetHomeAssistantClientCertificate": "Odjemalsko potrdilo sistema Home Assistant"
+  "fleetMtlsClientCertificate": "Odjemalsko potrdilo mTLS"
 }

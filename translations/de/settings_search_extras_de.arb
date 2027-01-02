@@ -17,6 +17,5 @@
   "searchBattery": "Eine Akkuanzeige in einer Ecke des Bildschirmschoners mit dem Ladezustand dieses Geräts.",
   "searchWeatherForecast": "Eine Wettervorhersage in einer Ecke des Bildschirmschoners mit den kommenden Tagen und ihren Höchst- und Tiefstwerten.",
   "searchPersonPermission": "Die Berechtigung für den Protokollzugriff, die vom Anwesenheitssensor des Geräts benötigt wird.",
-  "searchSonosSpeakers": "Die Sonos-Lautsprecher, die diesem Gerät bekannt sind, einschließlich Netzwerksuche und Eingabefeld für Adressen.",
-  "searchHaClientCert": "Ein PKCS#12- oder PEM-Client-Zertifikat für Home-Assistant-Server mit mTLS importieren."
+  "searchSonosSpeakers": "Die Sonos-Lautsprecher, die diesem Gerät bekannt sind, einschließlich Netzwerksuche und Eingabefeld für Adressen."
 }

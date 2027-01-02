@@ -29,5 +29,5 @@
   "fleetPluginSecrets": "Секрети плагінів",
   "fleetNoPluginsInstalledOnThisKiosk": "На цьому кіоску не встановлено плагінів",
   "fleetKiosksOnThisProfileInstallTheseAndTakeTheir": "Кіоски з цим профілем встановлюють їх і беруть їхні налаштування з цього кіоску.",
-  "fleetHomeAssistantClientCertificate": "Клієнтський сертифікат Home Assistant"
+  "fleetMtlsClientCertificate": "Клієнтський сертифікат mTLS"
 }

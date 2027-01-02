@@ -29,5 +29,5 @@
   "fleetPluginSecrets": "Geheimen van plug-ins",
   "fleetNoPluginsInstalledOnThisKiosk": "Geen plug-ins geïnstalleerd op deze kiosk",
   "fleetKiosksOnThisProfileInstallTheseAndTakeTheir": "Kiosken met dit profiel installeren deze en nemen hun instellingen over van deze kiosk.",
-  "fleetHomeAssistantClientCertificate": "Home Assistant-clientcertificaat"
+  "fleetMtlsClientCertificate": "mTLS-clientcertificaat"
 }

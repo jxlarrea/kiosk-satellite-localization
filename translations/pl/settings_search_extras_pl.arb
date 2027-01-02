@@ -17,6 +17,5 @@
   "searchBattery": "Widżet baterii w rogu wygaszacza ekranu: poziom naładowania tego urządzenia.",
   "searchWeatherForecast": "Widżet prognozy w rogu wygaszacza ekranu: nadchodzące dni z temperaturami maksymalnymi i minimalnymi.",
   "searchPersonPermission": "Uprawnienie dostępu do logów, którego wymaga czujnik wykrywania osób w urządzeniu.",
-  "searchSonosSpeakers": "Głośniki Sonos znane temu urządzeniu, wyszukiwanie w sieci i pole adresu.",
-  "searchHaClientCert": "Zaimportuj certyfikat klienta PKCS#12 lub PEM dla serwerów Home Assistant wymagających mTLS."
+  "searchSonosSpeakers": "Głośniki Sonos znane temu urządzeniu, wyszukiwanie w sieci i pole adresu."
 }

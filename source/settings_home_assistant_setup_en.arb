@@ -389,12 +389,12 @@
       }
     }
   },
-  "haClientCertRequiredError": "Client certificate required. Import a client certificate above and try again.",
+  "haClientCertRequiredError": "Client certificate required. Import a client certificate and try again.",
   "@haClientCertRequiredError": {
     "context": "Settings:Home Assistant Setup",
     "description": "Validation error when the Home Assistant server requires an mTLS client certificate."
   },
-  "haClientCertExpiredError": "Client certificate expired. Import a renewed certificate above and try again.",
+  "haClientCertExpiredError": "Client certificate expired. Import a renewed client certificate and try again.",
   "@haClientCertExpiredError": {
     "context": "Settings:Home Assistant Setup",
     "description": "Validation error when the imported mTLS client certificate has expired."
