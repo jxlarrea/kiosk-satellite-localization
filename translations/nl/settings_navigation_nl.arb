@@ -428,6 +428,7 @@
   "nativeDashboardsSwingHorizontalModes": "Horizontale zwenkmodi",
   "nativeDashboardsPresetModes": "Voorinstellingen",
   "nativeDashboardsCompactStyle": "Compacte stijl",
+  "nativeDashboardsThermostatGlow": "Gloed bij verwarmen en koelen",
   "nativeDashboardsDropdown": "Vervolgkeuzelijst",
   "nativeDashboardsModes": "Modi",
   "nativeDashboardsEditEntity": "Entiteit bewerken",

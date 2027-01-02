@@ -428,6 +428,7 @@
   "nativeDashboardsSwingHorizontalModes": "Tryby nawiewu poziomego",
   "nativeDashboardsPresetModes": "Tryby predefiniowane",
   "nativeDashboardsCompactStyle": "Styl kompaktowy",
+  "nativeDashboardsThermostatGlow": "Poświata podczas grzania i chłodzenia",
   "nativeDashboardsDropdown": "Lista rozwijana",
   "nativeDashboardsModes": "Tryby",
   "nativeDashboardsEditEntity": "Edytuj encję",

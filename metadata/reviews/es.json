@@ -33443,5 +33443,10 @@
     "source": "8c37907d505b7fce589504282d7de4613cf1fcf70084b8d7f669335d16cb9b2c",
     "translation": "ca1a53ac0e883cc88bdb3db8779a7eb57ac8307014837ed1b3877f3adfc2bcc4",
     "author": "Xavier Larrea"
+  },
+  "nativeDashboardsThermostatGlow": {
+    "source": "0ca9edfd827949c47dfab77aeb226d2cbcd5370904729cfd9c185d3dc91cc549",
+    "translation": "9a83cf031d240974bcd376a5c88c1fd60e9268198442cb6e626572c19cdfe71b",
+    "author": "Xavier Larrea"
   }
 }

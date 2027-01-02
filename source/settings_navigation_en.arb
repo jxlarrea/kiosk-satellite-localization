@@ -5247,6 +5247,17 @@
       "remoteAdmin": []
     }
   },
+  "nativeDashboardsThermostatGlow": "Heating and cooling glow",
+  "@nativeDashboardsThermostatGlow": {
+    "context": "Native Dashboards:Editor",
+    "description": "Switch of the Thermostat card: the middle of its dial glows orange while the thermostat heats and blue while it cools.",
+    "x-locations": {
+      "device": [
+        "Native dashboard in edit mode"
+      ],
+      "remoteAdmin": []
+    }
+  },
   "nativeDashboardsDropdown": "Dropdown",
   "@nativeDashboardsDropdown": {
     "context": "Native Dashboards:Editor",

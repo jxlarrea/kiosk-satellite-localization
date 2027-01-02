@@ -428,6 +428,7 @@
   "nativeDashboardsSwingHorizontalModes": "Vízszintes légterelés üzemmódjai",
   "nativeDashboardsPresetModes": "Előre beállított üzemmódok",
   "nativeDashboardsCompactStyle": "Kompakt stílus",
+  "nativeDashboardsThermostatGlow": "Ragyogás fűtéskor és hűtéskor",
   "nativeDashboardsDropdown": "Legördülő lista",
   "nativeDashboardsModes": "Üzemmódok",
   "nativeDashboardsEditEntity": "Entitás szerkesztése",

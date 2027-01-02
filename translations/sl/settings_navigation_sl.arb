@@ -428,6 +428,7 @@
   "nativeDashboardsSwingHorizontalModes": "Načini vodoravnega nihanja",
   "nativeDashboardsPresetModes": "Prednastavljeni načini",
   "nativeDashboardsCompactStyle": "Kompaktni slog",
+  "nativeDashboardsThermostatGlow": "Sij med ogrevanjem in hlajenjem",
   "nativeDashboardsDropdown": "Spustni seznam",
   "nativeDashboardsModes": "Načini",
   "nativeDashboardsEditEntity": "Uredi entiteto",

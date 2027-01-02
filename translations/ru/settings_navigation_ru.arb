@@ -428,6 +428,7 @@
   "nativeDashboardsSwingHorizontalModes": "Режимы горизонтального качания",
   "nativeDashboardsPresetModes": "Предустановки",
   "nativeDashboardsCompactStyle": "Компактный стиль",
+  "nativeDashboardsThermostatGlow": "Свечение при нагреве и охлаждении",
   "nativeDashboardsDropdown": "Раскрывающийся список",
   "nativeDashboardsModes": "Режимы",
   "nativeDashboardsEditEntity": "Изменить сущность",
