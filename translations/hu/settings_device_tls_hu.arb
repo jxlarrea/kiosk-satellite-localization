@@ -76,5 +76,7 @@
   "tlsRemoveClientCertificateDesc": "Ne mutasson be kliens tanúsítványt a kimenő kapcsolatoknál.",
   "tlsRemoveClientCertificateConfirm": "Eltávolítja ezt a kliens tanúsítványt? Az mTLS-t igénylő szerverekkel a kapcsolat megszakad, amíg másik tanúsítványt nem importál.",
   "tlsClientCertificateExpiringSoon": "A kliens tanúsítvány hamarosan lejár. Importáljon megújított tanúsítványt a lejárat előtt.",
-  "tlsClientCertificateExpiredWarn": "A kliens tanúsítvány lejárt. Az újracsatlakozáshoz importáljon megújított tanúsítványt."
+  "tlsClientCertificateExpiredWarn": "A kliens tanúsítvány lejárt. Az újracsatlakozáshoz importáljon megújított tanúsítványt.",
+  "tlsEnableMtls": "mTLS engedélyezése",
+  "tlsEnableMtlsDesc": "Az ügyféltanúsítvány bemutatása a kölcsönös TLS-t kérő beállított állomásoknak."
 }

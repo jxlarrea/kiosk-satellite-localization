@@ -40271,5 +40271,17 @@
     "translation": "545276258e4b0267ed7725494c2c405f59b0dc887dadb8992223629387c65131",
     "author": "Xavier Larrea",
     "ownerAuthored": true
+  },
+  "tlsEnableMtlsDesc": {
+    "source": "9b3dd56f5aff4d19a5d9b7d96ed22d2a65d9c7d0c04eb85b3231c99c83c10fd0",
+    "translation": "a5b26bdfb5b0b6daf551f15074e36f60a3f22850970f910844fb1f193c1d63d1",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "tlsEnableMtls": {
+    "source": "5d7a72d2fdc581a5b49ea0cfc3bd5b57553877506ab14a67b61cf3d84e2b8aac",
+    "translation": "b8c414d0c997473325b95fdb36d21441665e6dd33c7fc2607227d953de9a3ce5",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
   }
 }

@@ -76,5 +76,7 @@
   "tlsRemoveClientCertificateDesc": "Bei ausgehenden Verbindungen kein Client-Zertifikat mehr vorlegen.",
   "tlsRemoveClientCertificateConfirm": "Dieses Client-Zertifikat entfernen? Verbindungen zu Servern mit mTLS funktionieren erst wieder, wenn ein anderes Zertifikat importiert wird.",
   "tlsClientCertificateExpiringSoon": "Das Client-Zertifikat läuft bald ab. Importiere rechtzeitig ein erneuertes Zertifikat.",
-  "tlsClientCertificateExpiredWarn": "Das Client-Zertifikat ist abgelaufen. Importiere ein erneuertes Zertifikat, um die Verbindung wiederherzustellen."
+  "tlsClientCertificateExpiredWarn": "Das Client-Zertifikat ist abgelaufen. Importiere ein erneuertes Zertifikat, um die Verbindung wiederherzustellen.",
+  "tlsEnableMtls": "mTLS aktivieren",
+  "tlsEnableMtlsDesc": "Das Client-Zertifikat bei konfigurierten Hosts vorlegen, die gegenseitiges TLS anfordern."
 }

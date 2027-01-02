@@ -76,5 +76,7 @@
   "tlsRemoveClientCertificateDesc": "Geen clientcertificaat meer aanbieden bij uitgaande verbindingen.",
   "tlsRemoveClientCertificateConfirm": "Dit clientcertificaat verwijderen? Verbindingen met servers die mTLS vereisen werken niet meer totdat een ander certificaat wordt geïmporteerd.",
   "tlsClientCertificateExpiringSoon": "Clientcertificaat verloopt binnenkort. Importeer op tijd een vernieuwd certificaat.",
-  "tlsClientCertificateExpiredWarn": "Clientcertificaat is verlopen. Importeer een vernieuwd certificaat om opnieuw te verbinden."
+  "tlsClientCertificateExpiredWarn": "Clientcertificaat is verlopen. Importeer een vernieuwd certificaat om opnieuw te verbinden.",
+  "tlsEnableMtls": "mTLS inschakelen",
+  "tlsEnableMtlsDesc": "Het clientcertificaat aanbieden aan geconfigureerde hosts die wederzijds TLS vereisen."
 }

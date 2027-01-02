@@ -76,5 +76,7 @@
   "tlsRemoveClientCertificateDesc": "停止在出站连接上出示客户端证书。",
   "tlsRemoveClientCertificateConfirm": "要移除此客户端证书吗？在导入其他证书之前，与要求 mTLS 的服务器的连接将停止工作。",
   "tlsClientCertificateExpiringSoon": "客户端证书即将过期。请在过期前导入续期后的证书。",
-  "tlsClientCertificateExpiredWarn": "客户端证书已过期。请导入续期后的证书以重新连接。"
+  "tlsClientCertificateExpiredWarn": "客户端证书已过期。请导入续期后的证书以重新连接。",
+  "tlsEnableMtls": "启用 mTLS",
+  "tlsEnableMtlsDesc": "向请求双向 TLS 的已配置主机出示客户端证书。"
 }

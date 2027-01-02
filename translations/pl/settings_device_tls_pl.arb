@@ -76,5 +76,7 @@
   "tlsRemoveClientCertificateDesc": "Przestań prezentować certyfikat klienta w połączeniach wychodzących.",
   "tlsRemoveClientCertificateConfirm": "Usunąć ten certyfikat klienta? Połączenia z serwerami wymagającymi mTLS przestaną działać do czasu zaimportowania innego certyfikatu.",
   "tlsClientCertificateExpiringSoon": "Certyfikat klienta wkrótce wygaśnie. Zaimportuj odnowiony certyfikat przed wygaśnięciem.",
-  "tlsClientCertificateExpiredWarn": "Certyfikat klienta wygasł. Zaimportuj odnowiony certyfikat, aby połączyć się ponownie."
+  "tlsClientCertificateExpiredWarn": "Certyfikat klienta wygasł. Zaimportuj odnowiony certyfikat, aby połączyć się ponownie.",
+  "tlsEnableMtls": "Włącz mTLS",
+  "tlsEnableMtlsDesc": "Przedstawiaj certyfikat klienta skonfigurowanym hostom wymagającym wzajemnego TLS."
 }

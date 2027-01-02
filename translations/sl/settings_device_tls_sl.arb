@@ -76,5 +76,7 @@
   "tlsRemoveClientCertificateDesc": "Prenehaj predlagati odjemalsko potrdilo pri odhodnih povezavah.",
   "tlsRemoveClientCertificateConfirm": "Odstranim to odjemalsko potrdilo? Povezave s strežniki, ki zahtevajo mTLS, bodo prenehale delovati, dokler ne uvozite drugega potrdila.",
   "tlsClientCertificateExpiringSoon": "Odjemalsko potrdilo bo kmalu poteklo. Pred iztekom uvozite obnovljeno potrdilo.",
-  "tlsClientCertificateExpiredWarn": "Odjemalsko potrdilo je poteklo. Za ponovno povezavo uvozite obnovljeno potrdilo."
+  "tlsClientCertificateExpiredWarn": "Odjemalsko potrdilo je poteklo. Za ponovno povezavo uvozite obnovljeno potrdilo.",
+  "tlsEnableMtls": "Omogoči mTLS",
+  "tlsEnableMtlsDesc": "Predloži potrdilo odjemalca nastavljenim gostiteljem, ki zahtevajo vzajemni TLS."
 }

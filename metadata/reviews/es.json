@@ -33333,5 +33333,15 @@
     "source": "ef5e058cf20c6eec137c4c9c257fb605436a6d4e71ef69d80acd36677005dfe7",
     "translation": "6136b02cb34d5a95d7f350c80f0bce820ba8d359350c054337b7ef6a21e338f6",
     "author": "Xavier Larrea"
+  },
+  "tlsEnableMtls": {
+    "source": "5d7a72d2fdc581a5b49ea0cfc3bd5b57553877506ab14a67b61cf3d84e2b8aac",
+    "translation": "da3743e01329518f8e5f1fa8dbca2a5b2b1d1acefd4a6c45369ea5f3ef941bc9",
+    "author": "Xavier Larrea"
+  },
+  "tlsEnableMtlsDesc": {
+    "source": "9b3dd56f5aff4d19a5d9b7d96ed22d2a65d9c7d0c04eb85b3231c99c83c10fd0",
+    "translation": "90fe419bd866a4a86d9447ad8721f9fdae0919c15eae8e7f76e68a13b8a40329",
+    "author": "Xavier Larrea"
   }
 }

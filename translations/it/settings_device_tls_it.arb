@@ -76,5 +76,7 @@
   "tlsRemoveClientCertificateDesc": "Interrompi l'invio del certificato client sulle connessioni in uscita.",
   "tlsRemoveClientCertificateConfirm": "Rimuovere questo certificato client? Le connessioni ai server che richiedono mTLS smetteranno di funzionare finché non verrà importato un altro certificato.",
   "tlsClientCertificateExpiringSoon": "Il certificato client scade a breve. Importa un certificato rinnovato prima della scadenza.",
-  "tlsClientCertificateExpiredWarn": "Il certificato client è scaduto. Importa un certificato rinnovato per riconnetterti."
+  "tlsClientCertificateExpiredWarn": "Il certificato client è scaduto. Importa un certificato rinnovato per riconnetterti.",
+  "tlsEnableMtls": "Abilita mTLS",
+  "tlsEnableMtlsDesc": "Presenta il certificato client agli host configurati che richiedono TLS mutuo."
 }

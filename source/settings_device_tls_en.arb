@@ -602,5 +602,15 @@
   "@tlsClientCertificateExpiredWarn": {
     "context": "Settings:Device:TLS and mTLS",
     "description": "Warning shown when the mTLS client certificate has expired."
+  },
+  "tlsEnableMtls": "Enable mTLS",
+  "@tlsEnableMtls": {
+    "context": "Settings:Device:TLS and mTLS",
+    "description": "Master switch label to enable or disable outbound mutual TLS client authentication without removing the certificate."
+  },
+  "tlsEnableMtlsDesc": "Present the client certificate to configured hosts that request mutual TLS.",
+  "@tlsEnableMtlsDesc": {
+    "context": "Settings:Device:TLS and mTLS",
+    "description": "Description for the Enable mTLS master switch."
   }
 }

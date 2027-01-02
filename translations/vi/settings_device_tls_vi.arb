@@ -76,5 +76,7 @@
   "tlsRemoveClientCertificateDesc": "Ngừng xuất trình chứng chỉ máy khách trên các kết nối đi.",
   "tlsRemoveClientCertificateConfirm": "Xóa chứng chỉ máy khách này? Kết nối tới các máy chủ yêu cầu mTLS sẽ ngừng hoạt động cho đến khi nhập chứng chỉ khác.",
   "tlsClientCertificateExpiringSoon": "Chứng chỉ máy khách sắp hết hạn. Hãy nhập chứng chỉ gia hạn trước khi hết hạn.",
-  "tlsClientCertificateExpiredWarn": "Chứng chỉ máy khách đã hết hạn. Hãy nhập chứng chỉ gia hạn để kết nối lại."
+  "tlsClientCertificateExpiredWarn": "Chứng chỉ máy khách đã hết hạn. Hãy nhập chứng chỉ gia hạn để kết nối lại.",
+  "tlsEnableMtls": "Bật mTLS",
+  "tlsEnableMtlsDesc": "Xuất trình chứng chỉ máy khách cho các máy chủ đã cấu hình yêu cầu TLS hai chiều."
 }
