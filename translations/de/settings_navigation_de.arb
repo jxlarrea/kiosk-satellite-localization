@@ -428,7 +428,7 @@
   "nativeDashboardsSwingHorizontalModes": "Horizontale Schwenkmodi",
   "nativeDashboardsPresetModes": "Voreinstellungen",
   "nativeDashboardsCompactStyle": "Kompakter Stil",
-  "nativeDashboardsThermostatGlow": "Leuchten beim Heizen und Kühlen",
+  "nativeDashboardsThermostatRunning": "Heizen und Kühlen anzeigen",
   "nativeDashboardsDropdown": "Dropdown-Menü",
   "nativeDashboardsModes": "Modi",
   "nativeDashboardsEditEntity": "Entität bearbeiten",

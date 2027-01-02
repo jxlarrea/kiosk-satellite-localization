@@ -428,7 +428,7 @@
   "nativeDashboardsSwingHorizontalModes": "Modalità oscillazione orizzontale",
   "nativeDashboardsPresetModes": "Modalità predefinite",
   "nativeDashboardsCompactStyle": "Stile compatto",
-  "nativeDashboardsThermostatGlow": "Bagliore durante riscaldamento e raffreddamento",
+  "nativeDashboardsThermostatRunning": "Mostra riscaldamento e raffreddamento",
   "nativeDashboardsDropdown": "Menu a tendina",
   "nativeDashboardsModes": "Modalità",
   "nativeDashboardsEditEntity": "Modifica entità",

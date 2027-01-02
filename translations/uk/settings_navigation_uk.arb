@@ -428,7 +428,7 @@
   "nativeDashboardsSwingHorizontalModes": "Режими горизонтального гойдання",
   "nativeDashboardsPresetModes": "Попередні налаштування",
   "nativeDashboardsCompactStyle": "Компактний стиль",
-  "nativeDashboardsThermostatGlow": "Світіння під час нагрівання й охолодження",
+  "nativeDashboardsThermostatRunning": "Показувати нагрівання й охолодження",
   "nativeDashboardsDropdown": "Випадний список",
   "nativeDashboardsModes": "Режими",
   "nativeDashboardsEditEntity": "Редагувати сутність",

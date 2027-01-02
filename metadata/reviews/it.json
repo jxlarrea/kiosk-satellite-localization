@@ -40234,5 +40234,11 @@
     "translation": "9926ecc22e4dcd6812b03a212d146e15959570cf956f2485267c9cfaf5b85fba",
     "author": "Xavier Larrea",
     "ownerAuthored": true
+  },
+  "nativeDashboardsThermostatRunning": {
+    "source": "8f4645f84e07642c6c801e0a9159720520e27608bd850e10472307c02255190b",
+    "translation": "43689578d1c7437862fcfd743f45b6ff7577caa39213ae6f84879b03ae12b492",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
   }
 }

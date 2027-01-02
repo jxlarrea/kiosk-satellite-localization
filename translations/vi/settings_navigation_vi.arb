@@ -428,7 +428,7 @@
   "nativeDashboardsSwingHorizontalModes": "Chế độ đảo gió ngang",
   "nativeDashboardsPresetModes": "Chế độ đặt sẵn",
   "nativeDashboardsCompactStyle": "Kiểu thu gọn",
-  "nativeDashboardsThermostatGlow": "Phát sáng khi sưởi và làm mát",
+  "nativeDashboardsThermostatRunning": "Hiển thị sưởi và làm mát",
   "nativeDashboardsDropdown": "Danh sách thả xuống",
   "nativeDashboardsModes": "Chế độ",
   "nativeDashboardsEditEntity": "Sửa thực thể",

@@ -428,7 +428,7 @@
   "nativeDashboardsSwingHorizontalModes": "Modos de oscilación horizontal",
   "nativeDashboardsPresetModes": "Modos predefinidos",
   "nativeDashboardsCompactStyle": "Estilo compacto",
-  "nativeDashboardsThermostatGlow": "Resplandor al calentar y enfriar",
+  "nativeDashboardsThermostatRunning": "Mostrar calefacción y refrigeración",
   "nativeDashboardsDropdown": "Desplegable",
   "nativeDashboardsModes": "Modos",
   "nativeDashboardsEditEntity": "Editar entidad",
