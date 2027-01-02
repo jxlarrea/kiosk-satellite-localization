@@ -78,5 +78,20 @@
   "tlsClientCertificateExpiringSoon": "A kliens tanúsítvány hamarosan lejár. Importáljon megújított tanúsítványt a lejárat előtt.",
   "tlsClientCertificateExpiredWarn": "A kliens tanúsítvány lejárt. Az újracsatlakozáshoz importáljon megújított tanúsítványt.",
   "tlsEnableMtls": "mTLS engedélyezése",
-  "tlsEnableMtlsDesc": "Az ügyféltanúsítvány bemutatása a kölcsönös TLS-t kérő beállított állomásoknak."
+  "tlsEnableMtlsDesc": "Az ügyféltanúsítvány bemutatása a kölcsönös TLS-t kérő beállított állomásoknak.",
+  "tlsCertificateAuthoritiesHeading": "Hitelesítésszolgáltatók",
+  "tlsImportCaCertificate": "CA-tanúsítvány importálása",
+  "tlsImportCaCertificateDesc": "Bízz meg a hálózatodon lévő, saját hitelesítésszolgáltatód által aláírt szerverekben.",
+  "tlsCaFileLead": "Válassz ki egy PEM vagy DER formátumú CA-tanúsítványfájlt (.crt, .cer, .pem vagy .der).",
+  "tlsCaPemLead": "Illessz be egy vagy több PEM formátumú CA-tanúsítványt.",
+  "tlsCaCertificatePem": "CA-tanúsítvány (PEM)",
+  "tlsRemoveCaCertificate": "CA-tanúsítvány eltávolítása",
+  "tlsRemoveCaCertificateConfirm": "Eltávolítod ezt a CA-tanúsítványt? Az ezen hitelesítésszolgáltató által aláírt szerverek többé nem lesznek megbízhatók.",
+  "tlsCaCertificateExpiredWarn": "A CA-tanúsítvány lejárt. Importálj megújított CA-tanúsítványt.",
+  "tlsCaExpiredPrefix": "Lejárt",
+  "tlsCaManagedInAndroid": "Az Android biztonsági beállításaiban kezelve",
+  "tlsCaCertificateRequired": "CA-tanúsítványt használj, ne szerver- vagy ügyféltanúsítványt.",
+  "tlsCaCertificateExpired": "A CA-tanúsítvány lejárt.",
+  "tlsCaCertificateNotYetValid": "A CA-tanúsítvány még nem érvényes.",
+  "tlsCaRemoveInAndroidSettings": "Távolítsd el ezt a CA-tanúsítványt az Android biztonsági beállításaiban."
 }

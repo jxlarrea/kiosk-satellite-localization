@@ -78,5 +78,20 @@
   "tlsClientCertificateExpiringSoon": "Термін дії клієнтського сертифіката скоро минає. Імпортуйте оновлений сертифікат заздалегідь.",
   "tlsClientCertificateExpiredWarn": "Термін дії клієнтського сертифіката минув. Імпортуйте оновлений сертифікат для повторного підключення.",
   "tlsEnableMtls": "Увімкнути mTLS",
-  "tlsEnableMtlsDesc": "Надавати клієнтський сертифікат налаштованим вузлам, які запитують взаємний TLS."
+  "tlsEnableMtlsDesc": "Надавати клієнтський сертифікат налаштованим вузлам, які запитують взаємний TLS.",
+  "tlsCertificateAuthoritiesHeading": "Центри сертифікації",
+  "tlsImportCaCertificate": "Імпортувати сертифікат CA",
+  "tlsImportCaCertificateDesc": "Довіряти серверам у вашій мережі, підписаним власним центром сертифікації.",
+  "tlsCaFileLead": "Виберіть файл сертифіката CA у форматі PEM або DER (.crt, .cer, .pem або .der).",
+  "tlsCaPemLead": "Вставте один або кілька сертифікатів CA у форматі PEM.",
+  "tlsCaCertificatePem": "Сертифікат CA (PEM)",
+  "tlsRemoveCaCertificate": "Видалити сертифікат CA",
+  "tlsRemoveCaCertificateConfirm": "Видалити цей сертифікат CA? Серверам, підписаним цим центром сертифікації, більше не довірятимуть.",
+  "tlsCaCertificateExpiredWarn": "Термін дії сертифіката CA минув. Імпортуйте оновлений сертифікат CA.",
+  "tlsCaExpiredPrefix": "Минув",
+  "tlsCaManagedInAndroid": "Керується в налаштуваннях безпеки Android",
+  "tlsCaCertificateRequired": "Використовуйте сертифікат CA, а не серверний чи клієнтський сертифікат.",
+  "tlsCaCertificateExpired": "Термін дії сертифіката CA минув.",
+  "tlsCaCertificateNotYetValid": "Термін дії сертифіката CA ще не настав.",
+  "tlsCaRemoveInAndroidSettings": "Видаліть цей сертифікат CA в налаштуваннях безпеки Android."
 }

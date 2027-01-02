@@ -78,5 +78,20 @@
   "tlsClientCertificateExpiringSoon": "El certificado de cliente caduca pronto. Importa un certificado renovado antes de que caduque.",
   "tlsClientCertificateExpiredWarn": "El certificado de cliente ha caducado. Importa un certificado renovado para volver a conectar.",
   "tlsEnableMtls": "Activar mTLS",
-  "tlsEnableMtlsDesc": "Presentar el certificado de cliente ante los hosts configurados que soliciten TLS mutuo."
+  "tlsEnableMtlsDesc": "Presentar el certificado de cliente ante los hosts configurados que soliciten TLS mutuo.",
+  "tlsCertificateAuthoritiesHeading": "Autoridades de certificación",
+  "tlsImportCaCertificate": "Importar certificado CA",
+  "tlsImportCaCertificateDesc": "Confía en servidores de tu red firmados por tu propia autoridad de certificación.",
+  "tlsCaFileLead": "Selecciona un archivo de certificado CA en formato PEM o DER (.crt, .cer, .pem o .der).",
+  "tlsCaPemLead": "Pega uno o varios certificados CA en formato PEM.",
+  "tlsCaCertificatePem": "Certificado CA (PEM)",
+  "tlsRemoveCaCertificate": "Eliminar certificado CA",
+  "tlsRemoveCaCertificateConfirm": "¿Eliminar este certificado CA? Ya no se confiará en los servidores firmados por esta autoridad de certificación.",
+  "tlsCaCertificateExpiredWarn": "El certificado CA ha caducado. Importa un certificado CA renovado.",
+  "tlsCaExpiredPrefix": "Caducó",
+  "tlsCaManagedInAndroid": "Gestionado en los ajustes de seguridad de Android",
+  "tlsCaCertificateRequired": "Usa un certificado CA, no un certificado de servidor o de cliente.",
+  "tlsCaCertificateExpired": "El certificado CA ha caducado.",
+  "tlsCaCertificateNotYetValid": "El certificado CA aún no es válido.",
+  "tlsCaRemoveInAndroidSettings": "Elimina este certificado CA en los ajustes de seguridad de Android."
 }

@@ -78,5 +78,20 @@
   "tlsClientCertificateExpiringSoon": "Срок действия клиентского сертификата скоро истекает. Заранее импортируйте обновлённый сертификат.",
   "tlsClientCertificateExpiredWarn": "Срок действия клиентского сертификата истёк. Импортируйте обновлённый сертификат для повторного подключения.",
   "tlsEnableMtls": "Включить mTLS",
-  "tlsEnableMtlsDesc": "Предъявлять клиентский сертификат настроенным узлам, запрашивающим взаимный TLS."
+  "tlsEnableMtlsDesc": "Предъявлять клиентский сертификат настроенным узлам, запрашивающим взаимный TLS.",
+  "tlsCertificateAuthoritiesHeading": "Центры сертификации",
+  "tlsImportCaCertificate": "Импортировать сертификат CA",
+  "tlsImportCaCertificateDesc": "Доверять серверам в вашей сети, подписанным собственным центром сертификации.",
+  "tlsCaFileLead": "Выберите файл сертификата CA в формате PEM или DER (.crt, .cer, .pem или .der).",
+  "tlsCaPemLead": "Вставьте один или несколько сертификатов CA в формате PEM.",
+  "tlsCaCertificatePem": "Сертификат CA (PEM)",
+  "tlsRemoveCaCertificate": "Удалить сертификат CA",
+  "tlsRemoveCaCertificateConfirm": "Удалить этот сертификат CA? Серверы, подписанные этим центром сертификации, больше не будут считаться доверенными.",
+  "tlsCaCertificateExpiredWarn": "Срок действия сертификата CA истёк. Импортируйте обновлённый сертификат CA.",
+  "tlsCaExpiredPrefix": "Истёк",
+  "tlsCaManagedInAndroid": "Управляется в настройках безопасности Android",
+  "tlsCaCertificateRequired": "Используйте сертификат CA, а не серверный или клиентский сертификат.",
+  "tlsCaCertificateExpired": "Срок действия сертификата CA истёк.",
+  "tlsCaCertificateNotYetValid": "Срок действия сертификата CA ещё не наступил.",
+  "tlsCaRemoveInAndroidSettings": "Удалите этот сертификат CA в настройках безопасности Android."
 }

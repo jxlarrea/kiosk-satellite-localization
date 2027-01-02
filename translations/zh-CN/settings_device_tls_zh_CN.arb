@@ -78,5 +78,20 @@
   "tlsClientCertificateExpiringSoon": "客户端证书即将过期。请在过期前导入续期后的证书。",
   "tlsClientCertificateExpiredWarn": "客户端证书已过期。请导入续期后的证书以重新连接。",
   "tlsEnableMtls": "启用 mTLS",
-  "tlsEnableMtlsDesc": "向请求双向 TLS 的已配置主机出示客户端证书。"
+  "tlsEnableMtlsDesc": "向请求双向 TLS 的已配置主机出示客户端证书。",
+  "tlsCertificateAuthoritiesHeading": "证书颁发机构",
+  "tlsImportCaCertificate": "导入 CA 证书",
+  "tlsImportCaCertificateDesc": "信任网络中由您自己的证书颁发机构签名的服务器。",
+  "tlsCaFileLead": "选择 PEM 或 DER 格式的 CA 证书文件（.crt、.cer、.pem 或 .der）。",
+  "tlsCaPemLead": "粘贴一个或多个 PEM 格式的 CA 证书。",
+  "tlsCaCertificatePem": "CA 证书 (PEM)",
+  "tlsRemoveCaCertificate": "移除 CA 证书",
+  "tlsRemoveCaCertificateConfirm": "移除此 CA 证书？由该证书颁发机构签名的服务器将不再受信任。",
+  "tlsCaCertificateExpiredWarn": "CA 证书已过期。请导入续期后的 CA 证书。",
+  "tlsCaExpiredPrefix": "已过期",
+  "tlsCaManagedInAndroid": "在 Android 安全设置中管理",
+  "tlsCaCertificateRequired": "请使用 CA 证书，而不是服务器或客户端证书。",
+  "tlsCaCertificateExpired": "CA 证书已过期。",
+  "tlsCaCertificateNotYetValid": "CA 证书尚未生效。",
+  "tlsCaRemoveInAndroidSettings": "请在 Android 安全设置中移除此 CA 证书。"
 }

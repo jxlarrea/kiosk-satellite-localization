@@ -78,5 +78,20 @@
   "tlsClientCertificateExpiringSoon": "Le certificat client expire bientôt. Importez un certificat renouvelé avant son expiration.",
   "tlsClientCertificateExpiredWarn": "Le certificat client a expiré. Importez un certificat renouvelé pour vous reconnecter.",
   "tlsEnableMtls": "Activer mTLS",
-  "tlsEnableMtlsDesc": "Présenter le certificat client aux hôtes configurés qui exigent le TLS mutuel."
+  "tlsEnableMtlsDesc": "Présenter le certificat client aux hôtes configurés qui exigent le TLS mutuel.",
+  "tlsCertificateAuthoritiesHeading": "Autorités de certification",
+  "tlsImportCaCertificate": "Importer un certificat CA",
+  "tlsImportCaCertificateDesc": "Faites confiance aux serveurs de votre réseau signés par votre propre autorité de certification.",
+  "tlsCaFileLead": "Sélectionnez un fichier de certificat CA PEM ou DER (.crt, .cer, .pem ou .der).",
+  "tlsCaPemLead": "Collez un ou plusieurs certificats CA au format PEM.",
+  "tlsCaCertificatePem": "Certificat CA (PEM)",
+  "tlsRemoveCaCertificate": "Supprimer le certificat CA",
+  "tlsRemoveCaCertificateConfirm": "Supprimer ce certificat CA ? Les serveurs signés par cette autorité de certification ne seront plus approuvés.",
+  "tlsCaCertificateExpiredWarn": "Le certificat CA a expiré. Importez un certificat CA renouvelé.",
+  "tlsCaExpiredPrefix": "Expiré le",
+  "tlsCaManagedInAndroid": "Géré dans les paramètres de sécurité Android",
+  "tlsCaCertificateRequired": "Utilisez un certificat CA, et non un certificat serveur ou client.",
+  "tlsCaCertificateExpired": "Le certificat CA a expiré.",
+  "tlsCaCertificateNotYetValid": "Le certificat CA n'est pas encore valide.",
+  "tlsCaRemoveInAndroidSettings": "Supprimez ce certificat CA dans les paramètres de sécurité Android."
 }

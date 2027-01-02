@@ -78,5 +78,20 @@
   "tlsClientCertificateExpiringSoon": "Clientcertificaat verloopt binnenkort. Importeer op tijd een vernieuwd certificaat.",
   "tlsClientCertificateExpiredWarn": "Clientcertificaat is verlopen. Importeer een vernieuwd certificaat om opnieuw te verbinden.",
   "tlsEnableMtls": "mTLS inschakelen",
-  "tlsEnableMtlsDesc": "Het clientcertificaat aanbieden aan geconfigureerde hosts die wederzijds TLS vereisen."
+  "tlsEnableMtlsDesc": "Het clientcertificaat aanbieden aan geconfigureerde hosts die wederzijds TLS vereisen.",
+  "tlsCertificateAuthoritiesHeading": "Certificaatautoriteiten",
+  "tlsImportCaCertificate": "CA-certificaat importeren",
+  "tlsImportCaCertificateDesc": "Vertrouw servers op je netwerk die zijn ondertekend door je eigen certificaatautoriteit.",
+  "tlsCaFileLead": "Selecteer een PEM- of DER-CA-certificaatbestand (.crt, .cer, .pem of .der).",
+  "tlsCaPemLead": "Plak een of meer PEM-CA-certificaten.",
+  "tlsCaCertificatePem": "CA-certificaat (PEM)",
+  "tlsRemoveCaCertificate": "CA-certificaat verwijderen",
+  "tlsRemoveCaCertificateConfirm": "Dit CA-certificaat verwijderen? Servers die door deze certificaatautoriteit zijn ondertekend, worden niet langer vertrouwd.",
+  "tlsCaCertificateExpiredWarn": "Het CA-certificaat is verlopen. Importeer een vernieuwd CA-certificaat.",
+  "tlsCaExpiredPrefix": "Verlopen",
+  "tlsCaManagedInAndroid": "Beheerd in de Android-beveiligingsinstellingen",
+  "tlsCaCertificateRequired": "Gebruik een CA-certificaat, geen server- of clientcertificaat.",
+  "tlsCaCertificateExpired": "Het CA-certificaat is verlopen.",
+  "tlsCaCertificateNotYetValid": "Het CA-certificaat is nog niet geldig.",
+  "tlsCaRemoveInAndroidSettings": "Verwijder dit CA-certificaat in de Android-beveiligingsinstellingen."
 }

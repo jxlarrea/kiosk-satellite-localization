@@ -78,5 +78,20 @@
   "tlsClientCertificateExpiringSoon": "Chứng chỉ máy khách sắp hết hạn. Hãy nhập chứng chỉ gia hạn trước khi hết hạn.",
   "tlsClientCertificateExpiredWarn": "Chứng chỉ máy khách đã hết hạn. Hãy nhập chứng chỉ gia hạn để kết nối lại.",
   "tlsEnableMtls": "Bật mTLS",
-  "tlsEnableMtlsDesc": "Xuất trình chứng chỉ máy khách cho các máy chủ đã cấu hình yêu cầu TLS hai chiều."
+  "tlsEnableMtlsDesc": "Xuất trình chứng chỉ máy khách cho các máy chủ đã cấu hình yêu cầu TLS hai chiều.",
+  "tlsCertificateAuthoritiesHeading": "Nhà cấp chứng chỉ",
+  "tlsImportCaCertificate": "Nhập chứng chỉ CA",
+  "tlsImportCaCertificateDesc": "Tin cậy các máy chủ trong mạng của bạn được ký bởi nhà cấp chứng chỉ riêng.",
+  "tlsCaFileLead": "Chọn tệp chứng chỉ CA định dạng PEM hoặc DER (.crt, .cer, .pem hoặc .der).",
+  "tlsCaPemLead": "Dán một hoặc nhiều chứng chỉ CA định dạng PEM.",
+  "tlsCaCertificatePem": "Chứng chỉ CA (PEM)",
+  "tlsRemoveCaCertificate": "Xóa chứng chỉ CA",
+  "tlsRemoveCaCertificateConfirm": "Xóa chứng chỉ CA này? Các máy chủ được ký bởi nhà cấp chứng chỉ này sẽ không còn được tin cậy.",
+  "tlsCaCertificateExpiredWarn": "Chứng chỉ CA đã hết hạn. Hãy nhập chứng chỉ CA đã gia hạn.",
+  "tlsCaExpiredPrefix": "Đã hết hạn",
+  "tlsCaManagedInAndroid": "Được quản lý trong cài đặt bảo mật Android",
+  "tlsCaCertificateRequired": "Hãy dùng chứng chỉ CA, không phải chứng chỉ máy chủ hoặc máy khách.",
+  "tlsCaCertificateExpired": "Chứng chỉ CA đã hết hạn.",
+  "tlsCaCertificateNotYetValid": "Chứng chỉ CA chưa có hiệu lực.",
+  "tlsCaRemoveInAndroidSettings": "Hãy xóa chứng chỉ CA này trong cài đặt bảo mật Android."
 }
