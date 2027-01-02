@@ -17,5 +17,6 @@
   "searchBattery": "Akkumulátor widget a képernyővédő egyik sarkában: ennek az eszköznek a saját töltöttsége.",
   "searchWeatherForecast": "Előrejelzés widget a képernyővédő egyik sarkában: a következő napok, a legmagasabb és legalacsonyabb hőmérsékleteikkel.",
   "searchPersonPermission": "A Naplóhozzáférés engedély, amelyre az eszköz személyérzékelőjének szüksége van.",
-  "searchSonosSpeakers": "A Sonos hangszórók, amelyeket ez az eszköz ismer, a hálózat keresése és egy címmező."
+  "searchSonosSpeakers": "A Sonos hangszórók, amelyeket ez az eszköz ismer, a hálózat keresése és egy címmező.",
+  "searchHaClientCert": "PKCS#12 vagy PEM ügyféltanúsítvány importálása mTLS-t igénylő Home Assistant szerverekhez."
 }

@@ -41,5 +41,18 @@
   "tlsHostnameRequired": "Un nom d’hôte ou une adresse IP est nécessaire.",
   "tlsIssuerRenewalRequired": "Importez un certificat renouvelé par son émetteur.",
   "tlsStoredIdentityDamaged": "L’identité TLS enregistrée est endommagée.",
-  "tlsExpiredCertificate": "Le certificat TLS a expiré. Renouvelez-le ou importez-en un nouveau."
+  "tlsExpiredCertificate": "Le certificat TLS a expiré. Renouvelez-le ou importez-en un nouveau.",
+  "tlsClientCertificateRequired": "Utilisez un certificat client et non un certificat d'autorité (CA).",
+  "tlsClientAuthenticationRequired": "Le certificat n'autorise pas l'authentification client.",
+  "tlsClientCertificateExpired": "Le certificat client a expiré.",
+  "tlsClientCertificateNotYetValid": "Le certificat client n'est pas encore valide.",
+  "tlsClientIssuerExpired": "Un certificat émetteur de la chaîne a expiré.",
+  "tlsNoPrivateKeyInFile": "Aucune clé privée trouvée dans le fichier de certificat.",
+  "tlsInvalidPemPrivateKey": "Clé privée PEM non valide.",
+  "tlsPrivateKeyMissing": "Aucune clé privée trouvée.",
+  "tlsCertificatePasswordRequired": "Le fichier de certificat nécessite un mot de passe.",
+  "tlsPrivateKeyPasswordRequired": "La clé privée nécessite un mot de passe.",
+  "tlsIncorrectCertificatePassword": "Mot de passe du certificat incorrect.",
+  "tlsPkcs12ReadFailed": "Impossible de lire le fichier de certificat PKCS#12.",
+  "tlsInvalidCertificateEncoding": "Encodage du fichier de certificat non valide."
 }

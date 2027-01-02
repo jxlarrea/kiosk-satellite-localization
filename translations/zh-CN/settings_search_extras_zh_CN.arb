@@ -17,5 +17,6 @@
   "searchBattery": "屏保角落中的电池小组件，显示此设备自身电量。",
   "searchWeatherForecast": "屏保角落中的天气预报小组件，显示未来几天的最高和最低气温。",
   "searchPersonPermission": "设备人体传感器所需的日志访问权限。",
-  "searchSonosSpeakers": "此设备已知的 Sonos 扬声器、网络搜索及地址输入框。"
+  "searchSonosSpeakers": "此设备已知的 Sonos 扬声器、网络搜索及地址输入框。",
+  "searchHaClientCert": "为要求 mTLS 的 Home Assistant 服务器导入 PKCS#12 或 PEM 客户端证书。"
 }

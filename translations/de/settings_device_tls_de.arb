@@ -41,5 +41,18 @@
   "tlsHostnameRequired": "Ein Hostname oder eine IP-Adresse ist erforderlich.",
   "tlsIssuerRenewalRequired": "Importiere ein vom Aussteller erneuertes Zertifikat.",
   "tlsStoredIdentityDamaged": "Die gespeicherte TLS-Identität ist beschädigt.",
-  "tlsExpiredCertificate": "Das TLS-Zertifikat ist abgelaufen. Erneuere es oder importiere ein neues."
+  "tlsExpiredCertificate": "Das TLS-Zertifikat ist abgelaufen. Erneuere es oder importiere ein neues.",
+  "tlsClientCertificateRequired": "Verwende ein Client-Zertifikat, kein CA-Zertifikat.",
+  "tlsClientAuthenticationRequired": "Das Zertifikat erlaubt keine Client-Authentifizierung.",
+  "tlsClientCertificateExpired": "Das Client-Zertifikat ist abgelaufen.",
+  "tlsClientCertificateNotYetValid": "Das Client-Zertifikat ist noch nicht gültig.",
+  "tlsClientIssuerExpired": "Ein Ausstellerzertifikat in der Kette ist abgelaufen.",
+  "tlsNoPrivateKeyInFile": "Kein privater Schlüssel in der Zertifikatsdatei gefunden.",
+  "tlsInvalidPemPrivateKey": "Ungültiger privater PEM-Schlüssel.",
+  "tlsPrivateKeyMissing": "Kein privater Schlüssel gefunden.",
+  "tlsCertificatePasswordRequired": "Für die Zertifikatsdatei ist ein Passwort erforderlich.",
+  "tlsPrivateKeyPasswordRequired": "Für den privaten Schlüssel ist ein Passwort erforderlich.",
+  "tlsIncorrectCertificatePassword": "Falsches Zertifikatspasswort.",
+  "tlsPkcs12ReadFailed": "PKCS#12-Zertifikatsdatei konnte nicht gelesen werden.",
+  "tlsInvalidCertificateEncoding": "Ungültige Kodierung der Zertifikatsdatei."
 }

@@ -425,5 +425,70 @@
   "@tlsExpiredCertificate": {
     "context": "Settings:Device:TLS",
     "description": "Certificate validation or management error shown on the device and in remote administration."
+  },
+  "tlsClientCertificateRequired": "Use a client certificate, not a CA certificate.",
+  "@tlsClientCertificateRequired": {
+    "context": "Settings:Home Assistant Setup",
+    "description": "Validation error when importing a CA certificate instead of an end-entity client certificate."
+  },
+  "tlsClientAuthenticationRequired": "Certificate does not allow client authentication.",
+  "@tlsClientAuthenticationRequired": {
+    "context": "Settings:Home Assistant Setup",
+    "description": "Validation error when a certificate lacks the clientAuth Extended Key Usage."
+  },
+  "tlsClientCertificateExpired": "The client certificate has expired.",
+  "@tlsClientCertificateExpired": {
+    "context": "Settings:Home Assistant Setup",
+    "description": "Validation error when importing an already-expired client certificate."
+  },
+  "tlsClientCertificateNotYetValid": "The client certificate is not valid yet.",
+  "@tlsClientCertificateNotYetValid": {
+    "context": "Settings:Home Assistant Setup",
+    "description": "Validation error when importing a client certificate whose notBefore date is in the future."
+  },
+  "tlsClientIssuerExpired": "An issuer certificate in the chain has expired.",
+  "@tlsClientIssuerExpired": {
+    "context": "Settings:Home Assistant Setup",
+    "description": "Validation error when an intermediate CA certificate in the client bundle has expired."
+  },
+  "tlsNoPrivateKeyInFile": "No private key found in certificate file.",
+  "@tlsNoPrivateKeyInFile": {
+    "context": "Settings:Home Assistant Setup",
+    "description": "Validation error when a PKCS#12 file contains no private key entry."
+  },
+  "tlsInvalidPemPrivateKey": "Invalid PEM private key.",
+  "@tlsInvalidPemPrivateKey": {
+    "context": "Settings:Home Assistant Setup",
+    "description": "Validation error when pasted PEM private key text is malformed."
+  },
+  "tlsPrivateKeyMissing": "No private key found.",
+  "@tlsPrivateKeyMissing": {
+    "context": "Settings:Home Assistant Setup",
+    "description": "Validation error when no private key block is present in PEM input."
+  },
+  "tlsCertificatePasswordRequired": "Certificate file requires a password.",
+  "@tlsCertificatePasswordRequired": {
+    "context": "Settings:Home Assistant Setup",
+    "description": "Validation error when a password-protected PKCS#12 file is submitted without a password."
+  },
+  "tlsPrivateKeyPasswordRequired": "Private key requires a password.",
+  "@tlsPrivateKeyPasswordRequired": {
+    "context": "Settings:Home Assistant Setup",
+    "description": "Validation error when an encrypted PEM private key is submitted without a password."
+  },
+  "tlsIncorrectCertificatePassword": "Incorrect certificate password.",
+  "@tlsIncorrectCertificatePassword": {
+    "context": "Settings:Home Assistant Setup",
+    "description": "Validation error when the password for a PKCS#12 or encrypted PEM private key is wrong."
+  },
+  "tlsPkcs12ReadFailed": "Could not read PKCS#12 certificate file.",
+  "@tlsPkcs12ReadFailed": {
+    "context": "Settings:Home Assistant Setup",
+    "description": "Validation error when a certificate file is neither valid PEM nor valid PKCS#12."
+  },
+  "tlsInvalidCertificateEncoding": "Invalid certificate file encoding.",
+  "@tlsInvalidCertificateEncoding": {
+    "context": "Settings:Home Assistant Setup",
+    "description": "Validation error when base64 certificate payload decoding fails."
   }
 }

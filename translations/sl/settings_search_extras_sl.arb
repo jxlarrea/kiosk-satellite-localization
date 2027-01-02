@@ -17,5 +17,6 @@
   "searchBattery": "Pripomoček z baterijo v kotu ohranjevalnika zaslona: napolnjenost te naprave.",
   "searchWeatherForecast": "Pripomoček z napovedjo v kotu ohranjevalnika zaslona: prihodnji dnevi z najvišjimi in najnižjimi temperaturami.",
   "searchPersonPermission": "Dovoljenje »Dostop do dnevnikov«, ki ga potrebuje senzor osebe v napravi.",
-  "searchSonosSpeakers": "Zvočniki Sonos, ki jih ta naprava pozna, iskanje po omrežju in polje za naslov."
+  "searchSonosSpeakers": "Zvočniki Sonos, ki jih ta naprava pozna, iskanje po omrežju in polje za naslov.",
+  "searchHaClientCert": "Uvozite odjemalsko potrdilo PKCS#12 ali PEM za strežnike Home Assistant, ki zahtevajo mTLS."
 }

@@ -388,5 +388,18 @@
         "Fleet Management > a profile > Categories, Credentials or Excluded settings"
       ]
     }
+  },
+  "fleetHomeAssistantClientCertificate": "Home Assistant client certificate",
+  "@fleetHomeAssistantClientCertificate": {
+    "context": "Settings > Fleet Management > a profile > Categories, Credentials or Excluded settings",
+    "description": "Credential switch label for syncing the Home Assistant mTLS client certificate across a fleet profile.",
+    "x-locations": {
+      "device": [
+        "Settings > Fleet Management > a profile > Categories, Credentials or Excluded settings"
+      ],
+      "remoteAdmin": [
+        "Fleet Management > a profile > Categories, Credentials or Excluded settings"
+      ]
+    }
   }
 }

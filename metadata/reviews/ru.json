@@ -40183,5 +40183,317 @@
     "translation": "24ab57751f58fbc7d716e07073c62b130dcb5b76438f33ec71101ca1b785a773",
     "author": "Xavier Larrea",
     "ownerAuthored": true
+  },
+  "setupClientCertRequiredHelp": {
+    "source": "d5e00eb4317ef4d255b98d5085e234bf8dfb41ee688073c9714956140464e96c",
+    "translation": "097db0db49b03c8ac4e33e34774bd540eb15fb46f4d2463d4e28f9501fc41d58",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "setupClientCertExpired": {
+    "source": "d8a3b2968708f6b9d3cf8ab8c45689333ffadd911e8682e9ab387fd9fab70852",
+    "translation": "b30b431b96d86e8498fd8d37a21187925bdb450e92e2c6445ccb54eedcb3429f",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "setupClientCertRejectedHelp": {
+    "source": "ae84394b0087f8dd001db087086bf62682e20572a8e35a96c1be06631d22c1de",
+    "translation": "324ab48cb748815e8775dbad6b44077805eb983aff7c48ee5ae458cc77d0203e",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertFileLead": {
+    "source": "35f0e15b11075307e2a553335fbeefc789368d8e1af83fe46870f1bf17a2b84b",
+    "translation": "1c8b20d9aac871332d3b1ee59aebaf553ccccb851836903dbcd7dbbfca5420c8",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertAdditionalHostsHelp": {
+    "source": "526a7055646ad89876fd5f01940163880c04a43218d9d057717091b1582b982e",
+    "translation": "289ceeb90e66abfdd1b8d63d5d62a01f805a4565aaad50f137641cb9397a1e5f",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertChange": {
+    "source": "70b446b4902aaa0fafddebacdff5764405035b0c4951d64b4111fb418564895c",
+    "translation": "b8b151d4174391f0dfe8dfae88406ba4a6823105247e3ac4e4ac4955d0df656d",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertPasswordHint": {
+    "source": "2747643463b1c79f379bd294de500e24629bbfffe2b2f09466aa8f10ea6ed6ff",
+    "translation": "5bec24d9ffd3d0b66c4aea6bb03e20ba91ad8e13fe9a124b6d1eaab2e112bbb7",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertSummary": {
+    "source": "ff51805d2c0c752734e2a999c9a46c31284455a4a0f26a0453c1ccb31395c7f9",
+    "translation": "690ec70c07a4c47b4247eb7ea1870a36b993d8eca6b1a55f9fde4a0729388540",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCert": {
+    "source": "9f233614e7f61f201b0103f472351a637b179244f9b267e5c65de2bd6532b169",
+    "translation": "73833a25f40e46ef8d658bc1f29cf81e0b2b133a39832e413d67953c90e18be2",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertOptional": {
+    "source": "993ec48e38caf82209a8765846a93c5d830e772695efd8b652e3238b3eb5470d",
+    "translation": "313b24a2860d4c7ccda8e1013dc7eee09ef47658d6e6e438ac6875988f1c595f",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertPemLead": {
+    "source": "43cadc3a4c02cef454162f8334f21db4f8913750abd5626c3f5e8c8e89ce039e",
+    "translation": "f5cd322a0b5c5358f5286cd171f8a7be7c65b273457ebe87a4b21a9a6e53ab20",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "tlsIncorrectCertificatePassword": {
+    "source": "3094c59b9fd9e00954d937fb6573d98d5daaa778e696526ebf88069f7ac495f0",
+    "translation": "f0ff615aae3d328fab48e6e1475da73a99ef5f9b643708b4028671b1a03786e7",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "tlsPrivateKeyPasswordRequired": {
+    "source": "e78f8f9f023264b74dbecc48deb6f3fdf97bba16fdcc54ec8dff277dc61badba",
+    "translation": "4c10d4cf0e8cd1a8b3f8db1e0880681e86572df1d0cc051b60fab19e9638d108",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "searchHaClientCert": {
+    "source": "41b28c7cea91a79230682f2172f97d85090df4ea1abbe3beeb532479b900c8d7",
+    "translation": "9d1eb6f1c753c03df257661792eb1a1797a7c2fe8f4898dfcdf4e210281559ff",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertRemoveTitle": {
+    "source": "b8337cdb6280ef7b97207251742408b73d9397c419c4d0232694d934b16a9e34",
+    "translation": "2a5c6295efe1db2475b9b0696d5f93d0dc99875b1511ef94a62ed566264335d6",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "setupClientCertRequired": {
+    "source": "d67d21fcd4115ca89badd3d1284be9fc7df56acd76264604241a12f358126103",
+    "translation": "225a036e264ee9095209ba3c8e30a6c9968cc2144cfe1958f21e9d1b7e7ad634",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "tlsInvalidCertificateEncoding": {
+    "source": "130f0df5e235ff08899a3ece6caaacd4b6bf30b2ed8fd5b7a2a4710f0f40cdb4",
+    "translation": "73477d19452400f4102608f5db2a1058f697f31b7b42a6f957a7a3cd8cf160c5",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertIssuedTo": {
+    "source": "dc841e1332ca292097076e04b276a4acc2204cbc395e3a76c2c9d23e3b600522",
+    "translation": "ffe48ab73c9c7b31631b38e23c8d3ce7b14cd4f882b172e5c19ef5180460baaf",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertAdditionalHostsInvalid": {
+    "source": "572648e3f19ce1121162b2626f2593a6cbff78a74dd1ca3ae599b66ad0dc6e1c",
+    "translation": "4c0d103e5ebb51599b7140d08602141a48062e67be035962e8f01dae71a2a1b1",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "tlsNoPrivateKeyInFile": {
+    "source": "27b859fc8f5e8778aad6dce737fd388d541349c40eaebad49a63f7081445fb42",
+    "translation": "490b932c89aa0e923a683cd26ad93c02ed4fce3167388871c8eb93fcb7717560",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "tlsInvalidPemPrivateKey": {
+    "source": "6b0148fefc9bbe20decd0a0827357e7207b900145fff04a964f46d42425e02cc",
+    "translation": "84a3c0c849c370970da412ecdaf12e5d9eb57c4c1bb810d004fc684250d4b89d",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertNoFile": {
+    "source": "8520cd778dd1d8b1ca72049c354b6ec00556dae1d06f4793d7c60c004c1015d3",
+    "translation": "69848927253cfb630f6fc132abca6dc05e69021dc97b6331c44a280106717fba",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "tlsClientCertificateExpired": {
+    "source": "e807b482363b4e36575d5ba6ac744d393f6427e51693a7d2aec7ced48274a63b",
+    "translation": "857315e41316ca0dc7a573e95a2b39f6cfa8dbba5ccc2cd8f55c4437fb3454d6",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "tlsPrivateKeyMissing": {
+    "source": "56d94cfa7f9d2182c891bd529332cf56737c094144a2a7d11ed0ea6870c487aa",
+    "translation": "162a6e4ee58a80790e16c827ce285c7b466ac61283fadfc27fab5c3127dee06c",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertExpiringNotice": {
+    "source": "9e0660e58c4beb742f81fe51600ebc9b222d73493f6eab3d1092170a75cf0824",
+    "translation": "f3799c67656e242cb05d84627b7bd6b3ee0afc217a137e02ff32c2a698b12ec0",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertHttpsOnly": {
+    "source": "b52dd9a5d147d05a35d708061a1f20fd7985652d30c6184666ac7f25bcb648b2",
+    "translation": "a3d0f6457276d42b75d2d96d09bd220124fe433863f8521726b6da62f3bb5418",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertRejectedError": {
+    "source": "9b1dfdd7eafb99997902eb2f88d56cb82120d5092f57b9ca0550bbd721901f62",
+    "translation": "483464a4fefb2c7654d8f598bd5b7556ab38926783c8223961b2771d7c1060fe",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertSelectFileRequired": {
+    "source": "d8ebbcb50756b4a6175cc7e264ff44cbd992cfaf5c1061091ecfb61ff56c09c6",
+    "translation": "3eff3e8be01899b7620e46e1914884f009ad472d71628da8d170f2530d5e871e",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "tlsCertificatePasswordRequired": {
+    "source": "45c296f891837decb3dcbfc4eaf6ed0185bc10cbc034e0751fa64a6d36e111ff",
+    "translation": "afaf1102929c0b9fac1e8d065a5c9809aadb0d9e4c5701b6ee7a3c40313c17a0",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertExpiredError": {
+    "source": "3f5960f2eff708473175cda2a69f01dfb7c0ce5d4a99e685034c2d968bed234f",
+    "translation": "16290150f6ec822d32b5725f386d9f4d04dfe859e2ef13653a2464a18f85af49",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertIssuedBy": {
+    "source": "3fde3d5c07f80bed94d55bb092e9dd65ab01bec197c666426ba595303681c6cd",
+    "translation": "e7d43493d8ee20cce0b8d4dcead6ec7e83b5b2e12218487795cf51174af37277",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "fleetHomeAssistantClientCertificate": {
+    "source": "e2387e2c5f444cf578ba8ffb3523de906e038f0c66c5eb72294130afaf91c2c3",
+    "translation": "969dae0b7fead565351a3627599740f465cf9a76baf178e52eb3e0ebf2ce1881",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertRequiredError": {
+    "source": "943db12bb7648f6e6bfb99a557fe66e0150b5c3315ebe8baf9923606131b4652",
+    "translation": "1e782d52fcbafde1d5cf4fb51978a90d4d3917d62eaec2d9f996ddecdf080f70",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "tlsClientCertificateNotYetValid": {
+    "source": "96f130a34a7532af813ecd1a3736e5cbf8430452d223e477c130e856d056fa03",
+    "translation": "8d4032784ff04cdb5a6af87967d75d84210a562492345d6fd3d5b613f5e516ee",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertPassword": {
+    "source": "8db7542dd363806a3a376c009071e7098c574dd65e9ce0c7b965b30974272d1e",
+    "translation": "cb1a2074b3a027ffa7d7d9c54682c3835fffc7f6d620d8a38532f075cc2f17a0",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "tlsClientCertificateRequired": {
+    "source": "d2b8cdc37c55c1b3637f0c6f24583cc968dc39b23f3ca20650cac740a3659ee1",
+    "translation": "915cc2294b155f6d3db2c328416b8e2bc79577a6a0c1db19ea39bf6f4b3fa091",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "tlsClientAuthenticationRequired": {
+    "source": "a32708a78b18be5a3c6284e8135f8e862fb62c5a41ad3c07b101553c43b6fda0",
+    "translation": "b26c6e5099dca007a154eb39574a69c0c8630ef2383397f23ac889de72fb3660",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertImportTitle": {
+    "source": "b57d62ca3cbb9510e0a60146975bd46df4ce2a4d57802d2a945b8850c0f34dd2",
+    "translation": "033c84da04892c5cb2ee8e865b93345c1ed76e8fe35fa480ba587b1c8b116640",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "setupClientCertExpiredHelp": {
+    "source": "7c7ff83da5ea983b4f8aef5cec02e8b2e299fe69df6b073951682e0849be1374",
+    "translation": "ad0886e7027988b42cfb9cca4affae230c81b7b164c94376bdda9390797ef6c4",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertChooseFile": {
+    "source": "6ef00b141b14e19c43c25c9c4a2889bf159df4cb8242dc038001f92c10ffa083",
+    "translation": "e3663341c82c9658b25a69adf6b9df6bac4498c3d2763b38227de8ab2996eb6e",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertKeyPassword": {
+    "source": "2acdd101b51b1cc6cea4d6e4769e717037326e193e574319dfad84a24dd40347",
+    "translation": "28f2f3e21c0ef2a980b03a279b487640661befe06e0ad54dade602e011ae8ea8",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertAdditionalHosts": {
+    "source": "530a1a55b42b96fe36387222ae903dd2412668e3317691934866262ce916bfb3",
+    "translation": "d908981f0133851a09b17d5bfd4c7f01c9c6ab8eb4d40ad99654d1905341299e",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "setupClientCertRejected": {
+    "source": "d5117f1c46c03f8208debb9fde0d0c01f88a789192ef55e28e8fe4b2c4d0d875",
+    "translation": "8060f8f948b6aef10b60f03190c3399faaad0cb95b86a3213038ba23343e90ee",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "tlsPkcs12ReadFailed": {
+    "source": "d80a65e0f564b78da159932278c061b18eb12d0e2d2f32221cc9091fb92fe50a",
+    "translation": "1c6d510d711567e0b947ed6fececa81d0fd7d87b440802450be0cef6e487c50a",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertExpiredSummary": {
+    "source": "86e426cb871ed42c1c58455f41fa8cde05e15b47a7341a16ce9605b56e1e2217",
+    "translation": "5472f627fe7c359b158247a7bf19f097e959cf748853b19a84c81240c50c7337",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertNone": {
+    "source": "eaca6e2c37f2ff12d14bfa6345ff6fb8a046c49ad5e7e5fee5c5af1a6632bf8f",
+    "translation": "43e5ab70f691a6a6391be1da21bc18c31c04892ceb19fde88e44ad50c5ec9052",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertTabPem": {
+    "source": "a90d4bab55048a3774ae419bc17486a3d2db8380e29780bd5ee5e71821b8223d",
+    "translation": "a46b724ab43a4ddcbebe2ac065b0e5e496118b95992979d0a152df70e618dd91",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "tlsClientIssuerExpired": {
+    "source": "304b9ca67297faf9194c30ce081a8e7b3d057804675ca503ea7cd87b969a968f",
+    "translation": "1277fa79313202d47a43aba058acbf02dba93752c56b45826cc9c00ebfb90dbf",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertTabFile": {
+    "source": "251efca3492c7ac45b1265383ac8ad8457a02e7f233e558664a27c7a5b259adb",
+    "translation": "c972ac9ae803a93c754e8b5e1a1799a9fee7eef50c839cafd52d797bdf0f18b0",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertRemoveConfirm": {
+    "source": "3d09ef6835206de782f1237805b9382721acd42f33a8628446292f0b92b64c7b",
+    "translation": "151b836146ae95f8866b1eee32a14d3985b98137bfc2a23ad5223573d57acd2a",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertExpiredNotice": {
+    "source": "cb7ac153ca2d64e4fe57c3fd88529fc18f20184f770a24f4a155f31a07eeef22",
+    "translation": "c8d60b4028107142197b9313b490cd6604d6156b220387301841e913a4498ed7",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
+  },
+  "haClientCertManage": {
+    "source": "baf6f944f9312ea60cc9020596853afa15e9f60a506c1f510e7133afefd68e11",
+    "translation": "a4bba03c40fd1c0aa26f27854357053a1bd4d3d140b14748c7df2add9cc37d6d",
+    "author": "Xavier Larrea",
+    "ownerAuthored": true
   }
 }

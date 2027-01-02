@@ -41,5 +41,18 @@
   "tlsHostnameRequired": "Een hostnaam of IP-adres is vereist.",
   "tlsIssuerRenewalRequired": "Importeer een door de uitgever vernieuwd certificaat.",
   "tlsStoredIdentityDamaged": "De opgeslagen TLS-identiteit is beschadigd.",
-  "tlsExpiredCertificate": "Het TLS-certificaat is verlopen. Vernieuw het of importeer een vervangend certificaat."
+  "tlsExpiredCertificate": "Het TLS-certificaat is verlopen. Vernieuw het of importeer een vervangend certificaat.",
+  "tlsClientCertificateRequired": "Gebruik een clientcertificaat, geen CA-certificaat.",
+  "tlsClientAuthenticationRequired": "Het certificaat staat geen clientauthenticatie toe.",
+  "tlsClientCertificateExpired": "Het clientcertificaat is verlopen.",
+  "tlsClientCertificateNotYetValid": "Het clientcertificaat is nog niet geldig.",
+  "tlsClientIssuerExpired": "Een uitgeverscertificaat in de keten is verlopen.",
+  "tlsNoPrivateKeyInFile": "Geen privésleutel gevonden in het certificaatbestand.",
+  "tlsInvalidPemPrivateKey": "Ongeldige PEM-privésleutel.",
+  "tlsPrivateKeyMissing": "Geen privésleutel gevonden.",
+  "tlsCertificatePasswordRequired": "Voor het certificaatbestand is een wachtwoord vereist.",
+  "tlsPrivateKeyPasswordRequired": "Voor de privésleutel is een wachtwoord vereist.",
+  "tlsIncorrectCertificatePassword": "Onjuist certificaatwachtwoord.",
+  "tlsPkcs12ReadFailed": "Kan PKCS#12-certificaatbestand niet lezen.",
+  "tlsInvalidCertificateEncoding": "Ongeldige codering van certificaatbestand."
 }

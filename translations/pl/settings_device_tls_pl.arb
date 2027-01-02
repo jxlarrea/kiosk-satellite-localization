@@ -41,5 +41,18 @@
   "tlsHostnameRequired": "Wymagana jest nazwa hosta lub adres IP.",
   "tlsIssuerRenewalRequired": "Zaimportuj odnowiony certyfikat od jego wystawcy.",
   "tlsStoredIdentityDamaged": "Zapisana tożsamość TLS jest uszkodzona.",
-  "tlsExpiredCertificate": "Certyfikat TLS wygasł. Odnów go lub zaimportuj certyfikat zastępczy."
+  "tlsExpiredCertificate": "Certyfikat TLS wygasł. Odnów go lub zaimportuj certyfikat zastępczy.",
+  "tlsClientCertificateRequired": "Użyj certyfikatu klienta, a nie certyfikatu urzędu CA.",
+  "tlsClientAuthenticationRequired": "Certyfikat nie zezwala na uwierzytelnianie klienta.",
+  "tlsClientCertificateExpired": "Certyfikat klienta wygasł.",
+  "tlsClientCertificateNotYetValid": "Certyfikat klienta nie jest jeszcze ważny.",
+  "tlsClientIssuerExpired": "Certyfikat wystawcy w łańcuchu wygasł.",
+  "tlsNoPrivateKeyInFile": "Nie znaleziono klucza prywatnego w pliku certyfikatu.",
+  "tlsInvalidPemPrivateKey": "Nieprawidłowy klucz prywatny PEM.",
+  "tlsPrivateKeyMissing": "Nie znaleziono klucza prywatnego.",
+  "tlsCertificatePasswordRequired": "Plik certyfikatu wymaga hasła.",
+  "tlsPrivateKeyPasswordRequired": "Klucz prywatny wymaga hasła.",
+  "tlsIncorrectCertificatePassword": "Nieprawidłowe hasło certyfikatu.",
+  "tlsPkcs12ReadFailed": "Nie udało się odczytać pliku certyfikatu PKCS#12.",
+  "tlsInvalidCertificateEncoding": "Nieprawidłowe kodowanie pliku certyfikatu."
 }

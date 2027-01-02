@@ -41,5 +41,18 @@
   "tlsHostnameRequired": "Gazdanév vagy IP-cím szükséges.",
   "tlsIssuerRenewalRequired": "Importálj megújított tanúsítványt a kiállítójától.",
   "tlsStoredIdentityDamaged": "A tárolt TLS-identitás sérült.",
-  "tlsExpiredCertificate": "A TLS-tanúsítvány lejárt. Újítsd meg, vagy importáld a helyettesítőjét."
+  "tlsExpiredCertificate": "A TLS-tanúsítvány lejárt. Újítsd meg, vagy importáld a helyettesítőjét.",
+  "tlsClientCertificateRequired": "Ügyféltanúsítványt használj, ne CA-tanúsítványt.",
+  "tlsClientAuthenticationRequired": "A tanúsítvány nem engedélyezi az ügyfélhitelesítést.",
+  "tlsClientCertificateExpired": "Az ügyféltanúsítvány lejárt.",
+  "tlsClientCertificateNotYetValid": "Az ügyféltanúsítvány még nem érvényes.",
+  "tlsClientIssuerExpired": "A lánc egyik kibocsátói tanúsítványa lejárt.",
+  "tlsNoPrivateKeyInFile": "Nem található privát kulcs a tanúsítványfájlban.",
+  "tlsInvalidPemPrivateKey": "Érvénytelen PEM privát kulcs.",
+  "tlsPrivateKeyMissing": "Nem található privát kulcs.",
+  "tlsCertificatePasswordRequired": "A tanúsítványfájlhoz jelszó szükséges.",
+  "tlsPrivateKeyPasswordRequired": "A privát kulcshoz jelszó szükséges.",
+  "tlsIncorrectCertificatePassword": "Hibás tanúsítványjelszó.",
+  "tlsPkcs12ReadFailed": "Nem sikerült beolvasni a PKCS#12 tanúsítványfájlt.",
+  "tlsInvalidCertificateEncoding": "Érvénytelen tanúsítványfájl-kódolás."
 }

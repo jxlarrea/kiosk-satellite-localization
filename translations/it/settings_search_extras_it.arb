@@ -17,5 +17,6 @@
   "searchBattery": "Un widget batteria in un angolo del salvaschermo: la carica di questo dispositivo.",
   "searchWeatherForecast": "Un widget delle previsioni in un angolo del salvaschermo: i prossimi giorni, con massime e minime.",
   "searchPersonPermission": "L'autorizzazione di accesso ai registri richiesta dal sensore di persone del dispositivo.",
-  "searchSonosSpeakers": "Gli altoparlanti Sonos noti a questo dispositivo, una ricerca nella rete e un campo per l'indirizzo."
+  "searchSonosSpeakers": "Gli altoparlanti Sonos noti a questo dispositivo, una ricerca nella rete e un campo per l'indirizzo.",
+  "searchHaClientCert": "Importa un certificato client PKCS#12 o PEM per i server Home Assistant che richiedono mTLS."
 }

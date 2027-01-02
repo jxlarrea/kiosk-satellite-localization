@@ -41,5 +41,18 @@
   "tlsHostnameRequired": "Требуется имя хоста или IP-адрес.",
   "tlsIssuerRenewalRequired": "Импортируйте обновлённый сертификат от его издателя.",
   "tlsStoredIdentityDamaged": "Сохранённые идентификационные данные TLS повреждены.",
-  "tlsExpiredCertificate": "Сертификат TLS истёк. Обновите его или импортируйте замену."
+  "tlsExpiredCertificate": "Сертификат TLS истёк. Обновите его или импортируйте замену.",
+  "tlsClientCertificateRequired": "Используйте клиентский сертификат, а не сертификат центра сертификации (CA).",
+  "tlsClientAuthenticationRequired": "Сертификат не разрешает аутентификацию клиента.",
+  "tlsClientCertificateExpired": "Срок действия клиентского сертификата истёк.",
+  "tlsClientCertificateNotYetValid": "Срок действия клиентского сертификата ещё не начался.",
+  "tlsClientIssuerExpired": "Срок действия сертификата издателя в цепочке истёк.",
+  "tlsNoPrivateKeyInFile": "В файле сертификата не найден закрытый ключ.",
+  "tlsInvalidPemPrivateKey": "Недопустимый закрытый ключ PEM.",
+  "tlsPrivateKeyMissing": "Закрытый ключ не найден.",
+  "tlsCertificatePasswordRequired": "Для файла сертификата требуется пароль.",
+  "tlsPrivateKeyPasswordRequired": "Для закрытого ключа требуется пароль.",
+  "tlsIncorrectCertificatePassword": "Неверный пароль сертификата.",
+  "tlsPkcs12ReadFailed": "Не удалось прочитать файл сертификата PKCS#12.",
+  "tlsInvalidCertificateEncoding": "Недопустимая кодировка файла сертификата."
 }

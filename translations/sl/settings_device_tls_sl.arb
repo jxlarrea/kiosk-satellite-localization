@@ -41,5 +41,18 @@
   "tlsHostnameRequired": "Zahtevano je ime gostitelja ali naslov IP.",
   "tlsIssuerRenewalRequired": "Uvozite obnovljeno potrdilo od izdajatelja.",
   "tlsStoredIdentityDamaged": "Shranjena identiteta TLS je poškodovana.",
-  "tlsExpiredCertificate": "Potrdilo TLS je poteklo. Obnovite ga ali uvozite nadomestno."
+  "tlsExpiredCertificate": "Potrdilo TLS je poteklo. Obnovite ga ali uvozite nadomestno.",
+  "tlsClientCertificateRequired": "Uporabite odjemalsko potrdilo, ne potrdila overitelja (CA).",
+  "tlsClientAuthenticationRequired": "Potrdilo ne dovoljuje preverjanja pristnosti odjemalca.",
+  "tlsClientCertificateExpired": "Odjemalsko potrdilo je poteklo.",
+  "tlsClientCertificateNotYetValid": "Odjemalsko potrdilo še ni veljavno.",
+  "tlsClientIssuerExpired": "Potrdilo izdajatelja v verigi je poteklo.",
+  "tlsNoPrivateKeyInFile": "V datoteki potrdila ni zasebnega ključa.",
+  "tlsInvalidPemPrivateKey": "Neveljaven zasebni ključ PEM.",
+  "tlsPrivateKeyMissing": "Zasebnega ključa ni bilo mogoče najti.",
+  "tlsCertificatePasswordRequired": "Datoteka potrdila zahteva geslo.",
+  "tlsPrivateKeyPasswordRequired": "Zasebni ključ zahteva geslo.",
+  "tlsIncorrectCertificatePassword": "Napačno geslo potrdila.",
+  "tlsPkcs12ReadFailed": "Datoteke potrdila PKCS#12 ni bilo mogoče prebrati.",
+  "tlsInvalidCertificateEncoding": "Neveljavno kodiranje datoteke potrdila."
 }

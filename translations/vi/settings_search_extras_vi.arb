@@ -17,5 +17,6 @@
   "searchBattery": "Tiện ích pin ở một góc của trình bảo vệ màn hình: mức pin của chính thiết bị này.",
   "searchWeatherForecast": "Tiện ích dự báo ở một góc của trình bảo vệ màn hình: những ngày tới kèm nhiệt độ cao nhất và thấp nhất.",
   "searchPersonPermission": "Quyền truy cập nhật ký mà cảm biến người của thiết bị cần.",
-  "searchSonosSpeakers": "Các loa Sonos mà thiết bị này biết, tìm kiếm trên mạng và trường nhập địa chỉ."
+  "searchSonosSpeakers": "Các loa Sonos mà thiết bị này biết, tìm kiếm trên mạng và trường nhập địa chỉ.",
+  "searchHaClientCert": "Nhập chứng chỉ máy khách PKCS#12 hoặc PEM cho máy chủ Home Assistant yêu cầu mTLS."
 }

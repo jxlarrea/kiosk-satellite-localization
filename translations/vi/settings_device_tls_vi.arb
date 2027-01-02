@@ -41,5 +41,18 @@
   "tlsHostnameRequired": "Yêu cầu tên máy chủ hoặc địa chỉ IP.",
   "tlsIssuerRenewalRequired": "Hãy nhập chứng chỉ đã gia hạn từ đơn vị cấp phát.",
   "tlsStoredIdentityDamaged": "Danh tính TLS đã lưu bị hỏng.",
-  "tlsExpiredCertificate": "Chứng chỉ TLS đã hết hạn. Hãy gia hạn hoặc nhập chứng chỉ thay thế."
+  "tlsExpiredCertificate": "Chứng chỉ TLS đã hết hạn. Hãy gia hạn hoặc nhập chứng chỉ thay thế.",
+  "tlsClientCertificateRequired": "Hãy dùng chứng chỉ máy khách, không phải chứng chỉ CA.",
+  "tlsClientAuthenticationRequired": "Chứng chỉ không cho phép xác thực máy khách.",
+  "tlsClientCertificateExpired": "Chứng chỉ máy khách đã hết hạn.",
+  "tlsClientCertificateNotYetValid": "Chứng chỉ máy khách chưa có hiệu lực.",
+  "tlsClientIssuerExpired": "Một chứng chỉ nhà phát hành trong chuỗi đã hết hạn.",
+  "tlsNoPrivateKeyInFile": "Không tìm thấy khóa riêng tư trong tệp chứng chỉ.",
+  "tlsInvalidPemPrivateKey": "Khóa riêng tư PEM không hợp lệ.",
+  "tlsPrivateKeyMissing": "Không tìm thấy khóa riêng tư.",
+  "tlsCertificatePasswordRequired": "Tệp chứng chỉ yêu cầu mật khẩu.",
+  "tlsPrivateKeyPasswordRequired": "Khóa riêng tư yêu cầu mật khẩu.",
+  "tlsIncorrectCertificatePassword": "Mật khẩu chứng chỉ không đúng.",
+  "tlsPkcs12ReadFailed": "Không thể đọc tệp chứng chỉ PKCS#12.",
+  "tlsInvalidCertificateEncoding": "Mã hóa tệp chứng chỉ không hợp lệ."
 }

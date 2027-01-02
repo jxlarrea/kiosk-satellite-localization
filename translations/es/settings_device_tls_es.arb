@@ -41,5 +41,18 @@
   "tlsHostnameRequired": "Se requiere un nombre de host o una dirección IP.",
   "tlsIssuerRenewalRequired": "Importa un certificado renovado por su emisor.",
   "tlsStoredIdentityDamaged": "La identidad TLS almacenada está dañada.",
-  "tlsExpiredCertificate": "El certificado TLS ha caducado. Renuévalo o importa uno nuevo."
+  "tlsExpiredCertificate": "El certificado TLS ha caducado. Renuévalo o importa uno nuevo.",
+  "tlsClientCertificateRequired": "Usa un certificado de cliente, no un certificado de autoridad certificadora.",
+  "tlsClientAuthenticationRequired": "El certificado no permite la autenticación de cliente.",
+  "tlsClientCertificateExpired": "El certificado de cliente ha caducado.",
+  "tlsClientCertificateNotYetValid": "El certificado de cliente aún no es válido.",
+  "tlsClientIssuerExpired": "Un certificado emisor de la cadena ha caducado.",
+  "tlsNoPrivateKeyInFile": "No se encontró ninguna clave privada en el archivo del certificado.",
+  "tlsInvalidPemPrivateKey": "Clave privada PEM no válida.",
+  "tlsPrivateKeyMissing": "No se encontró ninguna clave privada.",
+  "tlsCertificatePasswordRequired": "El archivo del certificado requiere una contraseña.",
+  "tlsPrivateKeyPasswordRequired": "La clave privada requiere una contraseña.",
+  "tlsIncorrectCertificatePassword": "Contraseña del certificado incorrecta.",
+  "tlsPkcs12ReadFailed": "No se pudo leer el archivo de certificado PKCS#12.",
+  "tlsInvalidCertificateEncoding": "La codificación del archivo de certificado no es válida."
 }

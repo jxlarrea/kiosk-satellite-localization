@@ -41,5 +41,18 @@
   "tlsHostnameRequired": "必须提供主机名或 IP 地址。",
   "tlsIssuerRenewalRequired": "请从签发机构获取并导入续期后的证书。",
   "tlsStoredIdentityDamaged": "已存储的 TLS 身份损坏。",
-  "tlsExpiredCertificate": "TLS 证书已过期。请续期或导入替代证书。"
+  "tlsExpiredCertificate": "TLS 证书已过期。请续期或导入替代证书。",
+  "tlsClientCertificateRequired": "请使用客户端证书，而不是 CA 证书。",
+  "tlsClientAuthenticationRequired": "该证书不允许用于客户端身份验证。",
+  "tlsClientCertificateExpired": "客户端证书已过期。",
+  "tlsClientCertificateNotYetValid": "客户端证书尚未生效。",
+  "tlsClientIssuerExpired": "证书链中的颁发机构证书已过期。",
+  "tlsNoPrivateKeyInFile": "在证书文件中未找到私钥。",
+  "tlsInvalidPemPrivateKey": "无效的 PEM 私钥。",
+  "tlsPrivateKeyMissing": "未找到私钥。",
+  "tlsCertificatePasswordRequired": "此证书文件需要密码。",
+  "tlsPrivateKeyPasswordRequired": "此私钥需要密码。",
+  "tlsIncorrectCertificatePassword": "证书密码不正确。",
+  "tlsPkcs12ReadFailed": "无法读取 PKCS#12 证书文件。",
+  "tlsInvalidCertificateEncoding": "证书文件编码无效。"
 }

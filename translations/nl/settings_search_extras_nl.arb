@@ -17,5 +17,6 @@
   "searchBattery": "Een batterijwidget in een hoek van de schermbeveiliging: de eigen lading van dit apparaat.",
   "searchWeatherForecast": "Een voorspellingswidget in een hoek van de schermbeveiliging: de komende dagen met hun hoogste en laagste temperatuur.",
   "searchPersonPermission": "De toestemming voor logtoegang die de persoonssensor van het apparaat nodig heeft.",
-  "searchSonosSpeakers": "De Sonos-luidsprekers die dit apparaat kent, een zoekopdracht op het netwerk en een adresveld."
+  "searchSonosSpeakers": "De Sonos-luidsprekers die dit apparaat kent, een zoekopdracht op het netwerk en een adresveld.",
+  "searchHaClientCert": "Importeer een PKCS#12- of PEM-clientcertificaat voor Home Assistant-servers die mTLS vereisen."
 }

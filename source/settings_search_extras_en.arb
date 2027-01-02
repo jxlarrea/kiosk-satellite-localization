@@ -104,6 +104,19 @@
       ]
     }
   },
+  "searchHaClientCert": "Import a PKCS#12 or PEM client certificate for Home Assistant servers requiring mTLS.",
+  "@searchHaClientCert": {
+    "context": "Settings search > Home Assistant Setup",
+    "description": "Search result summary for the Home Assistant mTLS client certificate row.",
+    "x-locations": {
+      "device": [
+        "Settings search > Home Assistant Setup"
+      ],
+      "remoteAdmin": [
+        "Settings search > Home Assistant Setup"
+      ]
+    }
+  },
   "searchHaDashboard": "Pick the dashboard and view the kiosk shows.",
   "@searchHaDashboard": {
     "context": "Settings search > Home Assistant Setup",
